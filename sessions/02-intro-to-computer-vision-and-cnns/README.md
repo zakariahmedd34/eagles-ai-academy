@@ -1,0 +1,23 @@
+## Session 2 — Intro to Computer Vision and CNNs
+
+- Visual demonstration: image-classification predictions and images represented as pixel values
+- The image-classification pipeline: images → preprocessing → model → predictions → evaluation
+- Introduction to computer vision and its main tasks
+- Image representation: pixels, channels, matrices, and tensor shapes
+- Image resizing, normalization, and dataset preparation
+- Using fully connected neural networks for images and their limitations
+- Why CNNs: spatial structure and shared filters
+- Convolution, filters, feature maps, stride, and padding
+- Pooling and feature extraction
+- Visualizing convolution and feature maps
+- Image augmentation and label-preserving transformations
+- PyTorch datasets and data loaders
+- Loading custom image datasets and applying transforms
+- Building and training a small CNN in PyTorch
+- Model evaluation and analysis of incorrect predictions
+- Brief visual architecture overview: VGG and ResNet
+- ImageNet as a dataset used for pretraining, not a network architecture
+- Transfer learning and pretrained weights
+- Replacing the classification head for a custom dataset
+- Feature extraction, freezing layers, and fine-tuning
+- Practical comparison of a small CNN and a pretrained image classifier
