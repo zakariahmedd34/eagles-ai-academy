@@ -1,0 +1,49 @@
+name: Notify collaborator on push
+
+# Opens an issue that @mentions the collaborator whenever commits are pushed.
+# The mention is what delivers the notification (bell + email), so there is no
+# Slack, Discord or secret to set up — only the built-in GITHUB_TOKEN.
+#
+# Setup: replace REPLACE_WITH_USERNAME below with their GitHub username.
+
+on:
+  push:
+    branches:
+      - '**'          # every branch
+
+env:
+  # The GitHub username to notify, without the leading "@".
+  COLLABORATOR: REPLACE_WITH_USERNAME
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write   # the only permission this workflow needs
+
+    steps:
+      - name: Open an issue mentioning the collaborator
+        # Skip when they pushed it themselves, and when the push carried no new
+        # commits (for example when a branch is only created or moved).
+        if: github.actor != env.COLLABORATOR && github.event.commits[0] != null
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const who = process.env.COLLABORATOR;
+            const { commits, compare } = context.payload;
+            const branch = context.ref.replace('refs/heads/', '');
+
+            const list = commits
+              .map(c => `- [\`${c.id.slice(0, 7)}\`](${c.url}) ${c.message.split('\n')[0]}`)
+              .join('\n');
+
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `New push to ${branch} by ${context.actor}`,
+              body: [
+                `@${who} — **${context.actor}** pushed ${commits.length} commit(s) to \`${branch}\`.`,
+                list,
+                `[See all the changes](${compare})`,
+              ].join('\n\n'),
+            });
