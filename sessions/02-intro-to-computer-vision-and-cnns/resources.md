@@ -16,3 +16,5 @@
 #### content and visualization:
 
 * CNN Explainer Website: https://poloclub.github.io/cnn-explainer/
+* Teachable machin : https://teachablemachine.withgoogle.com/train
+* Image kernel explained: https://setosa.io/ev/image-kernels/
