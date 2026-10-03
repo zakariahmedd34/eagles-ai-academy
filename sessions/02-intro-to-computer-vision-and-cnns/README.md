@@ -45,7 +45,7 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 # What Computers 'See'
 
 
-## 2.1 (Images are Numbers) What a pixel is
+## 1.3 (Images are Numbers) What a pixel is
 - An image is a grid of pixels
 - Each pixel stores a value representing its brightness or color
 - Image resolution: width × height in pixels
@@ -53,30 +53,44 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 
 ![alt text](images/image-3.png)
 
-## 2.2 Colour
+## 1.4 Colour
 - Grayscale: one value per pixel
 - RGB: three channels 🖼
 - Channels as stacked planes
 - Other colour spaces and when they matter (HSV, BGR in OpenCV — Session 3)
 
-## 2.3 Images as arrays, matrices and tensors
+<!-- ## 2.3 Images as arrays, matrices and tensors (in code )
 - An image is a 3D array 🖼
 - Rank, shape, axes
 - Layout conventions: `H×W×C` vs. `C×H×W`
 - The batch axis: `N×C×H×W`
-- Row-major memory and why `permute` is cheap
+- Row-major memory and why `permute` is cheap -->
 
-## 2.4 Data types and value ranges
+<!-- ## 2.4 Data types and value ranges (in code )
 - `uint8` 0–255 vs. `float32` 0–1
-- Where silent bugs come from
+- Where silent bugs come from -->
 
-## 2.6 Images as points in a very high-dimensional space 🖼
+<!-- ## 2.6 Images as points in a very high-dimensional space 🖼
 - One image = one vector of 150,528 numbers
 - The curse of dimensionality
 - Why natural images occupy a tiny manifold of that space
-- 💬 How many possible 224×224 images are there?
+- 💬 How many possible 224×224 images are there? -->
 
-## 1.8 Why vision is hard 🖼
+## 1.5 From pixels to meaningful features 🖼
+
+- We see objects; the computer receives pixel values.
+- What visual patterns help us recognize an object?
+- Examples: eyes and nose in faces; wheels and headlights in cars.
+- Introduce features as useful patterns for recognition.
+
+## 1.6 Hand-crafted features 🖼
+
+- Traditional pipeline: image → feature extraction → classifier.
+- Humans choose which features to extract.
+- Examples: edges, corners, textures.
+- Briefly mention HOG and SIFT without going into their details.
+
+## 1.7 Why vision is hard 🖼
 - Viewpoint variation
 - Scale variation
 - Deformation
@@ -88,7 +102,14 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 
 ![alt text](images\image-2.png)
 
-## 1.9 Two eras of solving it 🖼
+## 1.8 Learning features from data 🖼
+
+- Can the model learn useful features instead of us designing them?
+- Hand-crafted feature extraction vs. learned feature extraction.
+- Learning a hierarchy: edges → patterns → object parts.
+- End-to-end learning: learn the features and the prediction together.
+
+<!-- ## 1.9 Two eras of solving it 🖼
 - Hand-engineered features: edges, corners, HOG, SIFT
 - Why hand-engineering stalls
 - The data-driven approach: show examples, let the model find the features
@@ -104,29 +125,38 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 - Train / validation / test, and what each is for
 - **The test set is touched once, at the very end** `[CS231n]`
 - Cross-validation when data is scarce
-- Hyperparameters vs. parameters
+- Hyperparameters vs. parameters -->
 
 ---
 
 # Part 2 — Preparing Image Data
 
-## 2.1 Preprocessing `[LP]`
-- Resize: squash vs. aspect-preserving vs. resize-and-crop 🖼
-- Centre crop vs. random crop, and train/test asymmetry
-- Interpolation choices
-- Normalization: per-channel mean and std 🧮
-- Why normalize: conditioning the optimization
-- Statistics come from the **training set only**
-- Fixed ImageNet statistics, and when to use them instead
+## 2.1 Images as arrays and tensors — in code
 
-## 2.2 Building an image dataset
-- Collecting it: coverage of the variations from 1.8
-- Labelling, label noise, and class definitions
-- Class balance 🖼
-- **Splitting images is not splitting rows:** near-duplicate frames 🖼
-- Split by recording / session / flight, never by frame
+- Inspect an image’s shape, pixel values, and channels.
+- Grayscale: `H × W`; RGB: `H × W × C`.
+- PyTorch layout: `C × H × W`.
+- Reorder dimensions using `permute`.
+- The batch axis: `N × C × H × W`.
+- `uint8` in 0–255 vs. floating-point values scaled to 0–1.
+
+2.2 Building and splitting an image dataset**
+
+- Images, labels, and clear class definitions.
+- Collect examples covering the visual variations discussed earlier.
+- Label noise and class balance.
+- Train / validation / test: what each is used for.
+- Keep related frames from the same recording / session / flight in one split.
 - 💬 Where would leakage hide in UAV footage?
+- Use validation for model choices; reserve the test set for final evaluation.
 
+## 2.3 Preprocessing
+- Resize and preserve aspect ratio where appropriate.
+- Resize-and-crop.
+- Random crop during training vs. a consistent crop during evaluation.
+- Scaling values vs. per-channel normalization.
+- Compute normalization statistics from training data only.
+- For pretrained models, follow their expected preprocessing.
 ---
 
 # Part 3 — Why Not a Fully Connected Network `[MIT] [d2l]`
