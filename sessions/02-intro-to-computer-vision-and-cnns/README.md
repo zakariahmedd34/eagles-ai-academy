@@ -24,8 +24,7 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 - Colab, GPU runtime, library versions
 
 ---
-
-# Part 1 — Computer Vision: The Problem `[MIT] [CS231n]`
+# Part 1 — Computer Vision: From Tasks to Pixels `[MIT] [CS231n]`
 
 ## 1.1 What computer vision is
 - Definition: from pixels to meaning
@@ -41,43 +40,18 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 - Pose estimation
 - Which one today, which one in Sessions 3–4
 
-## 1.3 Why vision is hard 🖼
-- Viewpoint variation
-- Scale variation
-- Deformation
-- Occlusion
-- Illumination
-- Background clutter
-- Intra-class variation
-- The semantic gap: pixels carry no meaning
+![alt text](images\computer_vision_tasks_explained.png)
 
-## 1.4 Two eras of solving it 🖼
-- Hand-engineered features: edges, corners, HOG, SIFT
-- Why hand-engineering stalls
-- The data-driven approach: show examples, let the model find the features
-- End-to-end learning as the shift `[MIT]`
+# What Computers 'See'
 
-## 1.5 A baseline before any network `[CS231n]`
-- Nearest-neighbour classification on raw pixels
-- Why pixel distance is a bad similarity measure 🖼
-- The number to beat, and random chance as the floor
-- Linear classifier as template matching 🖼
 
-## 1.6 Methodology, stated once 🧮
-- Train / validation / test, and what each is for
-- **The test set is touched once, at the very end** `[CS231n]`
-- Cross-validation when data is scarce
-- Hyperparameters vs. parameters
-
----
-
-# Part 2 — Images as Data
-
-## 2.1 What a pixel is
+## 2.1 (Images are Numbers) What a pixel is
 - An image is a grid of pixels
 - Each pixel stores a value representing its brightness or color
 - Image resolution: width × height in pixels
 - What happens when we shrink an image 🖼️
+
+![alt text](images/image-3.png)
 
 ## 2.2 Colour
 - Grayscale: one value per pixel
@@ -96,13 +70,47 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 - `uint8` 0–255 vs. `float32` 0–1
 - Where silent bugs come from
 
-## 2.5 Images as points in a very high-dimensional space 🖼
+## 2.6 Images as points in a very high-dimensional space 🖼
 - One image = one vector of 150,528 numbers
 - The curse of dimensionality
 - Why natural images occupy a tiny manifold of that space
 - 💬 How many possible 224×224 images are there?
 
-## 2.6 Preprocessing `[LP]`
+## 1.8 Why vision is hard 🖼
+- Viewpoint variation
+- Scale variation
+- Deformation
+- Occlusion
+- Illumination
+- Background clutter
+- Intra-class variation
+- The semantic gap: pixels carry no meaning
+
+![alt text](images\image-2.png)
+
+## 1.9 Two eras of solving it 🖼
+- Hand-engineered features: edges, corners, HOG, SIFT
+- Why hand-engineering stalls
+- The data-driven approach: show examples, let the model find the features
+- End-to-end learning as the shift `[MIT]`
+
+## 1.10 A baseline before any network `[CS231n]`
+- Nearest-neighbour classification on raw pixels
+- Why pixel distance is a bad similarity measure 🖼
+- The number to beat, and random chance as the floor
+- Linear classifier as template matching 🖼
+
+## 1.11 Methodology, stated once 🧮
+- Train / validation / test, and what each is for
+- **The test set is touched once, at the very end** `[CS231n]`
+- Cross-validation when data is scarce
+- Hyperparameters vs. parameters
+
+---
+
+# Part 2 — Preparing Image Data
+
+## 2.1 Preprocessing `[LP]`
 - Resize: squash vs. aspect-preserving vs. resize-and-crop 🖼
 - Centre crop vs. random crop, and train/test asymmetry
 - Interpolation choices
@@ -111,8 +119,8 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 - Statistics come from the **training set only**
 - Fixed ImageNet statistics, and when to use them instead
 
-## 2.7 Building an image dataset
-- Collecting it: coverage of the variations from 1.3
+## 2.2 Building an image dataset
+- Collecting it: coverage of the variations from 1.8
 - Labelling, label noise, and class definitions
 - Class balance 🖼
 - **Splitting images is not splitting rows:** near-duplicate frames 🖼
@@ -538,8 +546,8 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 | Part | Notebook section |
 |---|---|
 | 0 Framing | §0, §1 |
-| 1 The problem | §2, §3 |
-| 2 Images as data | §4, §5 |
+| 1 Tasks to pixels | §2, §3, §4, §5 |
+| 2 Preparing image data | §4, §5 |
 | 3 Why not FC | §6 |
 | 4 Convolution | §7, §8 |
 | 5 Rest of the network | §9, §10 |
