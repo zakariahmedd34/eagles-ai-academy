@@ -40,7 +40,7 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 - Pose estimation
 - Which one today, which one in Sessions 3–4
 
-![alt text](images\computer_vision_tasks_explained.png)
+![alt text](images/computer_vision_tasks_explained.png)
 
 # What Computers 'See'
 
@@ -86,7 +86,7 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 - Intra-class variation
 - The semantic gap: pixels carry no meaning
 
-![alt text](images\image-2.png)
+![alt text](images/image-2.png)
 
 ## 1.9 Two eras of solving it 🖼
 - Hand-engineered features: edges, corners, HOG, SIFT
