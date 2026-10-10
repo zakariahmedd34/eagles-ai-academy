@@ -1,573 +1,938 @@
-# Session 04 — Introduction to OpenCV & Object Detection
+# Session 04 - Introduction to OpenCV and Object Detection
 
-**Eagles AI Academy — Computer Vision Track** · session outline
+**Eagles AI Academy - Computer Vision Track**
 
-A session about getting from **pixels on a screen to boxes with labels**. Students first use OpenCV to read, process and annotate images and video. A classical, hand-built detector shows how far simple rules can go. Students then run a **pretrained YOLO model** on images, video and a camera feed, and finally open the black box: what a detector outputs, how the architectures evolved, and how to judge whether the boxes are any good.
+This session prepares students to move from raw pixels to labeled bounding boxes. Students first use OpenCV to read, process, display, and annotate images and video. After that, they run a pretrained YOLO model and inspect the outputs: boxes, classes, confidence scores, thresholds, NMS, and common detector errors. A simple classical motion detector can be used as an optional contrast with learned detection, but it is not essential.
 
-**Scope:** YOLO is used for **inference only**. We load existing weights and use their predictions, with no training or fine-tuning. Custom training belongs to Session 05.
+**Scope:** this session uses YOLO for inference only. Students load pretrained weights and use predictions. YOLO training and fine-tuning are not essential here; they are reserved for Session 05.
 
-**Key message:** a detector does not "see objects". It scores thousands of candidate boxes, and **thresholds and NMS** decide which ones you see. Every box on screen is a choice you can inspect and control.
-
-**Teaching idea:** use **one running clip** for the whole session, such as a street or traffic scene. It appears in the opening demo, the classical motion detector, the YOLO walkthrough and the error analysis. Each part then answers a question that the same footage raised.
-
-**Legend:** ▶ live demo · 🖼 needs a figure · 💬 discussion point · ⭐ core · ○ optional
-
-**Slide references:** `deck p.N` = **PDF page N**. For four of the five decks, the PDF page number equals the printed slide number. `lecture-paola-object-detection.pdf` has no printed numbers, so its references are PDF pages only. Full reuse table: [§13](#13-slide-reuse-map).
+**Key message:** an object detector does not simply "see objects." It produces many candidate boxes with scores, then confidence thresholds and non-maximum suppression decide which boxes remain.
 
 ---
 
-## Recommended teaching order — and why
+## 1. Teaching Plan
 
-**Recommendation: split the practical part.** Open with a 5-minute demo, cover OpenCV and classical CV early, then the theory, then a detailed YOLO walkthrough after the theory, and finish with evaluation.
+### Recommended Flow
 
+Use a split practical flow:
+
+```text
+Hook demo
+-> OpenCV basics
+-> Optional classical motion detector
+-> Detection concepts
+-> Detection architectures
+-> Confidence and NMS
+-> YOLO walkthrough
+-> Evaluation and error analysis
+-> Optional tracking/counting extension
 ```
-▶ Hook (5 min, no code)  →  OpenCV + classical CV (hands-on)  →  detection concepts
-→  architectures  →  NMS & confidence  →  ▶ YOLO walkthrough (detailed)  →  evaluation & error analysis
-```
 
-**Why not "demo first, then all the theory"?** The opening demo is right: students should see the end result first, and this matches the track's teaching approach in the root README. However, a *detailed* YOLO walkthrough at the start is premature. The things worth teaching in that code are `boxes.xyxy`, `conf`, `cls`, the `conf=` and `iou=` arguments, and "why are there two boxes on one car?". Each of these needs IoU and NMS to make sense. Shown first, the code is just "call `model(frame)` and it works", which is the opposite of the key message.
+This works better than putting all theory first or all practical work at the end. The hook gives students the final goal, OpenCV gives them the tools to handle frames and draw boxes, and the later YOLO walkthrough becomes understandable because students already know boxes, IoU, confidence, and NMS.
 
-**Why not "all practical at the end"?** That would mean roughly 70 minutes of R-CNN diagrams with nothing concrete to hang them on. Students also have nothing of their own to point at when the theory asks "why did this happen?". The classical motion detector is the best *motivation* for learned detectors, so it belongs before the theory, not after it.
+### Running Teaching Idea
 
-**Why the split works:** the hook gives a goal. OpenCV gives the tools to read and draw the results. The classical detector shows the limits of hand-made rules. The theory explains what replaced those rules. The walkthrough then turns each theoretical idea into a parameter students can change, and the evaluation closes the loop on the same clip.
+Use one running clip throughout the whole session, such as a street, traffic, or classroom scene:
+
+- Opening YOLO demo
+- Optional motion detector demo
+- YOLO image/video walkthrough
+- Confidence and NMS experiments
+- Error analysis
+
+Using the same clip makes each section answer a question raised earlier.
+
+### Session Scope
+
+In scope:
+
+- OpenCV image and video I/O
+- Basic image processing and annotation
+- Optional classical frame-difference motion detection
+- Bounding-box formats
+- IoU, confidence threshold, and NMS
+- Pretrained YOLO inference on image, video, and camera
+- YOLO result object inspection
+- Precision, recall, mAP, and visual error analysis
+- Brief tracking/counting extension
+
+Out of scope:
+
+- YOLO training
+- Custom fine-tuning
+- Loss functions in detail
+- Anchor matching and focal loss
+- Data augmentation
+- Full segmentation workflows
 
 ---
 
-## Learning objectives
+## 2. Learning Objectives
 
-By the end of the session, students can:
+By the end of the session, students should be able to:
 
-1. Read, display, process and save images and video with OpenCV. They understand BGR order, the array shape `H×W×3`, and the pixel coordinate system.
-2. Explain what a classical pipeline (frame differencing → threshold → contours → boxes) can and cannot detect.
-3. State what an object detector outputs (box, class, confidence) and convert between `xyxy`, `xywh` and normalized box formats.
-4. Compute IoU and explain how NMS and a confidence threshold turn many candidates into a few final boxes.
-5. Describe the path sliding window → R-CNN → Fast R-CNN → Faster R-CNN → one-stage detectors (YOLO), and the bottleneck each step removed.
-6. Run a pretrained YOLO model on an image, a video file and a camera stream, and extract boxes, classes and confidences from the results object.
-7. Interpret detector errors (false positives, missed objects, localization errors) and relate them to precision, recall and mAP.
+1. Read, display, process, and save images and videos with OpenCV.
+2. Explain BGR channel order, image shape `H x W x 3`, and the OpenCV coordinate system.
+3. Optionally build or inspect a simple motion detector using frame differencing, thresholding, contours, and bounding boxes.
+4. Explain what an object detector outputs: class, confidence, and bounding box.
+5. Convert between `xyxy`, `xywh`, and normalized box formats.
+6. Compute IoU and explain how it is used in NMS and evaluation.
+7. Describe the progression from sliding windows to R-CNN, Fast R-CNN, Faster R-CNN, and YOLO.
+8. Run a pretrained YOLO model on an image, video file, and camera stream.
+9. Inspect YOLO outputs such as `boxes.xyxy`, `boxes.conf`, `boxes.cls`, `names`, and `speed`.
+10. Identify common detector errors: false positives, false negatives, localization errors, duplicate boxes, and class-vocabulary limits.
 
 ---
 
-## Session flow
+## 3. Session Agenda
+
+Assumption: 3-hour session with one 10-minute break.
 
 | # | Section | Type | Time | Priority |
-|---|---|---|---|---|
-| 0 | [Hook: what we'll build](#0-hook-what-well-build-) | ▶ demo | 5 | ⭐ |
-| 1 | [Framing and setup](#1-framing-and-setup) | talk | 5 | ⭐ |
-| 2 | [OpenCV essentials](#2-opencv-essentials-) | ▶ code | 20 | ⭐ |
-| 3 | [Classical CV: a motion detector](#3-classical-cv-a-motion-detector-) | ▶ code | 15 | ⭐ |
-| 4 | [What a detector outputs](#4-what-a-detector-outputs) | slides | 15 | ⭐ |
-| 5 | [From sliding windows to two-stage detectors](#5-from-sliding-windows-to-two-stage-detectors) | slides | 20 | ⭐ |
-| 6 | [One-stage detectors and YOLO](#6-one-stage-detectors-and-yolo) | slides | 15 | ⭐ |
-| 7 | [Too many boxes: confidence and NMS](#7-too-many-boxes-confidence-and-nms) | slides + ▶ | 10 | ⭐ |
-| — | Break | | 10 | |
-| 8 | [YOLO walkthrough: image → video → camera](#8-yolo-walkthrough-image--video--camera-) | ▶ code | 30 | ⭐ |
-| 9 | [Is it any good? Evaluation and error analysis](#9-is-it-any-good-evaluation-and-error-analysis) | slides + ▶ | 15 | ⭐ |
-| 10 | [Beyond detection: tracking and counting](#10-beyond-detection-tracking-and-counting--) | ▶ code | 10 | ○ |
-| 11 | [Wrap-up and bridge to Session 05](#11-wrap-up-and-bridge-to-session-05) | talk | 5 | ⭐ |
-| | **Total** | | **≈ 175** | |
+|---|---|---:|---:|---|
+| 0 | Hook: finished YOLO demo | Demo | 5 min | Core |
+| 1 | Framing and setup | Talk | 5 min | Core |
+| 2 | OpenCV essentials | Code | 20 min | Core |
+| 3 | Classical CV motion detector | Code | 10 min | Optional |
+| 4 | What a detector outputs | Slides | 15 min | Core |
+| 5 | Sliding windows to two-stage detectors | Slides | 20 min | Core |
+| 6 | One-stage detectors and YOLO | Slides | 15 min | Core |
+| 7 | Confidence and NMS | Slides + demo | 10 min | Core |
+| - | Break | - | 10 min | - |
+| 8 | YOLO walkthrough: image, video, camera | Code | 30 min | Core |
+| 9 | Evaluation and error analysis | Slides + discussion | 15 min | Core |
+| 10 | Tracking and counting | Code | 10 min | Optional |
+| 11 | Wrap-up and bridge to Session 05 | Talk | 5 min | Core |
+| | **Total** | | **about 170 min** | |
 
-**Assumption:** a **3-hour session with one 10-minute break**. For a **2-hour session**, apply these cuts:
-- Drop §10.
-- Reduce §3 to a 5-minute live run with no code reading.
-- Show only the two-stage slides marked ⭐ in §5.
-- Merge §9 into the final 10 minutes of §8.
+### 2-Hour Version
 
-[§12](#12-priorities-and-timing) lists what to cut first.
-
----
-
-## 0. Hook: what we'll build ▶
-
-- Run the YOLO model on the running clip and, if possible, on the room's webcam. Show the finished result only: boxes, labels and confidences moving with the objects.
-- **Don't show code.** Ask two questions and leave them open:
-  - 💬 *"How does it know where the car is, not just that there is a car?"*
-  - 💬 *"Why does that box flicker, or why is that person missed?"*
-- Tell students: *"By the end of today you'll have built this yourself and you'll be able to explain every number on the screen."*
-- **Fallback:** keep a pre-rendered annotated MP4 ready. Webcams fail in classrooms, and Colab cannot do live video (see [Appendix A](#appendix-a--practical-issues-to-fix-before-teaching)).
-
-**Code:** `code/deep learning cv/live_camera_feed.py` (local webcam) or the video version in `multi_object_from_video.py`. Note that the latter filters to `classes=[0]` (people only) at L19; remove the filter for the hook so everything is shown.
-
-**Transition:** *"Before we can build that, we need to read video and draw boxes ourselves. That is OpenCV's job."*
+- Drop tracking and counting.
+- Drop the motion detector or show only the output image as a quick contrast.
+- Use one slide each for R-CNN, Fast R-CNN, Faster R-CNN, and YOLO.
+- Merge evaluation into the final YOLO walkthrough.
 
 ---
 
-## 1. Framing and setup
+## 4. Lecture Preparation
 
-- **Where we are:** the previous session (03) covered classification: one label per image. Today we add **where**, for **many** objects.
-- **The detection pipeline:** show this once and return to it in every section.
+### 0. Hook: What We Will Build
 
-```
-frames (OpenCV) → detector (YOLO) → boxes + classes + confidences → filter (conf, NMS) → draw / save / count (OpenCV)
-```
+Run YOLO on the running clip. If the local setup supports it, also run the webcam demo.
 
-- **Setup:** decide in advance whether students run **locally** (webcam works, `cv2.imshow` works) or in **Colab** (GPU, no webcam stream, no `imshow`). [Appendix A](#appendix-a--practical-issues-to-fix-before-teaching) lists what changes between the two.
-- **Weights:** `code/models/` holds `yolov8n.pt`, `yolov8s.pt`, `yolov8m.pt` and `yolov8n-seg.pt`. They are pretrained on **COCO, 80 classes**.
+Do not show code yet. Ask:
 
----
+- How does the model know where the object is, not just that the object exists?
+- Why does a box flicker, duplicate, or disappear?
 
-## 2. OpenCV essentials ▶
+Tell students that by the end of the session they will build this and understand every number on the screen.
 
-Keep this practical. Students already know that "images are arrays" from Session 03, so show it in code rather than re-teaching it.
+Code:
 
-### 2.1 What OpenCV is 🖼 (new slide — no existing deck covers OpenCV)
-- A library for image and video I/O, classical processing and drawing. In this session it is the **input and output layer around the detector**.
-- `cv2.imread` returns a NumPy array of shape `H × W × 3` with type `uint8`.
-- ⚠ **Channel order is BGR, not RGB.** This causes swapped colours when you display with matplotlib, which is relevant in Colab.
-- ⚠ **Coordinates:** origin top-left, `x` to the right, `y` downward. Drawing functions take `(x, y)`, but array indexing is `img[y, x]`.
+- `code/deep learning cv/live_camera_feed.py`
+- `code/deep learning cv/multi_object_from_video.py`
 
-### 2.2 Images: read, show, save
-- Read, display, wait for a key, save.
-- Check `img is None`: `imread` fails **silently** on a bad path. Hitting this in the provided code is a useful teaching moment (see Appendix A).
-- **Code:** `classical cv/read_image.py`, L3 (`imread`), L6 (`imshow`), L13 (`imwrite`).
+Instructor note: `multi_object_from_video.py` filters to people only with `classes=[0]`. Remove this filter for the hook if you want all objects shown.
 
-### 2.3 Basic processing 🖼
-- Resize, grayscale, Gaussian blur, Canny edges. Show all four windows side by side.
-- Connect to Session 03: blur and Canny are **hand-designed filters**, the same convolution idea that CNNs *learn*.
-- **Code:** `classical cv/image_processing.py`, L6 (resize), L8 (gray), L10 (blur), L12 (Canny).
-- ○ Cropping is in the topic list but not in the code. Add one line to the notebook: `crop = img[y1:y2, x1:x2]`. It foreshadows extracting detection crops in §8.
-
-### 2.4 Drawing: the language of detection results
-- Lines, rectangles and text on a blank canvas. A bounding box is literally `cv2.rectangle(img, (x1, y1), (x2, y2), ...)`.
-- **Code:** `classical cv/annotation.py`, L6 (canvas), L8–10 (line, rectangle, text).
-- 💬 *"Which two points define a rectangle? Is that the only way to describe a box?"* This sets up box formats in §4.
-
-### 2.5 Video = a loop over frames 🖼
-- `VideoCapture(source)` → `read()` → process → show/write → `waitKey` → `release()`.
-- `source = 0` is a webcam and `source = "file.mp4"` is a file. **The loop is the same for both.**
-- Saving video: `VideoWriter` needs a codec, the FPS and the frame size.
-- **Code:** the loop skeleton in `deep learning cv/live_camera_feed.py`, L9–28. The `VideoWriter` setup is in `object_counting.py`, L16–25.
-
-**Transition:** *"We can now read frames and draw boxes. Can we decide where to draw them without any deep learning?"*
+Fallback: keep a pre-rendered annotated MP4 ready. Webcams and projectors fail often enough that this is worth preparing.
 
 ---
 
-## 3. Classical CV: a motion detector ▶
+### 1. Framing and Setup
 
-### 3.1 The pipeline 🖼
+Connect to Session 03:
+
+- Classification gives one label per image.
+- Detection gives labels plus locations for many objects.
+
+Use this pipeline as the session map:
+
+```text
+frames
+-> detector
+-> boxes + classes + confidences
+-> confidence filter + NMS
+-> draw / save / count
 ```
-frame → grayscale → |frame_t − frame_(t−5)| → threshold → contours → filter by area → bounding boxes
+
+Setup decision:
+
+- Local machine: webcam and `cv2.imshow` work.
+- Colab: GPU is useful, but webcam streaming and `cv2.imshow` do not work normally.
+
+Weights in this repo:
+
+- `code/models/yolov8n.pt`
+- `code/models/yolov8s.pt`
+- `code/models/yolov8m.pt`
+- `code/models/yolov8n-seg.pt`
+
+These are pretrained COCO models with 80 classes.
+
+---
+
+### 2. OpenCV Essentials
+
+Keep this practical. Students already know images are arrays, so show that idea in code instead of re-teaching it.
+
+#### 2.1 What OpenCV Does
+
+OpenCV is the input/output and drawing layer around the detector.
+
+Teach:
+
+- `cv2.imread` returns a NumPy array.
+- Image shape is `height x width x channels`.
+- The usual image type is `uint8`.
+- OpenCV uses BGR, not RGB.
+- Image origin is the top-left corner.
+- Drawing coordinates are `(x, y)`, but array indexing is `img[y, x]`.
+
+New slide needed: OpenCV arrays, BGR order, and coordinate origin.
+
+#### 2.2 Images: Read, Show, Save
+
+Code:
+
+- `code/classical cv/read_image.py`
+
+Teach:
+
+- `cv2.imread`
+- `cv2.imshow`
+- `cv2.waitKey`
+- `cv2.imwrite`
+- `img is None` checks, because `imread` fails silently on bad paths.
+
+#### 2.3 Basic Processing
+
+Code:
+
+- `code/classical cv/image_processing.py`
+
+Teach:
+
+- Resize
+- Grayscale
+- Gaussian blur
+- Canny edges
+- Optional crop: `crop = img[y1:y2, x1:x2]`
+
+Connection: blur and Canny are hand-designed filters; CNNs learn useful filters from data.
+
+#### 2.4 Drawing Detection Results
+
+Code:
+
+- `code/classical cv/annotation.py`
+
+Teach:
+
+- `cv2.line`
+- `cv2.rectangle`
+- `cv2.putText`
+
+Key idea: drawing a detection is just drawing a rectangle and label from box coordinates.
+
+Discussion prompt:
+
+- Which two points define a rectangle?
+- Is that the only way to represent a box?
+
+#### 2.5 Video as a Frame Loop
+
+Teach this loop once and reuse it everywhere:
+
+```text
+open source
+-> read frame
+-> process frame
+-> show or write frame
+-> wait for key
+-> release resources
 ```
-- **Code:** `classical cv/burgler_presence.py`:
-  - L25: grayscale
-  - L28–29: rolling buffer of 6 frames
-  - L35: `absdiff`
-  - L39: threshold at 30
-  - L41–42: `findContours`
-  - L45: area filter at 20,000 px²
-  - L48–50: `boundingRect` and draw
-  - L57–58: save frame
-- **Visual:** `classical cv/motion_frame_668.jpg` is a real output of this script. Use it as a slide image.
 
-### 3.2 What it gets right and wrong 💬
-- ✅ Fast, needs no training data, and is easy to explain.
-- ❌ It knows that something **changed**, not **what** it is. A swaying tree, a lighting change or camera shake all count as "motion".
-- ❌ A person standing still is invisible to it.
-- ❌ The magic numbers (`gap=5`, threshold `30`, area `20000`) depend on resolution, scene and camera.
-- ❌ Two people walking together merge into one box.
+Code:
 
-### 3.3 Classical vs learned 🖼 (new slide: one comparison table)
-| | Motion detector | Learned detector (YOLO) |
+- `code/deep learning cv/live_camera_feed.py`
+- `code/deep learning cv/object_counting.py`
+
+Important details:
+
+- `source = 0` means webcam.
+- `source = "video.mp4"` means video file.
+- `VideoWriter` needs codec, FPS, and frame size.
+
+Transition: now we can read frames and draw boxes. Can we decide where to draw boxes without deep learning?
+
+---
+
+### 3. Classical CV: Motion Detector
+
+Optional section. Use it only if there is enough time or if students need a concrete example of rule-based computer vision before YOLO.
+
+Code:
+
+- `code/classical cv/burgler_presence.py`
+
+Pipeline:
+
+```text
+frame
+-> grayscale
+-> compare with older frame
+-> threshold
+-> find contours
+-> filter by area
+-> draw bounding boxes
+```
+
+Use `code/classical cv/motion_frame_668.jpg` as a real output image.
+
+What it gets right:
+
+- Fast
+- Needs no training data
+- Easy to explain
+
+What it gets wrong:
+
+- It detects change, not object identity.
+- Static objects disappear.
+- Lighting changes and camera shake cause false detections.
+- Thresholds depend on resolution, scene, and camera.
+- Nearby moving objects can merge into one box.
+
+New slide: classical vs learned detection.
+
+| Question | Motion detector | Learned detector |
 |---|---|---|
-| Finds | change between frames | objects of known classes |
-| Knows *what* it is | no | yes (80 COCO classes) |
-| Static objects | missed | detected |
-| Rules | hand-tuned thresholds | learned from labelled data |
+| What does it find? | Change between frames | Known object classes |
+| Does it know the class? | No | Yes |
+| Can it detect static objects? | Usually no | Yes |
+| How is it configured? | Hand-tuned thresholds | Learned from labeled data |
 
-- ○ Optional: classical detection **with** a class does exist. HOG + linear classifier for pedestrians, shown in `lec12-object.pdf` p.29–31, is the honest "before deep learning" baseline.
-
-**Transition:** *"To get 'what' as well as 'where', we need a model that outputs both. What does that output look like?"*
+Transition: to get both "what" and "where," we need a model whose output includes both.
 
 ---
 
-## 4. What a detector outputs
+### 4. What a Detector Outputs
 
-### 4.1 Classification vs detection vs segmentation 🖼
-- Reuse `lecture_9.pdf` p.30: the four task panels.
-- Detection = **class + box, for an unknown number of objects**. Reuse `lec12-object.pdf` p.24.
+#### 4.1 Classification vs Detection vs Segmentation
 
-### 4.2 One object: classification + box regression 🖼
-- Reuse `lecture_9.pdf` p.67: one head for class scores and one head that outputs 4 numbers.
-- ○ p.69 adds the multitask loss. Mention it in one sentence only, because we are not training.
+Suggested slides:
 
-### 4.3 Many objects: the variable-output problem 🖼
-- Reuse `lecture_9.pdf` p.71: "4 numbers, 12 numbers, many numbers!". A fixed network cannot output a variable-length list directly.
-- This one problem drives every architecture in §5–6.
+- `lecture_9.pdf`, page 30
+- `lec12-object.pdf`, page 24
 
-### 4.4 Bounding-box formats ⭐ 🖼 (new slide — a real gap)
-- The same box written three ways, with the matching Ultralytics attribute:
+Use these to contrast:
 
-| Format | Meaning | Ultralytics |
+- Classification: one label for the image
+- Detection: class plus box for each object
+- Segmentation: pixel-level regions
+
+#### 4.2 One Object: Class and Box
+
+Suggested slide:
+
+- `lecture_9.pdf`, page 67
+
+Explain that one head predicts class scores and another predicts box numbers.
+
+Optional:
+
+- `lecture_9.pdf`, page 69, for multitask loss. Mention briefly only.
+
+#### 4.3 Many Objects: Variable Output
+
+Suggested slide:
+
+- `lecture_9.pdf`, page 71
+
+The challenge: each image can contain a different number of objects. This motivates the architecture story.
+
+#### 4.4 Bounding-Box Formats
+
+New slide needed because the decks use mixed notation while the code uses `xyxy`.
+
+| Format | Meaning | Ultralytics attribute |
 |---|---|---|
-| `xyxy` | top-left and bottom-right corners, in pixels | `boxes.xyxy` |
-| `xywh` | **centre** x, y plus width and height, in pixels | `boxes.xywh` |
-| normalized | divided by image width and height, range 0–1 | `boxes.xyxyn`, `boxes.xywhn` |
+| `xyxy` | top-left and bottom-right corners, pixels | `boxes.xyxy` |
+| `xywh` | center x, center y, width, height, pixels | `boxes.xywh` |
+| normalized | coordinates divided by image width/height | `boxes.xyxyn`, `boxes.xywhn` |
 
-- ⚠ The decks disagree on notation:
-  - `lecture_9` and `lec12` write `(x, y, w, h)` without saying whether `x, y` is a corner or the centre.
-  - `in4310` p.4/p.7 uses centre **row/column** `(b_r, b_c, b_h, b_w)`.
-  - The code uses `xyxy`.
-- Say once which convention you use: **`xyxy` for drawing, `xywh` = centre**.
-- ▶ Mini-exercise in the notebook: convert `xyxy ↔ xywh ↔ normalized` by hand for one box, then check against `boxes.xywhn`. Normalized format is also YOLO's label format, which matters in Session 05.
+Teaching convention:
 
-### 4.5 IoU: comparing two boxes ⭐ 🖼
-- Reuse `lec12-object.pdf` p.69 (formula) and `in4310_2023_slides_object_detection.pdf` p.35 (poor / good / excellent).
-- IoU is needed for **NMS** (§7) and for **evaluation** (§9), so introduce it here and reuse it twice.
-- ▶ Implement `iou(box_a, box_b)` in about 6 lines in the notebook.
+- Use `xyxy` for drawing.
+- Use `xywh` to mean center x, center y, width, height.
 
-**Transition:** *"We know what the output should look like. How do we get a network to produce a different number of boxes for every image?"*
+Mini-exercise: convert one box by hand between `xyxy`, `xywh`, and normalized coordinates. Then compare with YOLO's output.
 
----
+#### 4.5 IoU
 
-## 5. From sliding windows to two-stage detectors
+Suggested slides:
 
-Tell this as a story of **removing the slowest part, one step at a time**. Use `lecture_9.pdf` (CS231n) as the primary deck and the final "build" slide of each animation sequence. Skip the intermediate builds.
+- `lec12-object.pdf`, page 69
+- `in4310_2023_slides_object_detection.pdf`, page 35
 
-### 5.1 Idea: classify every crop (sliding window) 🖼
-- Reuse `lecture_9.pdf` p.76: crops classified as dog/cat/background, with "huge number of locations, scales, aspect ratios" in red.
-- ○ `lec12-object.pdf` p.27 shows the same idea, with "need multiple scales and aspect ratios".
-- Link to §3: the motion detector also produced candidate regions, just with a cheap rule.
+Teach IoU before NMS and evaluation because both depend on it.
 
-### 5.2 Idea: only look where objects are likely (region proposals) 🖼
-- Reuse `lecture_9.pdf` p.77 (selective search, about 2,000 proposals).
+Notebook exercise: implement `iou(box_a, box_b)` in a few lines.
 
-### 5.3 R-CNN ⭐ 🖼
-- Reuse `lecture_9.pdf` p.85: the final build, which shows the whole pipeline, "Problem: very slow", and the idea that leads to Fast R-CNN.
-- Key point: **about 2,000 CNN forward passes per image**.
-
-### 5.4 Fast R-CNN ⭐ 🖼
-- Reuse `lecture_9.pdf` p.91: run the CNN **once** and crop the **feature map**, not the image.
-- ○ RoI pooling mechanics (`lec12-object.pdf` p.45–48): skip unless asked.
-
-### 5.5 Faster R-CNN: learn the proposals too ⭐ 🖼
-- Reuse `lecture_9.pdf` p.97 (Region Proposal Network: anchors, objectness, box corrections).
-- Then `lecture_9.pdf` p.113, the clean Faster R-CNN overview. It sits in the instance-segmentation part of the deck, so move it here.
-- Introduce **anchors** here: "a set of reference box shapes at each feature-map location". ○ `in4310` p.24 shows anchors clearly.
-
-### 5.6 The payoff in one chart 🖼
-- Adapt `lecture-paola-object-detection.pdf` p.23 (test time: 49 s → 2.3 s → 0.2 s per image). **Fix the title**: it says "RCNN vs Fast-RCNN" but shows all three models.
-- ○ `lec12-object.pdf` p.63: mAP on PASCAL VOC jumps once CNNs arrive.
-
-**Transition:** reuse `lec12-object.pdf` p.64, "Is it possible to do detection in one shot?". At 0.2 s per image, Faster R-CNN reaches about 5 FPS, which is still not live video.
+Transition: now we know what the output should look like. How did object detection architectures learn to produce these boxes efficiently?
 
 ---
 
-## 6. One-stage detectors and YOLO
+### 5. From Sliding Windows to Two-Stage Detectors
 
-### 6.1 Two-stage vs one-stage ⭐ 🖼
-- Reuse `in4310` p.14 (two clean block diagrams).
-- ⚠ The slogan "one-stage = fast, two-stage = accurate" (`YOLO - Recitation.pdf` p.5) was true around 2016. Modern YOLO models close most of the accuracy gap, so present it as history, not as a rule.
+Tell this as a speed story: each model removes the slowest part of the previous one.
 
-### 6.2 The YOLO idea (v1) ⭐ 🖼
-- Reuse `lecture_9.pdf` p.105: grid → many boxes with confidences → final detections. This is the best single YOLO slide across the decks.
-- Reuse `lec12-object.pdf` p.66: 7×7 grid, 2 boxes per cell, output `7×7×30`, about 45 FPS vs about 7 FPS.
-- ○ `YOLO - Recitation.pdf` p.28 (the `7×7×30` tensor, colour-coded) suits students who want to see where the 30 numbers come from.
+#### 5.1 Sliding Window
 
-### 6.3 What we actually run: YOLOv8 ⭐ 🖼 (new slide — the biggest gap)
-None of the decks reaches YOLOv8. The recitation stops at v7/YOLOX, and `in4310` p.15 calls v8 "latest (2023)". Students need a bridge from v1 to the model in their code:
-- Input resized to **640×640**. Backbone → neck → head (the terms in `YOLO - Recitation.pdf` p.51 are fine, but **not its figure**; see §13).
-- Predictions at **3 scales** (strides 8/16/32 → 80×80 + 40×40 + 20×20 = **8,400 candidate boxes**).
-- Each candidate = 4 box numbers + 80 class scores. **Anchor-free**, with a **decoupled head** (○ `YOLO - Recitation.pdf` p.55 shows a decoupled head, from YOLOX).
-- 8,400 candidates → confidence filter → NMS → the handful of boxes you see. **This is the key message as a diagram.**
-- n / s / m = the same design at different widths and depths: a speed vs accuracy dial (see the §8 demo).
+Suggested slide:
 
-### 6.4 ○ Named only
-- SSD: multi-scale grids (`lecture-paola-object-detection.pdf` p.27).
-- DETR: transformers, no NMS (`lecture_9.pdf` p.106).
-- The YOLO family timeline (`YOLO - Recitation.pdf` p.24): adapt by adding v8 and later.
+- `lecture_9.pdf`, page 76
 
-**Transition:** *"YOLO just produced 8,400 boxes. We saw about five. Where did the rest go?"*
+Idea: classify many crops at many positions, scales, and aspect ratios.
 
----
+Problem: too many crops.
 
-## 7. Too many boxes: confidence and NMS
+#### 5.2 Region Proposals
 
-### 7.1 The problem 🖼
-- Reuse `in4310` p.32 (three overlapping boxes on one dog).
+Suggested slide:
 
-### 7.2 Confidence threshold
-- Drop boxes below a score, for example 0.25, which is the Ultralytics default.
-- ▶ The same frame at `conf=0.1 / 0.25 / 0.6` (new visual, generated in the notebook). Students see the precision vs recall trade-off **before** it has a name.
+- `lecture_9.pdf`, page 77
 
-### 7.3 Non-maximum suppression ⭐ 🖼
-- Reuse `lec12-object.pdf` p.73 (two horse boxes, 0.9 and 0.8) and p.74 (greedy algorithm, about 6 lines).
-- NMS runs **per class**, uses **IoU** from §4.5, and is part of **inference**. ⚠ `lec12` presents NMS *after* mAP, which reverses the real pipeline order.
-- ▶ Ultralytics `iou=` (default 0.7): raise or lower it on a crowded frame and watch duplicates appear or disappear.
+Idea: only classify regions likely to contain objects.
 
-**Transition:** *"Now every argument in `model(frame, conf=..., iou=..., classes=...)` has a meaning. Let's build the demo properly."*
+#### 5.3 R-CNN
 
----
+Suggested slide:
 
-## 8. YOLO walkthrough: image → video → camera ▶
+- `lecture_9.pdf`, page 85
 
-This is the detailed version of the opening hook. Code and notebook carry the implementation details, so **don't put code on slides**.
+Key point: about 2,000 CNN forward passes per image, so it is very slow.
 
-### 8.1 One image ⭐
-- Load model → predict → `results[0].plot()` → show.
-- **Code:** `deep learning cv/simple_object_detection.py`, L4 (load), L8 (predict), L10 (plot).
-- ⚠ L6 reads `saved_original_image.jpg`, which only exists if `read_image.py` ran first in the same working directory. Point it at `classical cv/images/download.jpg` instead.
+#### 5.4 Fast R-CNN
 
-### 8.2 Open the results object ⭐ (new notebook cell — no current code does this)
-- `boxes.xyxy`, `boxes.conf`, `boxes.cls`, `results[0].names`, `results[0].speed`.
-- Print a small table: class name, confidence, box. Then draw it **yourself** with `cv2.rectangle` / `cv2.putText` from §2.4 instead of `.plot()`. This proves students understand the output.
-- Crop each detection (`img[y1:y2, x1:x2]`) and save it. This covers the topic list's "extraction of detections and crops", which no current script does.
+Suggested slide:
 
-### 8.3 Video file ⭐
-- The same loop as §2.5, with inference inside it.
-- **Code:** `deep learning cv/multi_object_from_video.py`:
-  - L7: source
-  - L19: `classes=[0]`, class filtering (people only, despite the file name)
-  - L22–27: resize for display
-- Add per-frame **timestamps** (`cap.get(cv2.CAP_PROP_POS_MSEC)`) and log detections to a CSV. This was in the topic list and is not yet in the code. Session 05 needs it for telemetry sync.
-- Save the annotated output with `VideoWriter` (as in `object_counting.py`, L16–25).
+- `lecture_9.pdf`, page 91
 
-### 8.4 Live camera
-- **Code:** `deep learning cv/live_camera_feed.py`. It is the same code with `source = 0`.
-- Run it **locally**. In Colab there is no direct webcam stream, only single snapshots through JavaScript (Appendix A).
+Key point: run the CNN once, then crop from the feature map.
 
-### 8.5 ▶ Knobs to play with (5 min, students drive)
-- `conf`, `iou`, `classes`, `imgsz`.
-- `yolov8n` vs `yolov8s` vs `yolov8m` on the same clip: compare FPS and missed small objects. This is the one-stage speed/accuracy trade-off from §6, measured by students.
-- ○ `yolov8n-seg.pt`: the same call gives masks, a one-minute link back to the task slide in §4.1.
+#### 5.5 Faster R-CNN
 
-**Transition:** *"It looks good. But 'looks good' isn't a measurement. How would we score this detector?"*
+Suggested slides:
+
+- `lecture_9.pdf`, page 97
+- `lecture_9.pdf`, page 113
+
+Key point: learn the proposals too, using a Region Proposal Network.
+
+Briefly introduce anchors as reference box shapes at feature-map locations.
+
+#### 5.6 Why One-Stage Detectors Became Attractive
+
+Suggested slide:
+
+- `lecture-paola-object-detection.pdf`, page 23
+
+Use it as a speed comparison, but fix the title if adapting it because the chart includes R-CNN, Fast R-CNN, and Faster R-CNN.
+
+Transition:
+
+- `lec12-object.pdf`, page 64
+
+Even Faster R-CNN is not ideal for live video. Can detection happen in one shot?
 
 ---
 
-## 9. Is it any good? Evaluation and error analysis
+### 6. One-Stage Detectors and YOLO
 
-### 9.1 Is a detection right? ⭐ 🖼
-- Reuse `lec12-object.pdf` p.68: TP if IoU with ground truth > 0.5.
-- Then `in4310` p.44: the sheep picture labelled with FP, FN and TP.
+#### 6.1 Two-Stage vs One-Stage
 
-### 9.2 Precision and recall ⭐ 🖼
-- Reuse `in4310` p.45.
-- Tie it back to the §7.2 demo: a **lower `conf` raises recall and lowers precision**.
+Suggested slide:
 
-### 9.3 AP and mAP 🖼
-- Reuse `in4310` p.46 → p.47 → p.48 (PR curve → area → mean over classes).
-- Explain that "mAP@0.5" vs "mAP@0.5:0.95" (COCO) is about the IoU threshold.
-- ○ `model.val(data="coco8.yaml")` prints real mAP numbers from a tiny dataset. It is still inference, and it shows where the numbers on model cards come from.
+- `in4310_2023_slides_object_detection.pdf`, page 14
 
-### 9.4 Visual error analysis on our clip ⭐ 💬
-Pause the running clip on 3–4 frames and classify each error:
-- **False positive:** for example, a poster or reflection labelled as a person.
-- **Missed object:** small, distant, occluded or unusual viewpoint.
-- **Localization error:** right class, box too loose or tight (IoU < 0.5 counts as wrong).
-- **Duplicate:** NMS `iou` set too high.
-- **Not in the vocabulary:** an object that isn't one of the 80 COCO classes can **never** be detected, however good the model is. This leads straight into Session 05.
+Frame the old slogan carefully:
+
+- Historically, one-stage detectors were faster.
+- Historically, two-stage detectors were more accurate.
+- Modern YOLO models narrowed that gap, so do not present it as a permanent rule.
+
+#### 6.2 YOLO v1 Idea
+
+Suggested slides:
+
+- `lecture_9.pdf`, page 105
+- `lec12-object.pdf`, page 66
+
+Teach:
+
+- Divide image into a grid.
+- Predict boxes and class scores.
+- Filter many predictions into final detections.
+
+Optional:
+
+- `YOLO - Recitation.pdf`, page 28, if students need to see where the `7 x 7 x 30` tensor comes from.
+
+#### 6.3 What We Actually Run: YOLOv8
+
+New slide needed because the decks do not properly cover YOLOv8.
+
+Teach:
+
+- Input is commonly resized to `640 x 640`.
+- The model has a backbone, neck, and head.
+- Predictions are made at three scales.
+- For `640 x 640`, the grids are `80 x 80`, `40 x 40`, and `20 x 20`.
+- That gives 8,400 candidate boxes.
+- Candidates are filtered by confidence and NMS.
+- `n`, `s`, and `m` are model-size choices: faster/smaller versus slower/stronger.
+
+Recommended diagram:
+
+```text
+image
+-> YOLOv8
+-> 8,400 candidate boxes
+-> confidence threshold
+-> NMS
+-> final boxes
+```
+
+#### 6.4 Mention Briefly
+
+- SSD: multi-scale grids.
+- DETR: transformer-based detection without NMS.
+- YOLO family timeline: useful historically, but do not spend the session on version details.
+
+Transition: YOLO produced thousands of candidates. We only saw a few boxes. Where did the rest go?
 
 ---
 
-## 10. Beyond detection: tracking and counting ▶ ○
+### 7. Confidence and NMS
 
-- A detector works frame by frame and has no memory. Counting unique objects needs a **tracker** that links boxes across frames and assigns IDs. `model.track()` adds a tracker (ByteTrack/BoT-SORT) **on top of** YOLO, so the IDs do not come from YOLO itself.
-- **Code:** `deep learning cv/object_counting.py`, L34 (`track`, `classes=[39]` bottles) and L37–45 (count unique IDs).
-- 💬 Why does the count go up when a bottle is briefly hidden? ID switches. Raw unique-ID counting **over-counts**.
-- **Code:** `deep learning cv/vehicle_with_train.py`:
-  - L63: accept an ID only after 5 sightings, a simple fix for flicker
-  - L69–80: motion trails
-  - ⚠ The file name says "train", but it means *trail*. Rename it before class (Appendix A), because "train" contradicts the no-training scope.
+#### 7.1 The Problem
+
+Suggested slide:
+
+- `in4310_2023_slides_object_detection.pdf`, page 32
+
+Show overlapping boxes on the same object.
+
+#### 7.2 Confidence Threshold
+
+A confidence threshold removes boxes below a chosen score.
+
+Demo idea: run the same frame with:
+
+- `conf=0.1`
+- `conf=0.25`
+- `conf=0.6`
+
+Students should see the precision/recall trade-off before the terms are formally named.
+
+#### 7.3 Non-Maximum Suppression
+
+Suggested slides:
+
+- `lec12-object.pdf`, page 73
+- `lec12-object.pdf`, page 74
+
+Teach:
+
+- NMS runs during inference.
+- NMS usually runs per class.
+- NMS uses IoU.
+- A lower NMS IoU threshold removes more overlapping boxes.
+- A higher NMS IoU threshold keeps more overlapping boxes.
+
+Demo: change Ultralytics `iou=` on a crowded frame and watch duplicates appear or disappear.
+
+Transition: now the arguments in `model(frame, conf=..., iou=..., classes=...)` have meaning. Time to rebuild the opening demo properly.
 
 ---
 
-## 11. Wrap-up and bridge to Session 05
+### 8. YOLO Walkthrough: Image, Video, Camera
 
-### 11.1 Key takeaways
-- OpenCV is the input/output layer: frames in, boxes drawn, video out.
-- Classical CV finds *change*. Learned detectors find *objects of known classes*.
-- A detector outputs many scored boxes. **Confidence + NMS** pick the final ones, and you control both.
-- The architecture history is one idea repeated: **share computation and remove the slow stage** (R-CNN → Fast → Faster → one-stage).
-- Evaluation needs IoU + precision/recall. Look at the errors, not just the number.
-- A pretrained model can only answer with **its own classes**.
+This is the detailed version of the opening hook. Keep code in scripts or notebook cells, not on slides.
 
-### 11.2 Bridge 💬
-*"Our model has never seen a drone's-eye view and knows nothing about our targets. What would we need to change?"* The answer is labelled data and custom training, which is Session 05.
-- ○ Reuse `lec12-object.pdf` p.87 ("we still need lots of labeled examples") and p.88 (long tail of categories).
+#### 8.1 One Image
+
+Code:
+
+- `code/deep learning cv/simple_object_detection.py`
+
+Teach:
+
+- Load model.
+- Run prediction.
+- Plot results.
+- Save or display annotated image.
+
+Instructor note: the script reads `saved_original_image.jpg`, which only exists if `read_image.py` ran first in the same working directory. Prefer pointing it directly to `code/classical cv/images/download.jpg`.
+
+#### 8.2 Inspect the Results Object
+
+Add this as a notebook section because the current scripts do not show it clearly.
+
+Teach:
+
+- `boxes.xyxy`
+- `boxes.conf`
+- `boxes.cls`
+- `results[0].names`
+- `results[0].speed`
+
+Exercise:
+
+1. Print a small table with class name, confidence, and box.
+2. Draw boxes manually with `cv2.rectangle` and `cv2.putText`.
+3. Crop detections with `img[y1:y2, x1:x2]`.
+
+This proves students understand the output instead of only trusting `.plot()`.
+
+#### 8.3 Video File
+
+Code:
+
+- `code/deep learning cv/multi_object_from_video.py`
+
+Teach:
+
+- Same OpenCV video loop.
+- Inference goes inside the loop.
+- `classes=[0]` filters to people.
+- Add timestamps with `cap.get(cv2.CAP_PROP_POS_MSEC)`.
+- Save annotated output with `VideoWriter`.
+- Optional: log detections to CSV for later analysis.
+
+#### 8.4 Live Camera
+
+Code:
+
+- `code/deep learning cv/live_camera_feed.py`
+
+Run this locally. Colab does not provide a normal live webcam stream from `cv2.VideoCapture(0)`.
+
+#### 8.5 Knobs Students Can Change
+
+Let students drive a short experiment:
+
+- `conf`
+- `iou`
+- `classes`
+- `imgsz`
+- model size: `yolov8n`, `yolov8s`, `yolov8m`
+
+Compare FPS, missed small objects, false positives, and duplicate boxes.
+
+Optional: run `yolov8n-seg.pt` for a short bridge to segmentation.
+
+Transition: it looks good, but "looks good" is not a metric. How do we score it?
 
 ---
 
-## 12. Priorities and timing
+### 9. Evaluation and Error Analysis
 
-**Core (never cut):**
-- OpenCV I/O and the video loop
-- Motion detector run and its limits
-- Detector output and box formats
+#### 9.1 Is a Detection Correct?
+
+Suggested slides:
+
+- `lec12-object.pdf`, page 68
+- `in4310_2023_slides_object_detection.pdf`, page 44
+
+Teach:
+
+- True positive: correct class and enough overlap with the ground-truth box.
+- False positive: predicted object that should not be there.
+- False negative: missed object.
+- Localization error: right class, poor box.
+
+#### 9.2 Precision and Recall
+
+Suggested slide:
+
+- `in4310_2023_slides_object_detection.pdf`, page 45
+
+Connect to the confidence demo:
+
+- Lower confidence threshold usually raises recall and lowers precision.
+- Higher confidence threshold usually raises precision and lowers recall.
+
+#### 9.3 AP and mAP
+
+Suggested slides:
+
+- `in4310_2023_slides_object_detection.pdf`, pages 46-48
+
+Explain at a high level:
+
+- AP is area under the precision-recall curve for one class.
+- mAP averages AP over classes.
+- `mAP@0.5` and `mAP@0.5:0.95` differ by IoU thresholds.
+
+Optional: `model.val(data="coco8.yaml")` shows real metric output on a tiny dataset.
+
+#### 9.4 Visual Error Analysis
+
+Pause 3-4 frames from the running clip and label each issue:
+
+- False positive
+- Missed object
+- Loose or tight box
+- Duplicate detection
+- Object not in the COCO vocabulary
+
+Important point: a pretrained model can only predict its known classes. If the class is not in COCO, the model cannot output it.
+
+---
+
+### 10. Beyond Detection: Tracking and Counting
+
+Optional section.
+
+Code:
+
+- `code/deep learning cv/object_counting.py`
+- `code/deep learning cv/vehicle_with_train.py`
+
+Teach:
+
+- A detector works frame by frame.
+- Counting unique objects needs tracking.
+- `model.track()` adds a tracker on top of YOLO.
+- IDs come from the tracker, not YOLO itself.
+- ID switches can cause over-counting.
+
+Instructor note: `vehicle_with_train.py` appears to mean "trail", not "train". Rename before class if possible because the current name conflicts with the inference-only scope.
+
+---
+
+### 11. Wrap-Up and Bridge to Session 05
+
+Key takeaways:
+
+- OpenCV handles frames in, boxes drawn, and video out.
+- Classical CV can find change, but not object identity.
+- Learned detectors predict classes, boxes, and confidences.
+- Confidence threshold and NMS decide which boxes are shown.
+- Architecture progress is mostly about sharing computation and removing slow stages.
+- Evaluation requires IoU, precision, recall, and visual error analysis.
+- Pretrained models are limited to their training vocabulary.
+
+Bridge question:
+
+> Our model has never seen our custom target. What would we need to change?
+
+Expected answer: collect labeled data and train or fine-tune a detector. That is useful, but not essential for this session; it belongs in Session 05.
+
+Suggested bridge slides:
+
+- `lec12-object.pdf`, page 87
+- `lec12-object.pdf`, page 88
+
+---
+
+## 5. Code Map
+
+| Topic | File |
+|---|---|
+| Read/show/save image | `code/classical cv/read_image.py` |
+| Basic image processing | `code/classical cv/image_processing.py` |
+| Drawing annotations | `code/classical cv/annotation.py` |
+| Optional motion detector | `code/classical cv/burgler_presence.py` |
+| Optional motion detector output image | `code/classical cv/motion_frame_668.jpg` |
+| YOLO on one image | `code/deep learning cv/simple_object_detection.py` |
+| YOLO on video | `code/deep learning cv/multi_object_from_video.py` |
+| YOLO on live camera | `code/deep learning cv/live_camera_feed.py` |
+| Tracking/counting example | `code/deep learning cv/object_counting.py` |
+| Tracking trails example | `code/deep learning cv/vehicle_with_train.py` |
+| Local YOLO weights | `code/models/` |
+
+---
+
+## 6. Proposed Notebook Flow
+
+The notebook does not exist yet. If you create one, structure it to follow the lecture:
+
+| Notebook section | Content | Existing code to adapt |
+|---|---|---|
+| N0 Setup | imports, GPU check, model path, choose media | new |
+| N1 Images | read, show, crop, resize, gray, blur, Canny | `read_image.py`, `image_processing.py` |
+| N2 Drawing | rectangles, text, drawing boxes | `annotation.py` |
+| N3 Video loop | read/process/write frames | `live_camera_feed.py`, `object_counting.py` |
+| N4 Motion detector | optional frame differencing and contours | `burgler_presence.py` |
+| N5 Box formats | `xyxy`, `xywh`, normalized boxes, IoU | new |
+| N6 Confidence and NMS | same frame with different thresholds | new |
+| N7 YOLO image | predict, inspect result object, draw manually, crop | `simple_object_detection.py` |
+| N8 YOLO video | inference loop, class filter, timestamps, CSV, save MP4 | `multi_object_from_video.py` |
+| N9 Error analysis | FP, FN, duplicate, localization error | new |
+| N10 Tracking | optional counting/tracking | `object_counting.py`, `vehicle_with_train.py` |
+
+---
+
+## 7. Slide Reuse Guide
+
+Page numbers refer to PDF pages.
+
+### Core Slides
+
+| Deck | Pages | Use |
+|---|---:|---|
+| `lecture_9.pdf` | 30 | CV tasks overview |
+| `lec12-object.pdf` | 24 | Detection as variable number of boxes |
+| `lecture_9.pdf` | 67 | Class head + box head |
+| `lecture_9.pdf` | 71 | Variable output problem |
+| `lec12-object.pdf` | 69 | IoU formula |
+| `in4310_2023_slides_object_detection.pdf` | 35 | IoU intuition |
+| `lecture_9.pdf` | 76 | Sliding window problem |
+| `lecture_9.pdf` | 77 | Region proposals |
+| `lecture_9.pdf` | 85 | R-CNN |
+| `lecture_9.pdf` | 91 | Fast R-CNN |
+| `lecture_9.pdf` | 97, 113 | Faster R-CNN |
+| `lecture-paola-object-detection.pdf` | 23 | Speed comparison; adapt title |
+| `lec12-object.pdf` | 64 | Transition to one-shot detection |
+| `in4310_2023_slides_object_detection.pdf` | 14 | Two-stage vs one-stage |
+| `lecture_9.pdf` | 105 | YOLO grid to detections |
+| `lec12-object.pdf` | 66 | YOLO `7 x 7 x 30` |
+| `in4310_2023_slides_object_detection.pdf` | 32 | Overlapping predictions |
+| `lec12-object.pdf` | 73-74 | NMS |
+| `lec12-object.pdf` | 68 | TP/FP by IoU |
+| `in4310_2023_slides_object_detection.pdf` | 44-48 | FP/FN, precision, recall, AP, mAP |
+
+### Optional Slides
+
+| Deck | Pages | Use |
+|---|---:|---|
+| `lec12-object.pdf` | 29-31 | HOG pedestrian detector |
+| `lecture_9.pdf` | 69 | Multitask loss |
+| `in4310_2023_slides_object_detection.pdf` | 22-25 | Anchors and multi-scale features |
+| `lec12-object.pdf` | 63 | mAP before/after CNNs |
+| `YOLO - Recitation.pdf` | 28 | YOLOv1 output tensor |
+| `YOLO - Recitation.pdf` | 55 | Decoupled head idea |
+| `YOLO - Recitation.pdf` | 24 | YOLO timeline; adapt if used |
+| `lecture-paola-object-detection.pdf` | 27 | SSD |
+| `lecture_9.pdf` | 106 | DETR |
+| `lec12-object.pdf` | 87-88 | Need for labeled data; bridge to Session 05 |
+
+### New Slides Needed
+
+| # | Topic | Why |
+|---|---|---|
+| N1 | OpenCV arrays, BGR, coordinate origin | No current deck covers OpenCV |
+| N2 | Video frame loop | Makes all scripts easier to understand |
+| N3 | Classical vs learned detector | Optional contrast between motion detection and YOLO |
+| N4 | Box formats: `xyxy`, `xywh`, normalized | Existing decks use inconsistent notation |
+| N5 | YOLOv8 inference pipeline | Existing decks do not properly cover YOLOv8 |
+| N6 | Same frame at several `conf` values | Makes precision/recall visible |
+| N7 | `yolov8n/s/m` speed and quality comparison | Lets students measure the trade-off |
+
+### Slides to Avoid or Use Carefully
+
+- Skip admin, transformer recap, semantic segmentation, Mask R-CNN, saliency, and pose slides from `lecture_9.pdf`.
+- Skip detailed RoI pooling mechanics unless students ask.
+- Avoid long YOLO v2-v7 internals from `YOLO - Recitation.pdf`; they are too detailed for this session.
+- Do not use `YOLO - Recitation.pdf`, page 51, as a YOLOv5 architecture figure. The figure is misleading; use only the backbone/neck/head terminology.
+- Be careful with box notation in `in4310_2023_slides_object_detection.pdf`, pages 4 and 7. It conflicts with the code's `xyxy` convention.
+- `lecture_9.pdf` uses `224 x 224` for R-CNN warped input, while the original R-CNN paper uses `227 x 227`. This detail does not matter for this lecture; avoid showing conflicting versions.
+
+---
+
+## 8. Pre-Session Checklist
+
+### Media and Demos
+
+- [ ] Choose one licensed running clip for the whole session.
+- [ ] Test the clip locally.
+- [ ] Test the clip in Colab if Colab will be used.
+- [ ] Prepare a pre-rendered annotated MP4 for the hook.
+- [ ] Prepare 3-4 paused frames for error analysis.
+
+### Environment
+
+- [ ] Install `ultralytics`.
+- [ ] Install `opencv-python`.
+- [ ] Install `lap` if using `model.track()`.
+- [ ] Confirm local weights load from `code/models/`.
+- [ ] Confirm whether students use local machines or Colab.
+- [ ] If using Colab, replace `cv2.imshow` with notebook-safe display code.
+
+### Code Fixes Recommended Before Teaching
+
+- [ ] Fix image paths in `read_image.py` and `image_processing.py`.
+- [ ] Avoid paths like `lec_1\images\download.jpg`; use paths relative to the script.
+- [ ] Make GPU-safe tensor conversion with `.cpu().numpy()` or `.int().tolist()`.
+- [ ] Add `cap.isOpened()` checks in video scripts.
+- [ ] Rename `vehicle_with_train.py` to something like `vehicle_tracking_trails.py`.
+- [ ] Add `__pycache__/` to `.gitignore`.
+- [ ] Avoid saving hundreds of motion frames from `burgler_presence.py` unless that is intentional.
+
+### Known Missing or Fragile Assets
+
+- `street2.mp4`, `bottle.mp4`, and `traffic.mp4` are referenced by scripts but are not in the repo.
+- `people_with_train.py` exists only as a compiled `.pyc` file under `__pycache__`; the source file is missing.
+- `exercises/notebook/` currently contains only `.gitkeep`.
+- `exercises/session-03-quiz.docx` is empty and appears to have old numbering.
+
+---
+
+## 9. Colab Notes
+
+Colab changes the practical flow:
+
+- `cv2.imshow` does not work.
+- Use `cv2_imshow` for still images.
+- For video, write an MP4 and play it after processing.
+- `cv2.VideoCapture(0)` does not access the student's real webcam as a normal live stream.
+- Uploaded clips should be short, preferably 30 seconds or less and 720p or lower.
+- `results[0].plot()` returns BGR; convert to RGB before displaying with matplotlib.
+- Some output codecs do not play inline. Re-encode to H.264 if needed.
+
+Recommended rule:
+
+- Local machine: live camera demo.
+- Colab: uploaded video demo.
+
+---
+
+## 10. Priority Guide
+
+Never cut:
+
+- OpenCV image/video I/O
+- Drawing boxes and labels
+- Detector outputs and box formats
 - IoU
-- The R-CNN → one-stage story at the level of one slide per step
-- YOLOv8 bridge slide
-- Confidence + NMS
-- Results object, video inference, saving
-- Precision/recall + visual error analysis
+- Confidence threshold and NMS
+- YOLO result object
+- YOLO video inference
+- Precision/recall and visual error analysis
 
-**Brief (one or two minutes, a slide or a sentence):**
+Can be brief:
+
+- Motion detector and its limitations
 - Multitask loss
 - Anchors
-- AP/mAP formula details
+- AP/mAP math details
 - SSD and DETR
-- Model sizes n/s/m
+- Model size comparison
 
-**Optional (cut first, in this order):**
-1. §10 tracking and counting
-2. HOG baseline
+Cut first:
+
+1. Tracking and counting
+2. HOG pedestrian detector
 3. `model.val()`
 4. Segmentation model
-5. RPN detail slides
-6. YOLO v2–v7 history
-
-**Explicitly out of scope today:** training, loss functions, anchor matching, focal loss, data augmentation. All of these belong to Session 05 or are not needed.
+5. RPN details
+6. YOLO version history
 
 ---
 
-## 13. Slide reuse map
+## 11. Resources
 
-Page numbers are **PDF pages**. They equal the printed slide numbers except in `lecture-paola-object-detection.pdf`, which has none.
-
-### Reuse — core
-
-| Deck | PDF page(s) | Topic | Lecture § | Action | Why |
-|---|---|---|---|---|---|
-| `lecture_9.pdf` | 30 | CV tasks: classification / semantic seg. / detection / instance seg. | 4.1 | Reuse as-is | Clearest task comparison. `YOLO - Recitation.pdf` p.4 duplicates it, so skip that one. |
-| `lec12-object.pdf` | 24 | Detection: unbounded number of boxes | 4.1 | Reuse as-is | States the core challenge in one picture |
-| `lecture_9.pdf` | 67 | Single object: class head + box head | 4.2 | Reuse as-is | Simple two-head diagram |
-| `lecture_9.pdf` | 71 | Multiple objects, variable output size | 4.3 | Reuse as-is | Motivates every architecture that follows |
-| `lec12-object.pdf` | 69 | IoU formula | 4.5 | Reuse as-is | Clean colour-coded formula |
-| `in4310_2023_slides_object_detection.pdf` | 35 | IoU: poor / good / excellent | 4.5 | Reuse as-is | Builds intuition for thresholds |
-| `lecture_9.pdf` | 76 | Sliding window + "very expensive" | 5.1 | Reuse as-is | Final build of p.72–76; skip p.72–75 |
-| `lecture_9.pdf` | 77 | Region proposals (selective search) | 5.2 | Reuse as-is | Correct and concise |
-| `lecture_9.pdf` | 85 | "Slow" R-CNN with problem + idea | 5.3 | Reuse as-is | Final build of p.78–85; one slide tells the whole step |
-| `lecture_9.pdf` | 91 | Fast R-CNN | 5.4 | Reuse as-is | Final build of p.86–91 |
-| `lecture_9.pdf` | 97 | Region Proposal Network | 5.5 | Reuse as-is | Final build of p.92–97 |
-| `lecture_9.pdf` | 113 | Faster R-CNN overview | 5.5 | Reuse, move | Sits in the instance-seg. part of the deck but is the best overview |
-| `lecture-paola-object-detection.pdf` | 23 | Test-time speed R-CNN / Fast / Faster | 5.6 | **Adapt** | Title says "RCNN vs Fast-RCNN" but the chart has three models; fix the title |
-| `lec12-object.pdf` | 64 | "Is it possible to do detection in one shot?" | 5→6 | Reuse as-is | A ready-made transition slide |
-| `in4310_2023_slides_object_detection.pdf` | 14 | Two-stage vs one-stage block diagrams | 6.1 | Reuse as-is | Simplest comparison |
-| `lecture_9.pdf` | 105 | YOLO: grid → boxes → final detections | 6.2 | Reuse as-is | Best YOLO visual; p.100–104 are its builds. `in4310` p.34 and the YOLO paper figure duplicate it |
-| `lec12-object.pdf` | 66 | YOLO detector: 7×7×30, speed vs accuracy | 6.2 | Reuse as-is | Gives concrete numbers |
-| `in4310_2023_slides_object_detection.pdf` | 32 | Multiple overlapping predictions | 7.1 | Reuse as-is | The NMS hook |
-| `lec12-object.pdf` | 73–74 | NMS idea + greedy algorithm | 7.3 | Reuse as-is | Show **before** evaluation (the deck has them after) |
-| `lec12-object.pdf` | 68 | TP/FP decided by IoU > 0.5 | 9.1 | Reuse as-is | Links IoU to evaluation |
-| `in4310_2023_slides_object_detection.pdf` | 44–48 | TP/FP/FN → precision/recall → PR curve → AP → mAP | 9.1–9.3 | Reuse as-is | A clean consecutive sequence |
-
-### Reuse — optional
-
-| Deck | PDF page(s) | Topic | Lecture § | Action | Why |
-|---|---|---|---|---|---|
-| `lec12-object.pdf` | 29–31 | HOG pedestrian detector | 3.3 | Reuse as-is | Classical-detection baseline |
-| `lecture_9.pdf` | 69 | Multitask loss | 4.2 | Reuse as-is | Only if students ask how it learns |
-| `lec12-object.pdf` | 27 | Sliding window, multiple scales | 5.1 | Reuse as-is | Alternative to `lecture_9` p.76 |
-| `in4310_2023_slides_object_detection.pdf` | 22–25 | Anchors on the feature map, multi-scale | 5.5 / 6.3 | Reuse as-is | Explains anchors and why scale matters; note YOLOv8 is anchor-free |
-| `lec12-object.pdf` | 63 | mAP before/after CNNs | 5.6 | Reuse as-is | Motivation chart |
-| `YOLO - Recitation.pdf` | 28 | YOLOv1 output tensor 7×7×30 | 6.2 | Reuse as-is | For the curious |
-| `YOLO - Recitation.pdf` | 55 | Decoupled head (YOLOX) | 6.3 | Adapt | The idea YOLOv8 inherits; caption it as such |
-| `YOLO - Recitation.pdf` | 24 | YOLO family timeline | 6.4 | Adapt | Ends at YOLOX/v5; add v8 and later |
-| `lecture-paola-object-detection.pdf` | 27 | SSD multi-scale grids | 6.4 | Reuse as-is | Named only |
-| `lecture_9.pdf` | 106 | DETR | 6.4 | Reuse as-is | One slide on "beyond YOLO" |
-| `lec12-object.pdf` | 87–88 | Need for labelled data; long tail | 11.2 | Reuse as-is | Bridge to Session 05 |
-
-### Skip
-
-| Deck | PDF page(s) | Reason |
-|---|---|---|
-| `lecture_9.pdf` | 1–29 | Admin, transformer recap, ViT: off-topic |
-| `lecture_9.pdf` | 32–63 | Semantic segmentation and upsampling: off-topic today |
-| `lecture_9.pdf` | 114–147 | Mask R-CNN, saliency, CAM/Grad-CAM: off-topic |
-| `lec12-object.pdf` | 1–23 | Scene-understanding discussion: interesting but long, and p.2 is course admin |
-| `lec12-object.pdf` | 33, 35 | Present **Edge Boxes** under a "Selective search" heading (they are different methods); also duplicates |
-| `lec12-object.pdf` | 45–48 | RoI pooling mechanics: too detailed for the goal |
-| `lec12-object.pdf` | 70–72 | p.70 duplicates `in4310` p.46–48; p.71 is an empty animation build |
-| `lec12-object.pdf` | 76–86 | Instance segmentation and pose |
-| `in4310_2023_slides_object_detection.pdf` | 4, 6–7 | Centre-row/column box notation `(b_r, b_c, b_h, b_w)` conflicts with the code's `xyxy`; use the new box-format slide |
-| `in4310_2023_slides_object_detection.pdf` | 15 | Lists **Swin Transformer** as a one-stage detector (it is a backbone) and calls YOLOv8 "latest" |
-| `in4310_2023_slides_object_detection.pdf` | 26–31, 37–42 | FPN, anchor matching, hard negatives, focal loss: training detail |
-| `lecture-paola-object-detection.pdf` | 1–22, 24–26, 28 | Duplicates the CS231n sequence (several figures are adapted from CS231n 2017) |
-| `YOLO - Recitation.pdf` | 2–3 | Two conflicting agendas, titled "Intro to Image Segmentation" / "Image Processing" |
-| `YOLO - Recitation.pdf` | 7 | Lists CIFAR and STL-10 as usable for detection; they are classification datasets with no boxes |
-| `YOLO - Recitation.pdf` | 22, 66 | Blank grey placeholder slides |
-| `YOLO - Recitation.pdf` | 29 | YOLOv1 loss: training only |
-| `YOLO - Recitation.pdf` | 31–50, 52–65 | v2–v7 internals: far too much detail; v7 also appears before v6 |
-| `YOLO - Recitation.pdf` | 50 | Says YOLOv5 used "int16 training"; it is FP16 mixed precision |
-| `YOLO - Recitation.pdf` | 51 | **Misleading figure:** labelled YOLOv5 architecture, but the image is EfficientDet's BiFPN ("EfficientNet backbone"). Reuse only the backbone/neck/head bullet text |
-| `YOLO - Recitation.pdf` | 67–82 | Lists MobileNet/SqueezeNet/SIFT as "detection" SOTA; segmentation losses: off-topic |
-
-Minor inconsistency to be aware of: R-CNN's warped input size is 224×224 in `lecture_9.pdf` p.80 but 227×227 in `lecture-paola-object-detection.pdf` p.14. The original paper uses 227. It doesn't matter for this session; just don't show both.
-
-### New slides or visuals needed (real gaps only)
-
-| # | Topic | § | Why it's needed |
-|---|---|---|---|
-| N1 | OpenCV in one slide: arrays, BGR, coordinate origin | 2.1 | No deck covers OpenCV |
-| N2 | Video as a frame loop (read → process → show/write → release) | 2.5 | Structures every practical script |
-| N3 | Classical vs learned detector comparison table | 3.3 | Turns the motion demo into the motivation for §4 |
-| N4 | One box in three formats (`xyxy` / `xywh` / normalized) | 4.4 | Decks use conflicting notation; the code uses `xyxy` |
-| N5 | **"What we actually run: YOLOv8"**: 640 input, 3 scales, 8,400 candidates → conf → NMS | 6.3 | Decks stop at v7/YOLOX; this connects theory to the code |
-| N6 | The same frame at `conf` 0.1 / 0.25 / 0.6 | 7.2 | Shows the precision/recall trade-off visually; generate it from the notebook |
-| N7 | n / s / m FPS vs detections on the same frame | 8.5 | A measured speed/accuracy trade-off, using local weights |
-
----
-
-## Appendix A — Practical issues to fix before teaching
-
-### Files that are missing or referenced but unavailable
-- **Video files are not in the repo:** `street2.mp4` (`multi_object_from_video.py` L7), `bottle.mp4` (`object_counting.py` L15) and `traffic.mp4` (`vehicle_with_train.py` L10). Their contents are unknown. Choose and commit one licensed running clip, or document where to download it.
-- `people_with_train.py` exists only as a stale `__pycache__/people_with_train.cpython-313.pyc`. The source file is **not available**, so it isn't reviewed here.
-- **No notebook exists yet.** `exercises/notebook/` contains only `.gitkeep`. Appendix B proposes notebook sections.
-- `exercises/session-03-quiz.docx` is an **empty 0-byte file**, and its name refers to the old session numbering.
-- `__pycache__/` folders are present in `code/`. Add them to `.gitignore`.
-
-### Path and dependency bugs
-- `read_image.py` L3 and `image_processing.py` L3 use `'lec_1\images\download.jpg'`. The `lec_1` folder doesn't exist (the image is at `classical cv/images/download.jpg`), and backslashes break on Linux/Colab. Because `imread` returns `None` silently, `resize` then crashes. Fix: build the path from `__file__` with `os.path.join` or `pathlib`.
-- `simple_object_detection.py` L6 depends on `saved_original_image.jpg` written by `read_image.py` into the current directory.
-- `YOLO("yolov8n.pt")` downloads weights into the working directory and ignores `code/models/`. Offline classrooms need the path `code/models/yolov8n.pt`. Also consider not committing the ~88 MB of `.pt` files (git LFS, or a download step).
-- `model.track()` needs the `lap` package. It is **not installed locally** (checked: ultralytics 8.4.84 and OpenCV 4.13 are present; `lap` is missing). Ultralytics tries to auto-install it on first use, which fails without internet. Run `pip install lap` beforehand.
-
-### GPU / Colab breakages
-- `object_counting.py` L40 and `vehicle_with_train.py` L54 call `.numpy()` on tensors. On a **GPU (Colab)** these are CUDA tensors and the call raises an error. Use `.cpu().numpy()` or `.int().tolist()`.
-- `cv2.imshow` does not work in Colab. Use `from google.colab.patches import cv2_imshow` for still images. For video, **don't display frame by frame**: write an MP4 and play it at the end.
-- `results[0].plot()` returns **BGR**. Displaying it with matplotlib gives blue faces, so convert with `cv2.cvtColor(..., cv2.COLOR_BGR2RGB)`.
-- **Webcam:** `cv2.VideoCapture(0)` has no camera in Colab (it runs on a remote VM). The JavaScript snapshot workaround grabs single frames, not a live stream. **Plan: live camera = local machine only. Colab = uploaded video.**
-- **Uploaded video in Colab:** use `files.upload()` or mount Drive, and keep clips short (≤30 s, ≤720p) so CPU fallback stays usable. Check `cap.isOpened()` after opening.
-- **Output codecs:** `XVID`/`.avi` (`object_counting.py` L22) and `mp4v` (`vehicle_with_train.py` L20) usually won't play inline in a browser or Colab. Re-encode to H.264 with `ffmpeg -vcodec libx264` before showing, or use Ultralytics `save=True`.
-
-### Logic and teaching risks
-- `burgler_presence.py`:
-  - L57–58 saves a JPG for **every** frame with motion, which means hundreds of files in a minute.
-  - The area threshold (L45) depends on resolution.
-  - There is no blur before differencing, so the output is noisy.
-  - Mention these points or fix them; they are themselves good discussion points.
-- `multi_object_from_video.py` filters to people only (L19), despite its name.
-- `object_counting.py`: the unique-ID count over-counts on ID switches. The `import numpy` inside the loop (L38) is unused. `FONT_HERSHEY_SCRIPT_SIMPLEX` is a cursive font, which is hard to read on a projector.
-- `vehicle_with_train.py`: rename it, for example to `vehicle_tracking_trails.py`. "train" here means *trail*, and with an inference-only scope the name will confuse students.
-- No `cap.isOpened()` check in `live_camera_feed.py` or `multi_object_from_video.py`. A missing camera or file exits silently.
-- Naming: this folder is `04-…`, but the root `README.md` still calls this session "Session 3", and the `03-…` README is headed "Session 2". Align the numbering across the repo.
-
-### Pre-session checklist
-- [ ] One running clip committed or downloadable; tested locally and in Colab
-- [ ] Pre-rendered annotated MP4 for the hook (webcam fallback)
-- [ ] `pip install ultralytics opencv-python lap` done on the teaching machine; weights loaded from `code/models/`
-- [ ] Image paths fixed; `.numpy()` calls made GPU-safe
-- [ ] Colab notebook uses `cv2_imshow`, writes video instead of streaming, and has an upload cell
-
----
-
-## Appendix B — Map to code and (proposed) notebook
-
-The notebook doesn't exist yet. The proposed sections below follow the session flow so slides and notebook complement each other: slides carry the ideas, the notebook carries the implementation.
-
-| Lecture § | Proposed notebook section | Existing code |
-|---|---|---|
-| 1 | N0 Setup: install, GPU check, load weights from `models/`, upload/choose clip | — |
-| 2.2–2.3 | N1 Images: read, show, crop, resize, gray, blur, Canny | `classical cv/read_image.py`, `image_processing.py` |
-| 2.4 | N2 Drawing on images | `classical cv/annotation.py` |
-| 2.5 | N3 Video loop: read, process, write | `deep learning cv/live_camera_feed.py` L9–28; `object_counting.py` L16–25 |
-| 3 | N4 Motion detector | `classical cv/burgler_presence.py` |
-| 4.4–4.5 | N5 Box formats + `iou()` by hand | — (new) |
-| 7 | N6 Confidence and NMS knobs on one frame | — (new) |
-| 8.1–8.2 | N7 YOLO on an image; read the results object; draw yourself; save crops | `deep learning cv/simple_object_detection.py` + new cells |
-| 8.3–8.5 | N8 YOLO on video: class filter, timestamps, CSV log, save MP4; model-size comparison | `deep learning cv/multi_object_from_video.py` + new cells |
-| 8.4 | (local only) live camera | `deep learning cv/live_camera_feed.py` |
-| 9.4 | N9 Error analysis: pause frames, label FP/FN/localization errors | — (new) |
-| 10 | N10 ○ Tracking and counting | `deep learning cv/object_counting.py`, `vehicle_with_train.py` |
-
-**Theory-only, so slides or whiteboard material:** 4.1–4.3, 5.1–5.6, 6.1–6.4, 9.1–9.3, 11.
-
-**Further reading:** see `resources.md`, which includes the Computer Vision Bootcamp and its OpenCV / pretrained-YOLO code repository.
+See `resources.md` for external course links and the Computer Vision Bootcamp reference repository.
