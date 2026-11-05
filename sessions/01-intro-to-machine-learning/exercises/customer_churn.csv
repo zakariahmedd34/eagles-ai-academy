@@ -1,0 +1,2246 @@
+customer_id,gender,senior_citizen,tenure_months,contract_type,internet_service,monthly_charges,total_charges,num_support_calls,payment_method,signup_date,cancellation_reason,churn
+C1540,Male,0,26,Month-to-month,DSL,33.8,878.80,2.0,Electronic check,2023-08-12,,No
+C1472,Female,0,72,Month-to-month,No,16.7,1202.40,4.0,Electronic check,2019-11-01,,No
+C0738,Male,0,72,Two year,DSL,,3039.12,3.0,Credit card,2019-11-01,,No
+C0689,Male,0,33,Month-to-month,Fiber optic,62.76,2071.08,3.0,Electronic check,2023-01-14,,No
+C0061,Male,0,30,Month-to-month,Fiber optic,78.51,2355.30,1.0,Credit card,2023-04-14,,No
+C0640,Female,0,70,Month-to-month,No,,1201.20,1.0,Mailed check,2019-12-31,,No
+C1206,Female,0,50,Two year,DSL,,2108.00,2.0,Bank transfer,2021-08-22,,No
+C1071,Male,0,41,Month-to-month,DSL,50.89,2086.49,2.0,Electronic check,2022-05-19,,No
+C0745,Male,0,10,Month-to-month,Fiber optic,89.71,897.10,1.0,Electronic check,2024-12-04,Poor service,Yes
+C1096,Male,0,59,One year,DSL,49.82,2939.38,1.0,Credit card,2020-11-25,,No
+C0817,Female,1,18,One year,Fiber optic,80.15,1442.70,2.0,Electronic check,2024-04-08,,No
+C0373,Female,0,44,Month-to-month,Fiber optic,60.71,2671.24,1.0,Electronic check,2022-02-18,,No
+C0611,Female,0,60,One year,Fiber optic,68.47,4108.20,1.0,Electronic check,2020-10-26,,No
+C1284,Female,0,72,One year,Fiber optic,81.63,5877.36,1.0,Mailed check,2019-11-01,,No
+C1049,Female,1,36,Two year,DSL,29.93,1077.48,1.0,Bank transfer,2022-10-16,,No
+C0480,Male,1,14,Month-to-month,Fiber optic,77.05,1078.70,3.0,Electronic check,2024-08-06,,No
+C1079,Male,1,36,Month-to-month,No,15.0,540.00,0.0,Bank transfer,2022-10-16,,No
+C1977,Female,0,19,Two year,DSL,45.93,872.67,0.0,Mailed check,2024-03-09,,No
+C1820,Male,0,32,One year,Fiber optic,76.96,2462.72,0.0,Bank transfer,2023-02-13,,No
+C1531,Female,0,12,One year,Fiber optic,72.14,865.68,2.0,Mailed check,2024-10-05,,No
+C2028,Male,1,51,Month-to-month,DSL,,1683.51,0.0,Mailed check,2021-07-23,,No
+C0052,Male,0,12,One year,Fiber optic,73.38,880.56,1.0,Credit card,2024-10-05,,No
+C1012,Male,0,32,Month-to-month,Fiber optic,65.25,2088.00,0.0,Electronic check,2023-02-13,Poor service,Yes
+C2154,Female,0,67,Two year,DSL,30.14,2019.38,3.0,Mailed check,2020-03-30,,No
+C0475,Female,0,32,Month-to-month,Fiber optic,72.62,2323.84,0.0,Credit card,2023-02-13,,No
+C0641,Female,0,22,One year,DSL,40.45,889.90,0.0,Mailed check,2023-12-10,,No
+C1236,Female,1,23,Month-to-month,No,25.09,577.07,0.0,Mailed check,2023-11-10,,No
+C0329,Female,0,29,Month-to-month,Fiber optic,69.12,2004.48,,Electronic check,2023-05-14,,No
+C0342,Male,0,45,Month-to-month,DSL,48.43,2179.35,2.0,Electronic check,2022-01-19,,No
+C1771,Male,0,62,Month-to-month,DSL,45.36,2812.32,2.0,Mailed check,2020-08-27,,No
+C0035,Male,0,8,Month-to-month,DSL,41.16,329.28,1.0,Credit card,2025-02-02,,No
+C1684,Female,0,13,One year,DSL,41.75,542.75,3.0,Mailed check,2024-09-05,,No
+C0413,Female,0,19,One year,Fiber optic,80.1,1521.90,3.0,Mailed check,2024-03-09,,No
+C1596,Male,0,56,Month-to-month,DSL,55.02,3081.12,1.0,Bank transfer,2021-02-23,,No
+C1547,Female,0,8,One year,Fiber optic,78.53,628.24,1.0,Bank transfer,2025-02-02,,No
+C0008,Male,0,33,Two year,Fiber optic,77.55,2559.15,0.0,Electronic check,2023-01-14,,No
+C0569,Female,0,59,Two year,No,19.98,1178.82,1.0,Credit card,2020-11-25,,No
+C0654,Female,0,1,One year,DSL,,52.02,1.0,Credit card,2025-08-31,,No
+C1269,Male,0,27,One year,DSL,55.98,1511.46,3.0,Bank transfer,2023-07-13,,No
+C1681,Male,0,25,Month-to-month,Fiber optic,66.48,1662.00,2.0,Credit card,2023-09-11,,No
+C1477,Male,0,16,One year,Fiber optic,70.3,1124.80,3.0,Mailed check,2024-06-07,,No
+C0205,Female,0,45,Two year,Fiber optic,80.52,3623.40,2.0,Electronic check,2022-01-19,,No
+C0804,Female,0,4,Month-to-month,DSL,43.15,172.60,,Electronic check,2025-06-02,,No
+C0364,Female,0,19,Month-to-month,Fiber optic,71.85,1365.15,1.0,Mailed check,2024-03-09,,No
+C1632,Female,0,52,One year,No,15.0,780.00,1.0,Mailed check,2021-06-23,,No
+C0375,Female,0,50,One year,DSL,34.06,1703.00,2.0,Mailed check,2021-08-22,,No
+C0428,Male,0,72,Month-to-month,No,20.65,1486.80,0.0,Electronic check,2019-11-01,,No
+C0722,Female,1,32,Month-to-month,DSL,35.86,1147.52,3.0,Electronic check,2023-02-13,,No
+C0514,Female,1,34,Month-to-month,No,23.75,807.50,4.0,Electronic check,2022-12-15,,No
+C1114,Male,1,25,Month-to-month,Fiber optic,71.56,1789.00,1.0,Mailed check,2023-09-11,,No
+C0013,Male,0,37,Two year,DSL,,1621.71,0.0,Electronic check,2022-09-16,,No
+C0448,Female,0,13,Month-to-month,No,29.06,377.78,2.0,Electronic check,2024-09-05,,No
+C1993,Female,0,29,Month-to-month,Fiber optic,77.75,2254.75,0.0,Mailed check,2023-05-14,,No
+C2011,Female,0,47,Two year,DSL,20.04,941.88,4.0,Credit card,2021-11-20,,No
+C0703,Female,0,41,Month-to-month,Fiber optic,80.99,3320.59,1.0,Credit card,2022-05-19,Price,Yes
+C0233,Female,0,32,Two year,Fiber optic,81.9,2620.80,2.0,Electronic check,2023-02-13,,No
+C1126,Male,0,28,month-to-month ,Fiber optic,85.53,2394.84,1.0,Mailed check,2023-06-13,,No
+C1667,Male,0,11,One year,Fiber optic,75.62,831.82,1.0,Mailed check,2024-11-04,,No
+C1287,Male,1,32,Month-to-month,Fiber optic,62.39,1996.48,2.0,Mailed check,2023-02-13,,No
+C0207,Male,0,2,One year,No,16.14,32.28,2.0,Credit card,2025-08-01,,No
+C0922,Female,0,15,One year,DSL,40.47,607.05,2.0,Credit card,2024-07-07,,No
+C0271,Male,0,17,Month-to-month,Fiber optic,53.27,905.59,4.0,Electronic check,2024-05-08,,No
+C0427,Male,0,28,Two year,No,15.0,420.00,1.0,Bank transfer,2023-06-13,,No
+C2183,Male,0,29,,Fiber optic,75.0,2175.00,3.0,Electronic check,2023-05-14,Poor service,Yes
+C0740,Female,0,32,Month-to-month,Fiber optic,78.23,2503.36,5.0,Bank transfer,2023-02-13,,No
+C0706,Male,1,72,One year,Fiber optic,68.93,4962.96,3.0,Bank transfer,2019-11-01,,No
+C1239,Male,0,50,Month-to-month,DSL,30.89,1544.50,1.0,Bank transfer,2021-08-22,,No
+C0736,Female,0,23,Month-to-month,DSL,41.62,957.26,0.0,Mailed check,2023-11-10,,No
+C0682,Male,1,47,Month-to-month,Fiber optic,70.72,3323.84,2.0,Credit card,2021-11-20,,No
+C1197,Female,0,39,One year,DSL,47.1,1836.90,3.0,Mailed check,2022-07-18,,No
+C1226,Male,0,43,One year,Fiber optic,57.94,2491.42,3.0,Mailed check,2022-03-20,,No
+C0055,Male,1,35,One year,Fiber optic,61.19,2141.65,5.0,Credit card,2022-11-15,,No
+C1233,Male,0,45,One year,Fiber optic,83.17,3742.65,0.0,Credit card,2022-01-19,,No
+C1929,Male,0,57,Month-to-month,Fiber optic,61.59,3510.63,1.0,Credit card,2021-01-24,,No
+C0376,Male,1,11,One year,DSL,42.89,471.79,1.0,Credit card,2024-11-04,,No
+C1966,Female,0,60,Month-to-month,Fiber optic,63.35,3801.00,2.0,Mailed check,2020-10-26,,No
+C1759,Male,1,29,Month-to-month,Fiber optic,82.74,2399.46,0.0,Electronic check,2023-05-14,,No
+C1646,Male,0,15,Two year,Fiber optic,75.35,1130.25,4.0,Mailed check,2024-07-07,,No
+C0280,Female,0,24,One year,Fiber optic,75.83,1819.92,2.0,Bank transfer,2023-10-11,,No
+C2072,Male,0,39,Month-to-month,DSL,45.58,1777.62,0.0,Credit card,2022-07-18,,No
+C1565,Female,1,13,Two year,Fiber optic,76.28,991.64,2.0,Credit card,2024-09-05,,No
+C2165,Male,0,10,Month-to-month,Fiber optic,73.12,731.20,,Mailed check,2024-12-04,Competitor offer,Yes
+C1180,Male,0,41,One year,Fiber optic,64.41,2640.81,1.0,Mailed check,2022-05-19,,No
+C0047,Female,0,5,Two year,Fiber optic,76.05,380.25,0.0,Mailed check,2025-05-03,,No
+C0111,Female,0,22,Month-to-month,Fiber optic,74.06,1629.32,3.0,Electronic check,2023-12-10,,No
+C1795,Male,1,28,One year,DSL,28.82,806.96,0.0,Bank transfer,2023-06-13,,No
+C0994,Female,0,31,One year,Fiber optic,80.18,2485.58,3.0,Mailed check,2023-03-15,,No
+C1135,Male,0,56,Month-to-month,Fiber optic,72.23,4044.88,0.0,Mailed check,2021-02-23,,No
+C0789,Male,0,48,Month-to-month,Fiber optic,83.85,4024.80,0.0,Credit card,2021-10-21,,No
+C1969,Female,0,11,Month-to-month,DSL,40.16,441.76,0.0,Credit card,2024-11-04,,No
+C1471,Female,0,63,Month-to-month,DSL,66.57,4193.91,4.0,Mailed check,2020-07-28,,No
+C0621,Female,1,68,One year,DSL,46.31,3149.08,2.0,Electronic check,2020-02-29,,No
+C0858,Female,0,72,Month-to-month,No,17.06,1228.32,2.0,Bank transfer,2019-11-01,,No
+C1139,Female,0,17,One year,Fiber optic,76.71,1304.07,5.0,Bank transfer,2024-05-08,Moved away,Yes
+C0464,Male,0,28,Month-to-month,Fiber optic,,1926.68,3.0,Electronic check,2023-06-13,,No
+C1383,Female,0,18,Month-to-month,No,15.0,270.00,2.0,Electronic check,2024-04-08,,No
+C0842,Male,0,23,Two year,No,30.17,693.91,0.0,Mailed check,2023-11-10,,No
+C0121,Male,1,72,Two year,No,15.0,1080.00,1.0,Mailed check,2019-11-01,,No
+C1975,Female,0,43,One year,Fiber optic,82.95,3566.85,3.0,Electronic check,2022-03-20,,No
+C0195,Female,1,13,Month-to-month,DSL,43.73,568.49,2.0,Bank transfer,2024-09-05,,No
+C1038,Female,1,30,Month-to-month,Fiber optic,91.18,2735.40,3.0,Electronic check,2023-04-14,,No
+C1027,Female,1,37,Month-to-month,DSL,38.57,1427.09,3.0,Mailed check,2022-09-16,Moved away,Yes
+C1828,Male,0,27,Two year,Fiber optic,66.67,1800.09,1.0,Bank transfer,2023-07-13,,No
+C0003,Male,0,28,One year,No,17.41,487.48,2.0,Electronic check,2023-06-13,,No
+C1274,Female,1,40,One year,DSL,39.98,1599.20,2.0,Credit card,2022-06-18,,No
+C0472,Female,0,48,One year,DSL,34.59,1660.32,1.0,Credit card,2021-10-21,,No
+C1048,Male,0,47,One year,No,23.3,1095.10,1.0,Electronic check,2021-11-20,,No
+C2054,Male,0,62,Month-to-month,DSL,46.31,2871.22,5.0,Mailed check,2020-08-27,,No
+C1930,Female,0,27,One year,Fiber optic,56.43,1523.61,,Bank transfer,2023-07-13,,No
+C0463,Female,0,20,One year,Fiber optic,87.56,1751.20,1.0,Credit card,2024-02-08,Moved away,Yes
+C1075,Female,1,14,Month-to-month,DSL,43.42,607.88,2.0,Electronic check,2024-08-06,Moved away,Yes
+C1766,Male,0,48,One year,Fiber optic,75.91,3643.68,3.0,Electronic check,2021-10-21,,No
+C1758,Female,0,46,Two year,DSL,40.67,1870.82,4.0,Credit card,2021-12-20,,No
+C1924,Male,0,8,Month-to-month,DSL,47.3,378.40,1.0,Mailed check,2025-02-02,Price,Yes
+C0524,Female,0,14,Month-to-month,Fiber optic,74.81,1047.34,4.0,Mailed check,2024-08-06,Competitor offer,Yes
+C1789,Male,0,65,Month-to-month,Fiber optic,81.53,5299.45,2.0,Bank transfer,2020-05-29,,No
+C0197,Female,0,27,Two year,DSL,49.3,1331.10,2.0,Bank transfer,2023-07-13,,No
+C0986,Female,0,14,Two year,DSL,47.85,669.90,0.0,Bank transfer,2024-08-06,,No
+C1268,Female,0,66,Two year,Fiber optic,80.79,5332.14,1.0,Credit card,2020-04-29,,No
+C2009,Male,0,23,Month-to-month,Fiber optic,65.96,1517.08,2.0,Credit card,2023-11-10,Poor service,Yes
+C1853,Female,0,31,One year,Fiber optic,76.13,2360.03,,Bank transfer,2023-03-15,,No
+C0260,Female,1,44,One year,DSL,48.69,2142.36,5.0,Electronic check,2022-02-18,,No
+C0702,Female,0,17,Two year,Fiber optic,73.18,1244.06,2.0,Mailed check,2024-05-08,,No
+C1762,Male,0,70,Two year,No,19.06,1334.20,2.0,Mailed check,2019-12-31,,No
+C0758,Female,1,22,One year,DSL,65.59,1442.98,2.0,Credit card,2023-12-10,,No
+C0518,Female,0,17,Two year,DSL,43.68,742.56,1.0,Bank transfer,2024-05-08,,No
+C1245,Female,0,28,Month-to-month,Fiber optic,73.07,2045.96,1.0,Bank transfer,2023-06-13,Poor service,Yes
+C1510,Female,0,19,Month-to-month,Fiber optic,86.06,1635.14,1.0,Mailed check,2024-03-09,,No
+C0029,Female,0,12,Month-to-month,Fiber optic,57.48,689.76,1.0,Credit card,2024-10-05,,No
+C1406,Male,0,24,One year,Fiber optic,70.27,1686.48,1.0,Electronic check,2023-10-11,,No
+C1485,Male,0,72,Month-to-month,DSL,38.58,2777.76,2.0,Electronic check,2019-11-01,,No
+C1003,Male,0,13,Month-to-month,DSL,51.48,669.24,1.0,Mailed check,2024-09-05,Moved away,Yes
+C1934,Female,0,10,month-to-month ,No,26.65,266.50,2.0,Mailed check,2024-12-04,,No
+C1636,Male,0,39,One year,No,15.0,585.00,1.0,Mailed check,2022-07-18,,No
+C0924,Male,0,7,Month-to-month,DSL,51.24,358.68,2.0,Credit card,2025-03-04,,No
+C1822,Female,0,10,Two year,Fiber optic,74.11,741.10,4.0,Electronic check,2024-12-04,,No
+C2096,Female,0,72,Two year,No,15.0,1080.00,1.0,Mailed check,2019-11-01,,No
+C2128,Male,0,63,Two year,No,21.62,1362.06,1.0,Mailed check,2020-07-28,,No
+C1747,Female,0,35,Month-to-month,Fiber optic,77.32,2706.20,2.0,Mailed check,2022-11-15,,No
+C1179,Female,0,6,Month-to-month,Fiber optic,70.61,423.66,1.0,Credit card,2025-04-03,Poor service,Yes
+C1567,Female,0,14,Month-to-month,Fiber optic,78.95,1105.30,1.0,Electronic check,2024-08-06,,No
+C1107,Male,1,12,Month-to-month,DSL,44.0,528.00,1.0,Credit card,2024-10-05,,No
+C2119,Male,0,18,Two year,Fiber optic,69.34,1248.12,2.0,Mailed check,2024-04-08,,No
+C1390,Male,0,11,Month-to-month,Fiber optic,93.43,1027.73,1.0,Bank transfer,2024-11-04,,No
+C0701,Female,1,20,Two year,No,17.39,347.80,1.0,Bank transfer,2024-02-08,,No
+C1544,Female,0,44,Month-to-month,Fiber optic,78.43,3450.92,1.0,Mailed check,2022-02-18,,No
+C2078,Female,0,72,Month-to-month,Fiber optic,66.72,4803.84,3.0,Electronic check,2019-11-01,Moved away,Yes
+C0719,Male,1,53,Month-to-month,Fiber optic,76.72,4066.16,1.0,Mailed check,2021-05-24,,No
+C1435,Female,0,15,One year,Fiber optic,83.27,1249.05,4.0,Mailed check,2024-07-07,,No
+C0471,Female,0,9,Month-to-month,Fiber optic,59.28,533.52,4.0,Credit card,2025-01-03,Competitor offer,Yes
+C1230,Female,0,28,Month-to-month,No,18.68,523.04,0.0,Electronic check,2023-06-13,,No
+C0638,Male,0,33,One year,Fiber optic,78.1,2577.30,2.0,Bank transfer,2023-01-14,,No
+C2055,Female,1,11,Month-to-month,Fiber optic,82.46,907.06,1.0,Mailed check,2024-11-04,Price,Yes
+C1399,Male,0,32,,Fiber optic,78.33,2506.56,1.0,Credit card,2023-02-13,,No
+C1262,Female,1,72,One year,No,15.0,1080.00,1.0,Electronic check,2019-11-01,,No
+C0095,Male,0,72,Month-to-month,Fiber optic,71.41,5141.52,4.0,Credit card,2019-11-01,,No
+C0896,Male,0,23,One year,DSL,49.96,1149.08,2.0,Electronic check,2023-11-10,,No
+C1605,Male,0,46,Month-to-month,DSL,35.52,1633.92,1.0,Bank transfer,2021-12-20,,No
+C0563,Female,0,21,Month-to-month,No,15.0,315.00,2.0,Credit card,2024-01-09,,No
+C1165,Male,0,9,One year,Fiber optic,62.5,562.50,2.0,Bank transfer,2025-01-03,Poor service,Yes
+C1577,Female,0,34,Two year,Fiber optic,65.92,2241.28,4.0,Credit card,2022-12-15,,No
+C1039,Female,0,28,Month-to-month,No,24.1,674.80,0.0,Credit card,2023-06-13,,No
+C1932,Male,0,14,One year,DSL,42.0,588.00,0.0,Mailed check,2024-08-06,,No
+C0059,Female,0,70,One year,Fiber optic,76.09,5326.30,2.0,Mailed check,2019-12-31,,No
+C0692,Female,0,23,One year,DSL,40.31,927.13,0.0,Credit card,2023-11-10,,No
+C1737,Male,0,50,Month-to-month,Fiber optic,77.0,3850.00,0.0,Bank transfer,2021-08-22,,No
+C0319,Male,0,70,Month-to-month,Fiber optic,70.49,4934.30,1.0,Credit card,2019-12-31,,No
+C0241,Female,0,52,One year,Fiber optic,77.91,4051.32,1.0,Electronic check,2021-06-23,,No
+C1946,Male,0,20,Month-to-month,Fiber optic,68.68,1373.60,4.0,Electronic check,2024-02-08,,No
+C0159,Female,0,72,Two year,Fiber optic,68.61,4939.92,1.0,Bank transfer,2019-11-01,,No
+C2077,Male,1,27,,DSL,37.57,1014.39,2.0,Credit card,2023-07-13,,No
+C1380,Female,0,52,Month-to-month,Fiber optic,67.77,3524.04,3.0,Bank transfer,2021-06-23,,No
+C1648,Male,0,20,Month-to-month,No,32.74,654.80,2.0,Bank transfer,2024-02-08,,No
+C1159,Female,0,3,One year,Fiber optic,87.06,261.18,1.0,Bank transfer,2025-07-02,,No
+C0515,Male,0,2,Month-to-month,Fiber optic,75.05,150.10,3.0,Credit card,2025-08-01,Price,Yes
+C0652,Female,1,3,Month-to-month,Fiber optic,72.92,218.76,4.0,Credit card,2025-07-02,Price,Yes
+C2116,Male,0,4,Month-to-month,Fiber optic,70.94,283.76,1.0,Bank transfer,2025-06-02,Moved away,Yes
+C2168,Female,0,33,Month-to-month,DSL,39.58,1306.14,1.0,Bank transfer,2023-01-14,,No
+C0752,Male,1,25,Month-to-month,No,21.35,533.75,0.0,Electronic check,2023-09-11,,No
+C0673,Male,0,17,Month-to-month,DSL,52.67,895.39,0.0,Mailed check,2024-05-08,,No
+C0747,Male,0,9,One year,Fiber optic,63.75,573.75,2.0,Electronic check,2025-01-03,,No
+C0432,Female,1,31,Month-to-month,Fiber optic,66.34,2056.54,1.0,Mailed check,2023-03-15,,No
+C1799,Female,1,15,Month-to-month,Fiber optic,83.37,1250.55,2.0,Mailed check,2024-07-07,Moved away,Yes
+C0451,Female,1,15,Two year,DSL,43.89,658.35,2.0,Credit card,2024-07-07,,No
+C0442,Male,0,25,Month-to-month,Fiber optic,84.87,2121.75,3.0,Credit card,2023-09-11,Poor service,Yes
+C1354,Male,0,8,Two year,Fiber optic,66.02,528.16,1.0,Electronic check,2025-02-02,,No
+C0025,Male,0,32,Month-to-month,Fiber optic,57.89,1852.48,3.0,Mailed check,2023-02-13,Moved away,Yes
+C0218,Female,0,10,One year,Fiber optic,85.8,858.00,1.0,Electronic check,2024-12-04,,No
+C0675,Male,0,14,Month-to-month,Fiber optic,76.05,1064.70,1.0,Mailed check,2024-08-06,Competitor offer,Yes
+C1133,Male,0,49,Month-to-month,DSL,49.51,2425.99,1.0,Bank transfer,2021-09-21,,No
+C0659,Male,0,72,Two year,DSL,47.01,3384.72,4.0,Electronic check,2019-11-01,,No
+C0238,Female,0,33,One year,DSL,43.56,1437.48,2.0,Credit card,2023-01-14,,No
+C0763,Female,1,9,Two year,Fiber optic,76.04,684.36,2.0,Electronic check,2025-01-03,,No
+C1216,Male,0,4,Month-to-month,DSL,44.63,178.52,1.0,Bank transfer,2025-06-02,Price,Yes
+C1151,Female,0,2,Two year,DSL,46.85,93.70,2.0,Electronic check,2025-08-01,,No
+C0639,Male,0,26,Month-to-month,No,15.96,414.96,0.0,Credit card,2023-08-12,,No
+C0735,Female,0,54,Month-to-month,No,25.37,1369.98,1.0,Electronic check,2021-04-24,,No
+C2049,Male,0,50,Two year,No,22.79,1139.50,2.0,Mailed check,2021-08-22,,No
+C0044,Male,0,36,Month-to-month,No,31.25,1125.00,1.0,Credit card,2022-10-16,,No
+C0962,Male,0,13,One year,Fiber optic,75.19,977.47,2.0,Mailed check,2024-09-05,Competitor offer,Yes
+C1138,Male,0,17,Two year,DSL,38.86,660.62,1.0,Credit card,2024-05-08,,No
+C0670,Female,0,40,Month-to-month,Fiber optic,72.53,2901.20,1.0,Credit card,2022-06-18,,No
+C1063,Male,0,72,One year,DSL,39.8,2865.60,2.0,Mailed check,2019-11-01,,No
+C0469,Female,0,55,Month-to-month,Fiber optic,82.01,4510.55,4.0,Mailed check,2021-03-25,,No
+C0279,Male,1,32,Month-to-month,DSL,45.81,1465.92,6.0,Mailed check,2023-02-13,Moved away,Yes
+C0180,Male,0,30,Month-to-month,Fiber optic,91.88,2756.40,1.0,Mailed check,2023-04-14,,No
+C0577,Male,1,49,Month-to-month,DSL,53.39,2616.11,1.0,Bank transfer,2021-09-21,,No
+C2181,Male,0,21,Month-to-month,Fiber optic,82.1,1724.10,2.0,Mailed check,2024-01-09,,No
+C0173,Female,0,39,Month-to-month,Fiber optic,80.69,3146.91,3.0,Bank transfer,2022-07-18,,No
+C0884,Male,0,72,Month-to-month,Fiber optic,82.65,5950.80,0.0,Mailed check,2019-11-01,,No
+C1304,Male,1,11,One year,DSL,54.99,604.89,2.0,Mailed check,2024-11-04,,No
+C2031,Male,0,72,Month-to-month,Fiber optic,60.03,4322.16,1.0,Mailed check,2019-11-01,,No
+C0242,Male,0,26,Month-to-month,Fiber optic,74.34,1932.84,2.0,Bank transfer,2023-08-12,,No
+C0468,Female,0,26,month-to-month ,No,17.85,464.10,1.0,Bank transfer,2023-08-12,,No
+C1876,Female,1,53,One year,Fiber optic,77.4,4102.20,2.0,Electronic check,2021-05-24,,No
+C0557,Male,0,21,One year,Fiber optic,67.28,1412.88,2.0,Bank transfer,2024-01-09,,No
+C0841,Male,0,17,Month-to-month,Fiber optic,73.54,1250.18,1.0,Bank transfer,2024-05-08,,No
+C1277,Male,0,11,One year,Fiber optic,75.68,832.48,2.0,Credit card,2024-11-04,,No
+C0588,Female,0,11,One year,No,16.7,183.70,1.0,Credit card,2024-11-04,,No
+C0993,Female,0,15,Month-to-month,DSL,43.26,648.90,0.0,Electronic check,2024-07-07,,No
+C0100,Female,0,33,Month-to-month,Fiber optic,80.98,2672.34,0.0,Mailed check,2023-01-14,,No
+C1310,Female,0,11,Month-to-month,No,22.56,248.16,1.0,Bank transfer,2024-11-04,,No
+C0836,Male,0,6,Two year,No,15.0,90.00,4.0,Mailed check,2025-04-03,,No
+C1076,Male,0,13,One year,Fiber optic,79.64,1035.32,1.0,Electronic check,2024-09-05,,No
+C0859,Male,1,28,Month-to-month,Fiber optic,85.68,2399.04,1.0,Bank transfer,2023-06-13,Poor service,Yes
+C0387,Female,0,33,One year,Fiber optic,64.06,2113.98,4.0,Bank transfer,2023-01-14,,No
+C0263,Male,0,11,Month-to-month,No,21.66,238.26,2.0,Mailed check,2024-11-04,Price,Yes
+C0072,Male,0,13,Two year,Fiber optic,83.1,1080.30,1.0,Electronic check,2024-09-05,,No
+C1347,Female,0,29,One year,DSL,37.1,1075.90,4.0,Mailed check,2023-05-14,,No
+C2161,Female,0,12,Month-to-month,Fiber optic,87.45,1049.40,,Electronic check,2024-10-05,Price,Yes
+C1743,Female,0,38,One year,Fiber optic,78.73,2991.74,6.0,Credit card,2022-08-17,,No
+C1832,Male,0,35,One year,DSL,47.2,1652.00,2.0,Mailed check,2022-11-15,,No
+C0603,Female,0,24,Month-to-month,Fiber optic,70.89,1701.36,,Credit card,2023-10-11,,No
+C1804,Male,0,56,Month-to-month,No,23.67,1325.52,0.0,Credit card,2021-02-23,,No
+C1910,Male,0,27,One year,DSL,,1317.87,1.0,Mailed check,2023-07-13,,No
+C1163,Female,1,40,Month-to-month,DSL,43.23,1729.20,4.0,Bank transfer,2022-06-18,Price,Yes
+C1270,Male,0,72,Month-to-month,No,23.4,1684.80,1.0,Electronic check,2019-11-01,,No
+C0653,Male,0,43,Month-to-month,No,21.45,922.35,1.0,Bank transfer,2022-03-20,,No
+C1316,Female,0,16,Two year,DSL,36.6,585.60,0.0,Bank transfer,2024-06-07,,No
+C0839,Female,0,17,Two year,No,15.0,255.00,3.0,Mailed check,2024-05-08,,No
+C0141,Male,0,31,Month-to-month,Fiber optic,78.69,2439.39,2.0,Credit card,2023-03-15,,No
+C1125,Male,0,40,month-to-month ,DSL,50.98,2039.20,3.0,Bank transfer,2022-06-18,,No
+C0201,Male,0,14,Month-to-month,DSL,49.9,698.60,2.0,Credit card,2024-08-06,,No
+C1089,Female,0,22,One year,No,15.0,330.00,1.0,Electronic check,2023-12-10,,No
+C0526,Female,0,11,Month-to-month,DSL,43.14,474.54,3.0,Bank transfer,2024-11-04,,No
+C1587,Male,0,18,Month-to-month,No,16.56,298.08,0.0,Bank transfer,2024-04-08,,No
+C1195,Female,0,53,Two year,No,15.0,795.00,1.0,Electronic check,2021-05-24,,No
+C0877,Female,1,13,Month-to-month,Fiber optic,71.46,928.98,1.0,Electronic check,2024-09-05,Competitor offer,Yes
+C2176,Female,0,6,Month-to-month,DSL,40.21,241.26,4.0,Credit card,2025-04-03,Moved away,Yes
+C1103,Female,1,29,Month-to-month,DSL,45.71,1325.59,4.0,Mailed check,2023-05-14,,No
+C1479,Female,0,22,One year,Fiber optic,67.84,1492.48,3.0,Credit card,2023-12-10,,No
+C0780,Female,0,6,month-to-month ,Fiber optic,58.83,352.98,0.0,Credit card,2025-04-03,Poor service,Yes
+C1950,Male,0,14,Month-to-month,Fiber optic,69.51,973.14,3.0,Electronic check,2024-08-06,Moved away,Yes
+C1785,Female,0,35,One year,Fiber optic,80.8,2828.00,2.0,Mailed check,2022-11-15,,No
+C0420,Female,1,34,One year,Fiber optic,,2691.78,0.0,Mailed check,2022-12-15,,No
+C1644,Female,0,28,Month-to-month,Fiber optic,65.24,1826.72,0.0,Mailed check,2023-06-13,Moved away,Yes
+C0211,Female,0,14,Month-to-month,Fiber optic,63.66,891.24,1.0,Credit card,2024-08-06,,No
+C1344,Male,0,42,Month-to-month,Fiber optic,67.82,2848.44,1.0,Electronic check,2022-04-19,,No
+C0821,Male,0,17,Two year,No,15.0,255.00,0.0,Bank transfer,2024-05-08,,No
+C1926,Male,0,32,One year,DSL,47.55,1521.60,1.0,Credit card,2023-02-13,,No
+C0717,Female,0,5,Month-to-month,Fiber optic,71.86,359.30,,Electronic check,2025-05-03,,No
+C0301,Male,0,8,One year,DSL,46.48,371.84,4.0,Credit card,2025-02-02,,No
+C2125,Female,0,34,Month-to-month,Fiber optic,65.97,2242.98,1.0,Electronic check,2022-12-15,,No
+C0861,Female,0,26,One year,Fiber optic,66.35,1725.10,2.0,Mailed check,2023-08-12,,No
+C0865,Female,0,22,Month-to-month,Fiber optic,,1667.82,0.0,Mailed check,2023-12-10,,No
+C1690,Male,0,6,Month-to-month,DSL,40.71,244.26,2.0,Electronic check,2025-04-03,,No
+C1232,Female,0,30,Two year,DSL,51.36,1540.80,1.0,Electronic check,2023-04-14,,No
+C0466,Female,0,23,Month-to-month,No,24.54,564.42,2.0,Electronic check,2023-11-10,,No
+C0604,Female,0,15,Month-to-month,Fiber optic,92.36,1385.40,1.0,Electronic check,2024-07-07,,No
+C0548,Female,0,44,Month-to-month,Fiber optic,65.92,2900.48,1.0,Bank transfer,2022-02-18,,No
+C0341,Female,0,14,Month-to-month,Fiber optic,85.22,1193.08,0.0,Mailed check,2024-08-06,Competitor offer,Yes
+C1658,Female,1,43,Month-to-month,Fiber optic,82.29,3538.47,2.0,Electronic check,2022-03-20,,No
+C1227,Female,0,72,Month-to-month,Fiber optic,71.93,5178.96,3.0,Electronic check,2019-11-01,Poor service,Yes
+C1088,Female,1,22,Two year,Fiber optic,76.82,1690.04,2.0,Credit card,2023-12-10,,No
+C0404,Male,0,51,Month-to-month,Fiber optic,66.76,3404.76,0.0,Mailed check,2021-07-23,,No
+C2039,Male,0,1,One year,Fiber optic,75.61,75.61,0.0,Mailed check,2025-08-31,,No
+C0708,Female,0,12,Month-to-month,Fiber optic,65.72,788.64,0.0,Mailed check,2024-10-05,,No
+C1819,Female,0,34,Month-to-month,Fiber optic,69.53,2364.02,6.0,Credit card,2022-12-15,Competitor offer,Yes
+C1078,Male,0,33,One year,DSL,49.65,1638.45,4.0,Mailed check,2023-01-14,,No
+C1894,Male,1,21,One year,Fiber optic,79.05,1660.05,1.0,Electronic check,2024-01-09,,No
+C1196,Male,1,14,Two year,DSL,31.83,445.62,0.0,Mailed check,2024-08-06,,No
+C1809,Female,1,72,month-to-month ,DSL,36.99,2663.28,1.0,Mailed check,2019-11-01,,No
+C0326,Male,0,20,Two year,Fiber optic,81.83,1636.60,3.0,Electronic check,2024-02-08,,No
+C0739,Male,0,38,Two year,Fiber optic,88.04,3345.52,3.0,Mailed check,2022-08-17,,No
+C1687,Female,0,4,,No,21.14,84.56,1.0,Credit card,2025-06-02,,No
+C2024,Male,0,1,Month-to-month,No,17.3,17.30,1.0,Mailed check,2025-08-31,,No
+C0934,Female,0,5,One year,No,38.02,190.10,2.0,Electronic check,2025-05-03,,No
+C2190,Female,0,24,Month-to-month,Fiber optic,72.01,1728.24,2.0,Bank transfer,2023-10-11,,No
+C1394,Female,0,19,Month-to-month,DSL,38.04,722.76,1.0,Bank transfer,2024-03-09,,No
+C1424,Female,0,15,Month-to-month,No,20.86,312.90,1.0,Bank transfer,2024-07-07,,No
+C1059,Female,0,13,Month-to-month,Fiber optic,60.36,784.68,1.0,Credit card,2024-09-05,,No
+C0230,Female,0,27,Two year,No,30.39,820.53,3.0,Mailed check,2023-07-13,,No
+C1721,Male,0,36,Two year,No,33.72,1213.92,1.0,Electronic check,2022-10-16,Price,Yes
+C1808,Male,0,7,Month-to-month,No,20.8,145.60,4.0,Electronic check,2025-03-04,Competitor offer,Yes
+C2195,Male,0,23,Month-to-month,Fiber optic,65.33,1502.59,3.0,Bank transfer,2023-11-10,Competitor offer,Yes
+C1087,Female,0,29,Month-to-month,Fiber optic,82.16,2382.64,1.0,Credit card,2023-05-14,Price,Yes
+C0368,Male,0,31,Month-to-month,DSL,,972.47,1.0,Mailed check,2023-03-15,,No
+C1716,Male,0,65,Month-to-month,DSL,38.55,2505.75,2.0,Mailed check,2020-05-29,,No
+C1727,Female,0,2,One year,No,,30.00,1.0,Electronic check,2025-08-01,,No
+C0118,Male,0,14,Month-to-month,Fiber optic,62.96,881.44,0.0,Credit card,2024-08-06,Moved away,Yes
+C0948,Male,1,29,Month-to-month,No,25.23,731.67,1.0,Credit card,2023-05-14,Poor service,Yes
+C1345,Male,0,9,Month-to-month,No,25.51,229.59,2.0,Credit card,2025-01-03,,No
+C2162,Male,0,34,Month-to-month,Fiber optic,80.71,2744.14,3.0,Credit card,2022-12-15,Price,Yes
+C1816,Female,0,33,One year,Fiber optic,67.88,2240.04,1.0,Mailed check,2023-01-14,,No
+C1260,Female,0,44,Month-to-month,No,15.0,660.00,1.0,Mailed check,2022-02-18,,No
+C2198,Female,1,55,Month-to-month,No,15.0,825.00,1.0,Bank transfer,2021-03-25,,No
+C0340,Male,0,44,One year,Fiber optic,82.14,3614.16,1.0,Mailed check,2022-02-18,,No
+C0661,Female,0,56,One year,DSL,49.32,2761.92,2.0,Electronic check,2021-02-23,,No
+C1815,Female,0,42,Month-to-month,DSL,56.44,2370.48,2.0,Bank transfer,2022-04-19,,No
+C1468,Male,0,8,Two year,DSL,44.37,354.96,2.0,Electronic check,2025-02-02,,No
+C1891,Male,0,29,Month-to-month,No,15.0,435.00,1.0,Credit card,2023-05-14,,No
+C0071,Male,1,2,One year,Fiber optic,87.16,174.32,1.0,Bank transfer,2025-08-01,,No
+C0748,Female,0,9,One year,DSL,38.98,350.82,2.0,Mailed check,2025-01-03,,No
+C0883,Female,0,27,Month-to-month,Fiber optic,75.87,2048.49,6.0,Credit card,2023-07-13,Poor service,Yes
+C0749,Male,1,15,Month-to-month,Fiber optic,61.79,926.85,2.0,Mailed check,2024-07-07,,No
+C0010,Female,0,22,Month-to-month,DSL,50.33,1107.26,0.0,Credit card,2023-12-10,Price,Yes
+C1482,Male,0,69,One year,No,15.57,1074.33,0.0,Mailed check,2020-01-30,,No
+C1543,Male,0,56,Month-to-month,No,15.0,840.00,1.0,Credit card,2021-02-23,,No
+C0128,Female,1,72,Month-to-month,DSL,48.13,3465.36,0.0,Electronic check,2019-11-01,,No
+C1556,Female,0,52,Two year,DSL,59.27,3082.04,0.0,Credit card,2021-06-23,,No
+C0285,Female,0,27,Month-to-month,DSL,66.82,1804.14,1.0,Credit card,2023-07-13,,No
+C1349,Male,0,59,One year,No,38.86,2292.74,3.0,Bank transfer,2020-11-25,,No
+C1672,Male,0,32,Month-to-month,DSL,49.45,1582.40,2.0,Mailed check,2023-02-13,,No
+C0863,Male,0,7,Two year,No,15.0,105.00,0.0,Mailed check,2025-03-04,,No
+C0540,Male,0,60,month-to-month ,Fiber optic,79.58,4774.80,0.0,Bank transfer,2020-10-26,,No
+C0944,Female,0,10,Month-to-month,Fiber optic,70.62,706.20,1.0,Mailed check,2024-12-04,Poor service,Yes
+C0126,Male,0,72,Two year,DSL,43.77,3151.44,0.0,Mailed check,2019-11-01,,No
+C1641,Male,0,42,Two year,Fiber optic,68.59,2880.78,1.0,Mailed check,2022-04-19,,No
+C1184,Male,0,5,One year,No,19.22,96.10,5.0,Credit card,2025-05-03,,No
+C1513,Female,0,12,One year,No,28.1,337.20,1.0,Bank transfer,2024-10-05,,No
+C0743,Male,1,29,Two year,Fiber optic,88.92,2578.68,1.0,Credit card,2023-05-14,,No
+C0811,Female,0,13,Month-to-month,No,15.0,195.00,3.0,Electronic check,2024-09-05,,No
+C0038,Male,0,18,Month-to-month,Fiber optic,72.23,1300.14,3.0,Electronic check,2024-04-08,Price,Yes
+C1343,Male,0,24,Month-to-month,DSL,48.36,1160.64,3.0,Mailed check,2023-10-11,Price,Yes
+C0309,Female,0,10,Month-to-month,No,25.51,255.10,2.0,Mailed check,2024-12-04,Price,Yes
+C2034,Male,0,38,Two year,Fiber optic,88.28,3354.64,1.0,Bank transfer,2022-08-17,,No
+C1764,Male,1,14,Two year,No,15.0,210.00,0.0,Bank transfer,2024-08-06,,No
+C0396,Male,0,72,Month-to-month,No,15.0,1080.00,2.0,Bank transfer,2019-11-01,,No
+C2150,Male,0,12,Month-to-month,Fiber optic,70.8,849.60,2.0,Credit card,2024-10-05,Price,Yes
+C0109,Female,0,37,Month-to-month,No,25.48,942.76,1.0,Mailed check,2022-09-16,,No
+C0542,Female,0,31,Month-to-month,No,31.33,971.23,,Credit card,2023-03-15,,No
+C1174,Male,0,23,One year,Fiber optic,79.86,1836.78,3.0,Bank transfer,2023-11-10,,No
+C1726,Male,0,8,Two year,DSL,43.36,346.88,3.0,Credit card,2025-02-02,Moved away,Yes
+C2158,Female,0,3,Two year,Fiber optic,78.45,235.35,2.0,Electronic check,2025-07-02,,No
+C1120,Female,0,1,Month-to-month,Fiber optic,73.12,73.12,4.0,Electronic check,2025-08-31,Price,Yes
+C1200,Male,0,28,month-to-month ,Fiber optic,90.08,2522.24,0.0,Mailed check,2023-06-13,,No
+C0336,Female,0,12,Month-to-month,No,35.88,430.56,3.0,Credit card,2024-10-05,Price,Yes
+C1917,Female,0,19,One year,Fiber optic,89.18,1694.42,3.0,Mailed check,2024-03-09,,No
+C1168,Male,0,69,Two year,DSL,36.63,2527.47,3.0,Credit card,2020-01-30,,No
+C1968,Female,0,21,Month-to-month,Fiber optic,65.33,1371.93,2.0,Credit card,2024-01-09,,No
+C0300,Female,0,18,Two year,No,23.3,419.40,5.0,Mailed check,2024-04-08,,No
+C0189,Male,1,45,Month-to-month,DSL,30.01,1350.45,1.0,Bank transfer,2022-01-19,,No
+C1257,Female,0,5,Two year,No,15.0,75.00,1.0,Credit card,2025-05-03,,No
+C1944,Male,0,15,One year,DSL,40.31,604.65,1.0,Bank transfer,2024-07-07,,No
+C0021,Male,0,15,Month-to-month,DSL,45.06,675.90,2.0,Mailed check,2024-07-07,,No
+C1439,Male,0,7,One year,DSL,52.16,365.12,0.0,Credit card,2025-03-04,,No
+C0956,Male,0,11,Two year,No,23.4,257.40,,Electronic check,2024-11-04,,No
+C1237,Male,0,16,Month-to-month,Fiber optic,94.69,1515.04,2.0,Credit card,2024-06-07,Price,Yes
+C1497,Female,1,52,Month-to-month,Fiber optic,60.3,3135.60,2.0,Credit card,2021-06-23,,No
+C2061,Female,0,5,Month-to-month,No,24.0,120.00,3.0,Credit card,2025-05-03,,No
+C0424,Male,0,72,Two year,Fiber optic,83.67,6024.24,2.0,Credit card,2019-11-01,,No
+C0831,Male,0,24,One year,No,29.14,699.36,1.0,Bank transfer,2023-10-11,,No
+C1748,Female,0,26,One year,Fiber optic,74.21,1929.46,0.0,Credit card,2023-08-12,,No
+C0351,Male,0,48,Month-to-month,No,,720.00,3.0,Mailed check,2021-10-21,,No
+C1235,Male,0,53,Month-to-month,DSL,,3120.11,0.0,Mailed check,2021-05-24,,No
+C0833,Female,1,22,Month-to-month,DSL,41.27,907.94,2.0,Credit card,2023-12-10,,No
+C1650,Male,0,31,Month-to-month,Fiber optic,78.2,2424.20,1.0,Bank transfer,2023-03-15,,No
+C1731,Male,0,46,Two year,No,15.0,690.00,2.0,Electronic check,2021-12-20,,No
+C1298,Male,1,72,Month-to-month,Fiber optic,65.67,4728.24,4.0,Bank transfer,2019-11-01,,No
+C1532,Female,0,49,Month-to-month,DSL,59.79,2929.71,3.0,Electronic check,2021-09-21,,No
+C1664,Male,0,13,Month-to-month,Fiber optic,71.39,928.07,2.0,Mailed check,2024-09-05,Moved away,Yes
+C0862,Female,0,25,Month-to-month,No,26.02,650.50,0.0,Bank transfer,2023-09-11,,No
+C0354,Female,0,12,Month-to-month,DSL,40.39,484.68,3.0,Bank transfer,2024-10-05,Moved away,Yes
+C0378,Male,0,72,Month-to-month,Fiber optic,71.42,5142.24,4.0,Bank transfer,2019-11-01,,No
+C1588,Female,0,55,Month-to-month,No,15.0,825.00,1.0,Credit card,2021-03-25,Poor service,Yes
+C0191,Male,0,3,Month-to-month,Fiber optic,62.62,187.86,2.0,Electronic check,2025-07-02,,No
+C0667,Female,0,10,Month-to-month,Fiber optic,69.45,694.50,4.0,Bank transfer,2024-12-04,Moved away,Yes
+C1518,Female,1,30,Month-to-month,DSL,49.24,1477.20,2.0,Bank transfer,2023-04-14,,No
+C1308,Female,0,16,Month-to-month,Fiber optic,69.29,1108.64,5.0,Mailed check,2024-06-07,,No
+C0397,Female,0,26,Month-to-month,DSL,19.44,505.44,1.0,Electronic check,2023-08-12,,No
+C1397,Male,0,44,Two year,Fiber optic,71.1,3128.40,1.0,Credit card,2022-02-18,,No
+C1589,Male,0,53,Two year,DSL,48.87,2590.11,0.0,Bank transfer,2021-05-24,,No
+C0597,Male,0,50,Month-to-month,No,15.43,771.50,0.0,Mailed check,2021-08-22,,No
+C0143,Female,0,36,Month-to-month,Fiber optic,65.83,2369.88,2.0,Credit card,2022-10-16,,No
+C0658,Female,0,34,Month-to-month,DSL,60.85,2068.90,2.0,Mailed check,2022-12-15,,No
+C0362,Male,0,22,Month-to-month,Fiber optic,72.74,1600.28,0.0,Credit card,2023-12-10,,No
+C1536,Female,0,15,Two year,No,18.68,280.20,1.0,Mailed check,2024-07-07,,No
+C0858,Female,0,72,Month-to-month,No,17.06,1228.32,2.0,Bank transfer,2019-11-01,,No
+C1707,Female,0,15,Month-to-month,Fiber optic,75.91,1138.65,2.0,Electronic check,2024-07-07,,No
+C1893,Male,0,20,One year,DSL,,848.40,0.0,Electronic check,2024-02-08,Price,Yes
+C1734,Male,1,9,One year,No,18.07,162.63,1.0,Mailed check,2025-01-03,,No
+C1334,Male,0,10,One year,Fiber optic,83.03,830.30,1.0,Credit card,2024-12-04,,No
+C0408,Female,0,23,One year,DSL,49.76,1144.48,1.0,Bank transfer,2023-11-10,,No
+C0186,Female,0,13,Month-to-month,No,27.99,363.87,1.0,Credit card,2024-09-05,,No
+C2105,Male,0,30,One year,Fiber optic,70.29,2108.70,4.0,Electronic check,2023-04-14,,No
+C0579,Female,0,28,Month-to-month,DSL,49.6,1388.80,1.0,Electronic check,2023-06-13,,No
+C0161,Female,1,27,Month-to-month,Fiber optic,74.43,2009.61,2.0,Electronic check,2023-07-13,,No
+C1645,Female,0,46,Month-to-month,Fiber optic,88.46,4069.16,,Mailed check,2021-12-20,,No
+C0596,Female,0,23,month-to-month ,DSL,40.75,937.25,2.0,Mailed check,2023-11-10,,No
+C0977,Male,0,44,Month-to-month,DSL,52.65,2316.60,2.0,Credit card,2022-02-18,,No
+C1906,Female,1,38,Month-to-month,Fiber optic,82.73,3143.74,1.0,Bank transfer,2022-08-17,Moved away,Yes
+C0770,Male,0,34,Month-to-month,DSL,50.83,1728.22,4.0,Mailed check,2022-12-15,Price,Yes
+C0264,Female,0,60,Two year,Fiber optic,77.93,4675.80,3.0,Credit card,2020-10-26,,No
+C0369,Female,0,9,Two year,DSL,32.43,291.87,3.0,Mailed check,2025-01-03,,No
+C1426,Female,0,2,One year,No,18.43,36.86,3.0,Bank transfer,2025-08-01,,No
+C1594,Female,0,11,Month-to-month,No,15.0,165.00,2.0,Bank transfer,2024-11-04,,No
+C2115,Male,0,13,One year,Fiber optic,73.13,950.69,0.0,Credit card,2024-09-05,,No
+C1193,Male,1,12,Month-to-month,No,23.55,282.60,2.0,Electronic check,2024-10-05,Moved away,Yes
+C0148,Male,0,21,Month-to-month,DSL,40.83,857.43,1.0,Bank transfer,2024-01-09,,No
+C0399,Female,0,10,One year,No,15.0,150.00,0.0,Mailed check,2024-12-04,,No
+C1579,Female,1,38,Month-to-month,Fiber optic,73.07,2776.66,1.0,Bank transfer,2022-08-17,,No
+C1438,Female,0,44,Month-to-month,No,19.08,839.52,1.0,Bank transfer,2022-02-18,,No
+C1978,Male,0,13,Month-to-month,DSL,51.0,663.00,1.0,Credit card,2024-09-05,,No
+C1871,Female,0,24,month-to-month ,Fiber optic,78.96,1895.04,2.0,Electronic check,2023-10-11,Price,Yes
+C1884,Male,0,19,Two year,DSL,44.21,839.99,5.0,Bank transfer,2024-03-09,,No
+C0359,Female,0,22,Month-to-month,DSL,39.54,869.88,4.0,Mailed check,2023-12-10,,No
+C2138,Male,0,18,Month-to-month,Fiber optic,65.89,1186.02,0.0,Electronic check,2024-04-08,,No
+C1451,Male,0,47,Month-to-month,DSL,44.52,2092.44,0.0,Electronic check,2021-11-20,,No
+C0381,Male,0,11,Month-to-month,No,23.66,260.26,3.0,Bank transfer,2024-11-04,Price,Yes
+C1619,Female,0,10,Two year,DSL,34.0,340.00,1.0,Credit card,2024-12-04,,No
+C2140,Female,0,26,Two year,Fiber optic,76.64,1992.64,1.0,Mailed check,2023-08-12,,No
+C1083,Male,0,23,Month-to-month,Fiber optic,59.97,1379.31,3.0,Mailed check,2023-11-10,,No
+C1082,Female,1,4,One year,Fiber optic,78.09,312.36,2.0,Bank transfer,2025-06-02,,No
+C1409,Male,0,53,One year,Fiber optic,86.04,4560.12,1.0,Electronic check,2021-05-24,,No
+C0580,Female,1,65,Two year,Fiber optic,74.09,4815.85,1.0,Electronic check,2020-05-29,,No
+C0416,Male,0,9,Two year,Fiber optic,71.91,647.19,1.0,Mailed check,2025-01-03,,No
+C1535,Male,0,9,Month-to-month,Fiber optic,78.05,702.45,3.0,Electronic check,2025-01-03,,No
+C1562,Female,1,30,Month-to-month,No,15.29,458.70,2.0,Credit card,2023-04-14,,No
+C0979,Male,0,72,One year,Fiber optic,88.75,6390.00,0.0,Mailed check,2019-11-01,,No
+C0971,Female,1,9,Month-to-month,DSL,53.34,480.06,0.0,Electronic check,2025-01-03,Price,Yes
+C2056,Female,0,23,Month-to-month,DSL,41.08,944.84,2.0,Electronic check,2023-11-10,,No
+C0610,Male,0,2,Two year,No,15.61,31.22,0.0,Bank transfer,2025-08-01,,No
+C1045,Female,0,63,Month-to-month,Fiber optic,,4110.12,1.0,Mailed check,2020-07-28,,No
+C0505,Male,1,26,One year,Fiber optic,68.83,1789.58,2.0,Credit card,2023-08-12,,No
+C2066,Female,0,35,Month-to-month,Fiber optic,71.8,2513.00,2.0,Electronic check,2022-11-15,Moved away,Yes
+C0187,Female,0,45,Month-to-month,DSL,,1306.35,2.0,Electronic check,2022-01-19,,No
+C1258,Male,0,40,Two year,No,19.83,793.20,2.0,Credit card,2022-06-18,,No
+C2008,Male,0,11,One year,DSL,36.01,396.11,1.0,Mailed check,2024-11-04,,No
+C1321,Female,0,28,Two year,Fiber optic,87.32,2444.96,1.0,Electronic check,2023-06-13,Price,Yes
+C2174,Male,0,9,Month-to-month,DSL,45.07,405.63,0.0,Credit card,2025-01-03,,No
+C1169,Male,1,19,Two year,No,15.0,285.00,2.0,Electronic check,2024-03-09,,No
+C0685,Female,0,60,Month-to-month,Fiber optic,60.55,3633.00,3.0,Electronic check,2020-10-26,,No
+C0893,Male,0,25,One year,DSL,57.56,1439.00,1.0,Credit card,2023-09-11,,No
+C0144,Female,0,48,Month-to-month,Fiber optic,91.38,4386.24,2.0,Electronic check,2021-10-21,,No
+C1842,Female,0,39,Month-to-month,No,15.0,585.00,3.0,Mailed check,2022-07-18,,No
+C1666,Female,0,58,Month-to-month,Fiber optic,61.88,3589.04,1.0,Electronic check,2020-12-25,Moved away,Yes
+C0919,Female,0,40,Month-to-month,DSL,,1969.20,3.0,Electronic check,2022-06-18,Price,Yes
+C1755,Male,0,59,Two year,Fiber optic,72.39,4271.01,0.0,Bank transfer,2020-11-25,,No
+C1592,Female,0,16,Month-to-month,Fiber optic,72.92,1166.72,3.0,Bank transfer,2024-06-07,,No
+C1624,Female,0,20,Month-to-month,DSL,43.55,871.00,0.0,Credit card,2024-02-08,,No
+C0431,Female,0,47,Month-to-month,Fiber optic,73.56,3457.32,2.0,Credit card,2021-11-20,,No
+C1160,Female,0,44,Two year,Fiber optic,91.46,4024.24,1.0,Bank transfer,2022-02-18,,No
+C1897,Male,0,68,Month-to-month,DSL,37.61,2557.48,4.0,Mailed check,2020-02-29,,No
+C1158,Female,1,65,Month-to-month,DSL,37.82,2458.30,1.0,Electronic check,2020-05-29,,No
+C0803,Male,0,37,Month-to-month,Fiber optic,80.11,2964.07,0.0,Bank transfer,2022-09-16,,No
+C0037,Male,0,28,,No,29.72,832.16,1.0,Bank transfer,2023-06-13,,No
+C0714,Female,0,48,Month-to-month,DSL,50.56,2426.88,0.0,Bank transfer,2021-10-21,,No
+C2121,Male,0,13,One year,Fiber optic,73.12,950.56,1.0,Mailed check,2024-09-05,,No
+C0929,Female,0,30,Month-to-month,DSL,49.38,1481.40,1.0,Credit card,2023-04-14,Competitor offer,Yes
+C1741,Female,0,29,Month-to-month,Fiber optic,70.95,2057.55,0.0,Electronic check,2023-05-14,Competitor offer,Yes
+C1006,Male,0,1,One year,Fiber optic,73.73,73.73,1.0,Electronic check,2025-08-31,,No
+C1620,Male,0,70,One year,DSL,51.78,3624.60,2.0,Electronic check,2019-12-31,,No
+C2003,Female,0,14,,Fiber optic,67.28,941.92,1.0,Bank transfer,2024-08-06,,No
+C1364,Male,0,19,Two year,No,15.48,294.12,2.0,Credit card,2024-03-09,,No
+C1210,Male,0,19,Month-to-month,Fiber optic,62.7,1191.30,4.0,Electronic check,2024-03-09,Poor service,Yes
+C2065,Female,0,60,Two year,Fiber optic,54.7,3282.00,2.0,Bank transfer,2020-10-26,,No
+C0489,Female,0,30,One year,DSL,41.46,1243.80,4.0,Electronic check,2023-04-14,,No
+C1602,Female,0,8,One year,Fiber optic,81.65,653.20,1.0,Credit card,2025-02-02,Moved away,Yes
+C0401,Female,1,37,One year,Fiber optic,59.23,2191.51,0.0,Electronic check,2022-09-16,,No
+C1253,Female,1,54,Month-to-month,No,15.0,810.00,3.0,Mailed check,2021-04-24,Competitor offer,Yes
+C0152,Female,0,4,,Fiber optic,59.98,239.92,0.0,Mailed check,2025-06-02,,No
+C1735,Female,0,21,Month-to-month,Fiber optic,70.9,1488.90,0.0,Bank transfer,2024-01-09,Price,Yes
+C0254,Male,0,61,One year,Fiber optic,66.06,4029.66,3.0,Bank transfer,2020-09-26,,No
+C0849,Female,0,72,Month-to-month,DSL,43.02,3097.44,1.0,Credit card,2019-11-01,,No
+C2141,Male,0,31,Month-to-month,Fiber optic,76.11,2359.41,2.0,Bank transfer,2023-03-15,Poor service,Yes
+C0695,Female,0,12,Month-to-month,Fiber optic,66.99,803.88,2.0,Mailed check,2024-10-05,Price,Yes
+C0147,Male,0,20,Month-to-month,DSL,52.15,1043.00,2.0,Electronic check,2024-02-08,Moved away,Yes
+C1643,Female,0,40,Month-to-month,DSL,46.17,1846.80,3.0,Bank transfer,2022-06-18,Competitor offer,Yes
+C0705,Female,0,37,One year,DSL,61.14,2262.18,3.0,Electronic check,2022-09-16,,No
+C1207,Male,1,27,One year,DSL,55.23,1491.21,1.0,Electronic check,2023-07-13,,No
+C1391,Male,0,28,Month-to-month,Fiber optic,66.38,1858.64,2.0,Bank transfer,2023-06-13,,No
+C2039,Male,0,1,One year,Fiber optic,75.61,75.61,0.0,Mailed check,2025-08-31,,No
+C0998,Female,0,72,Month-to-month,DSL,48.68,3504.96,0.0,Electronic check,2019-11-01,,No
+C2109,Male,0,10,One year,DSL,40.3,403.00,0.0,Bank transfer,2024-12-04,,No
+C2153,Male,0,72,One year,Fiber optic,81.71,5883.12,1.0,Electronic check,2019-11-01,,No
+C1315,Male,1,13,Month-to-month,No,15.0,195.00,0.0,Mailed check,2024-09-05,Poor service,Yes
+C0869,Male,0,13,One year,Fiber optic,79.07,1027.91,0.0,Electronic check,2024-09-05,,No
+C2134,Female,0,12,Two year,Fiber optic,64.6,775.20,2.0,Credit card,2024-10-05,,No
+C1864,Female,0,15,Month-to-month,Fiber optic,85.53,1282.95,2.0,Bank transfer,2024-07-07,Price,Yes
+C0846,Male,0,30,One year,No,15.0,450.00,1.0,Mailed check,2023-04-14,,No
+C0112,Female,0,29,Month-to-month,No,15.0,435.00,1.0,Mailed check,2023-05-14,,No
+C1610,Male,0,31,Month-to-month,Fiber optic,81.65,2531.15,1.0,Mailed check,2023-03-15,,No
+C0422,Female,0,14,One year,Fiber optic,60.66,849.24,3.0,Mailed check,2024-08-06,,No
+C0345,Female,0,45,Month-to-month,Fiber optic,,3705.30,2.0,Credit card,2022-01-19,,No
+C1941,Female,0,72,Month-to-month,DSL,34.72,2499.84,1.0,Mailed check,2019-11-01,,No
+C0857,Male,0,7,Month-to-month,DSL,57.33,401.31,1.0,Mailed check,2025-03-04,,No
+C1187,Female,1,15,Two year,No,29.87,448.05,,Mailed check,2024-07-07,,No
+C0455,Female,0,15,Month-to-month,DSL,46.87,703.05,1.0,Credit card,2024-07-07,,No
+C1052,Female,1,38,Month-to-month,DSL,41.21,1565.98,4.0,Mailed check,2022-08-17,,No
+C2193,Male,1,64,Month-to-month,DSL,49.54,3170.56,1.0,Mailed check,2020-06-28,,No
+C1034,Male,1,9,Month-to-month,DSL,35.16,316.44,3.0,Bank transfer,2025-01-03,,No
+C0142,Female,0,56,Month-to-month,Fiber optic,71.95,4029.20,0.0,Credit card,2021-02-23,,No
+C0984,Male,0,21,Month-to-month,DSL,49.34,1036.14,2.0,Mailed check,2024-01-09,Poor service,Yes
+C1788,Male,0,62,One year,DSL,55.15,3419.30,1.0,Electronic check,2020-08-27,,No
+C1553,Male,0,15,One year,Fiber optic,,1260.75,2.0,Electronic check,2024-07-07,,No
+C0508,Female,0,8,Month-to-month,Fiber optic,65.8,526.40,2.0,Credit card,2025-02-02,,No
+C1874,Male,0,18,Month-to-month,No,15.0,270.00,3.0,Bank transfer,2024-04-08,,No
+C1803,Female,0,40,month-to-month ,DSL,36.47,1458.80,3.0,Electronic check,2022-06-18,,No
+C1234,Female,0,43,Two year,Fiber optic,52.82,2271.26,0.0,Mailed check,2022-03-20,,No
+C2152,Male,0,38,Two year,No,18.28,694.64,4.0,Electronic check,2022-08-17,,No
+C0507,Male,1,43,Two year,Fiber optic,68.46,2943.78,0.0,Electronic check,2022-03-20,,No
+C1294,Male,0,45,Month-to-month,Fiber optic,68.49,3082.05,1.0,Electronic check,2022-01-19,,No
+C0441,Female,0,4,One year,Fiber optic,83.87,335.48,1.0,Electronic check,2025-06-02,,No
+C0221,Male,0,17,Month-to-month,Fiber optic,74.42,1265.14,2.0,Mailed check,2024-05-08,,No
+C1214,Female,0,19,Two year,Fiber optic,76.88,1460.72,0.0,Mailed check,2024-03-09,,No
+C0562,Male,0,26,One year,DSL,49.22,1279.72,1.0,Mailed check,2023-08-12,,No
+C1786,Female,0,72,Month-to-month,Fiber optic,76.49,5507.28,3.0,Credit card,2019-11-01,,No
+C1331,Female,0,28,One year,Fiber optic,73.47,2057.16,2.0,Electronic check,2023-06-13,,No
+C0545,Female,0,7,Two year,Fiber optic,62.7,438.90,1.0,Credit card,2025-03-04,Competitor offer,Yes
+C1412,Female,0,15,One year,DSL,51.36,770.40,3.0,Bank transfer,2024-07-07,,No
+C1204,Female,1,21,Two year,DSL,51.97,1091.37,2.0,Mailed check,2024-01-09,,No
+C1051,Female,0,30,One year,Fiber optic,84.46,2533.80,3.0,Mailed check,2023-04-14,,No
+C0299,Male,0,72,One year,Fiber optic,70.41,5069.52,4.0,Bank transfer,2019-11-01,,No
+C0718,Female,0,24,Month-to-month,Fiber optic,82.94,1990.56,,Bank transfer,2023-10-11,Poor service,Yes
+C0114,Female,0,72,Month-to-month,DSL,35.74,2573.28,1.0,Electronic check,2019-11-01,,No
+C1057,Female,0,28,One year,Fiber optic,79.98,2239.44,4.0,Electronic check,2023-06-13,,No
+C1945,Female,0,34,Month-to-month,DSL,45.18,1536.12,1.0,Electronic check,2022-12-15,,No
+C0519,Female,0,17,Month-to-month,Fiber optic,76.38,1298.46,4.0,Credit card,2024-05-08,Moved away,Yes
+C0636,Male,0,39,One year,DSL,42.44,1655.16,3.0,Mailed check,2022-07-18,,No
+C1042,Male,0,31,,DSL,43.44,1346.64,1.0,Bank transfer,2023-03-15,,No
+C0096,Male,1,19,One year,Fiber optic,74.29,1411.51,3.0,Mailed check,2024-03-09,,No
+C1888,Female,0,14,Month-to-month,Fiber optic,78.4,1097.60,1.0,Mailed check,2024-08-06,,No
+C0348,Male,0,44,One year,No,15.0,660.00,2.0,Credit card,2022-02-18,,No
+C0669,Female,0,72,One year,No,19.46,1401.12,2.0,Electronic check,2019-11-01,,No
+C0790,Male,0,18,Month-to-month,DSL,47.49,854.82,1.0,Bank transfer,2024-04-08,,No
+C0117,Female,0,32,Two year,DSL,41.69,1334.08,4.0,Credit card,2023-02-13,,No
+C1091,Female,1,27,Month-to-month,Fiber optic,62.99,1700.73,3.0,Mailed check,2023-07-13,Poor service,Yes
+C0531,Male,0,28,Month-to-month,No,15.48,433.44,1.0,Electronic check,2023-06-13,,No
+C0591,Male,0,34,One year,DSL,38.58,1311.72,1.0,Credit card,2022-12-15,,No
+C1305,Female,0,26,month-to-month ,DSL,40.69,1057.94,0.0,Electronic check,2023-08-12,Poor service,Yes
+C0005,Female,0,46,Month-to-month,DSL,50.62,2328.52,1.0,Credit card,2021-12-20,,No
+C1517,Male,0,20,Month-to-month,DSL,54.66,1093.20,1.0,Electronic check,2024-02-08,Poor service,Yes
+C0880,Male,0,45,Two year,No,19.66,884.70,1.0,Credit card,2022-01-19,,No
+C1370,Female,0,47,Month-to-month,No,15.0,705.00,0.0,Bank transfer,2021-11-20,,No
+C1680,Female,0,24,Two year,Fiber optic,62.44,1498.56,2.0,Bank transfer,2023-10-11,,No
+C1073,Male,0,59,Two year,Fiber optic,60.71,3581.89,3.0,Credit card,2020-11-25,,No
+C1958,Female,0,57,One year,DSL,52.71,3004.47,4.0,Electronic check,2021-01-24,,No
+C1437,Male,0,27,One year,Fiber optic,77.26,2086.02,1.0,Credit card,2023-07-13,Competitor offer,Yes
+C1824,Female,0,37,Month-to-month,Fiber optic,73.28,2711.36,2.0,Bank transfer,2022-09-16,,No
+C1551,Male,1,34,Month-to-month,Fiber optic,71.54,2432.36,1.0,Bank transfer,2022-12-15,,No
+C2124,Male,0,34,Month-to-month,Fiber optic,69.24,2354.16,2.0,Bank transfer,2022-12-15,,No
+C0730,Male,0,14,Month-to-month,Fiber optic,78.68,1101.52,0.0,Credit card,2024-08-06,,No
+C0082,Female,0,45,Month-to-month,DSL,43.47,1956.15,2.0,Mailed check,2022-01-19,,No
+C1396,Female,1,17,Month-to-month,Fiber optic,81.59,1387.03,2.0,Credit card,2024-05-08,Price,Yes
+C1668,Male,0,25,Month-to-month,Fiber optic,76.3,1907.50,0.0,Mailed check,2023-09-11,,No
+C0453,Male,0,34,Month-to-month,Fiber optic,70.94,2411.96,1.0,Bank transfer,2022-12-15,,No
+C1171,Female,0,53,Two year,Fiber optic,77.27,4095.31,4.0,Bank transfer,2021-05-24,,No
+C0454,Female,0,23,Month-to-month,Fiber optic,93.86,2158.78,0.0,Credit card,2023-11-10,,No
+C2129,Female,0,44,One year,DSL,55.26,2431.44,4.0,Credit card,2022-02-18,,No
+C2069,Female,0,32,Month-to-month,DSL,45.72,1463.04,2.0,Mailed check,2023-02-13,Competitor offer,Yes
+C1449,Male,0,30,Month-to-month,Fiber optic,72.25,2167.50,2.0,Credit card,2023-04-14,,No
+C1150,Male,1,1,Month-to-month,No,15.0,15.00,0.0,Electronic check,2025-08-31,,No
+C1678,Male,0,30,Month-to-month,Fiber optic,75.55,2266.50,2.0,Mailed check,2023-04-14,,No
+C0331,Female,1,72,Month-to-month,DSL,42.4,3052.80,1.0,Mailed check,2019-11-01,,No
+C0110,Male,0,23,Month-to-month,No,15.0,345.00,0.0,Credit card,2023-11-10,,No
+C1356,Female,0,19,Month-to-month,No,33.84,642.96,0.0,Electronic check,2024-03-09,,No
+C0830,Male,0,31,Two year,No,24.79,768.49,2.0,Bank transfer,2023-03-15,,No
+C1297,Male,1,48,One year,Fiber optic,82.23,3947.04,2.0,Bank transfer,2021-10-21,,No
+C0528,Female,0,28,Month-to-month,No,30.38,850.64,1.0,Credit card,2023-06-13,,No
+C1682,Male,0,6,One year,Fiber optic,,437.04,1.0,Bank transfer,2025-04-03,,No
+C1519,Male,0,29,Month-to-month,Fiber optic,80.99,2348.71,0.0,Bank transfer,2023-05-14,Competitor offer,Yes
+C0312,Female,1,42,Month-to-month,DSL,56.42,2369.64,1.0,Credit card,2022-04-19,Poor service,Yes
+C1612,Male,0,7,Month-to-month,Fiber optic,72.96,510.72,0.0,Electronic check,2025-03-04,Competitor offer,Yes
+C0985,Male,1,20,Month-to-month,DSL,47.09,941.80,2.0,Electronic check,2024-02-08,,No
+C0020,Male,0,9,Month-to-month,Fiber optic,78.46,706.14,2.0,Mailed check,2025-01-03,,No
+C1691,Male,0,42,Month-to-month,DSL,46.07,1934.94,2.0,Credit card,2022-04-19,,No
+C0358,Male,0,12,One year,DSL,41.06,492.72,1.0,Credit card,2024-10-05,,No
+C0361,Female,0,10,Month-to-month,Fiber optic,72.83,728.30,4.0,Mailed check,2024-12-04,Price,Yes
+C1261,Female,0,17,Two year,Fiber optic,84.78,1441.26,0.0,Mailed check,2024-05-08,,No
+C1912,Female,0,46,Two year,No,18.14,834.44,0.0,Bank transfer,2021-12-20,,No
+C2018,Female,0,29,One year,No,15.0,435.00,2.0,Electronic check,2023-05-14,,No
+C0393,Male,0,10,Month-to-month,No,17.57,175.70,2.0,Credit card,2024-12-04,Price,Yes
+C0624,Male,0,27,Month-to-month,Fiber optic,71.24,1923.48,1.0,Credit card,2023-07-13,,No
+C0766,Female,1,45,One year,Fiber optic,67.37,3031.65,1.0,Electronic check,2022-01-19,,No
+C0223,Female,1,22,Month-to-month,DSL,57.73,1270.06,0.0,Mailed check,2023-12-10,,No
+C1494,Male,0,19,Two year,No,22.44,426.36,1.0,Electronic check,2024-03-09,,No
+C1410,Female,0,42,Two year,DSL,49.24,2068.08,3.0,Bank transfer,2022-04-19,,No
+C2032,Female,0,14,Month-to-month,DSL,44.5,623.00,0.0,Electronic check,2024-08-06,,No
+C1043,Female,0,14,Month-to-month,DSL,53.82,753.48,1.0,Credit card,2024-08-06,,No
+C0398,Male,0,26,Month-to-month,Fiber optic,74.44,1935.44,4.0,Electronic check,2023-08-12,Poor service,Yes
+C0700,Male,0,7,Month-to-month,No,15.0,105.00,1.0,Mailed check,2025-03-04,,No
+C0314,Female,0,18,Month-to-month,DSL,51.11,919.98,1.0,Bank transfer,2024-04-08,,No
+C0288,Male,0,38,Month-to-month,DSL,24.73,939.74,2.0,Credit card,2022-08-17,,No
+C0594,Female,0,7,One year,No,25.87,181.09,0.0,Bank transfer,2025-03-04,,No
+C1609,Female,0,12,Month-to-month,Fiber optic,73.65,883.80,1.0,Mailed check,2024-10-05,Competitor offer,Yes
+C2192,Female,0,25,Month-to-month,Fiber optic,88.96,2224.00,2.0,Mailed check,2023-09-11,,No
+C2089,Female,0,21,Month-to-month,Fiber optic,76.24,1601.04,0.0,Bank transfer,2024-01-09,,No
+C0439,Female,0,31,Month-to-month,Fiber optic,85.25,2642.75,1.0,Electronic check,2023-03-15,,No
+C1962,Female,0,24,One year,DSL,45.05,1081.20,2.0,Bank transfer,2023-10-11,,No
+C0620,Female,0,38,Month-to-month,DSL,36.06,1370.28,2.0,Mailed check,2022-08-17,,No
+C0691,Female,0,65,Month-to-month,DSL,48.31,3140.15,1.0,Mailed check,2020-05-29,,No
+C0921,Male,1,41,Month-to-month,No,17.12,701.92,1.0,Credit card,2022-05-19,,No
+C0018,Female,0,13,Month-to-month,Fiber optic,70.55,917.15,0.0,Credit card,2024-09-05,Competitor offer,Yes
+C1730,Female,0,49,Month-to-month,Fiber optic,74.85,3667.65,2.0,Electronic check,2021-09-21,,No
+C2098,Female,0,72,One year,No,28.46,2049.12,1.0,Mailed check,2019-11-01,,No
+C0282,Female,1,8,One year,No,20.81,166.48,1.0,Mailed check,2025-02-02,,No
+C1657,Female,0,5,One year,No,15.0,75.00,2.0,Electronic check,2025-05-03,,No
+C0352,Male,0,13,One year,No,23.94,311.22,2.0,Bank transfer,2024-09-05,,No
+C2122,Male,0,55,,DSL,56.89,3128.95,2.0,Bank transfer,2021-03-25,,No
+C1598,Male,0,27,Month-to-month,Fiber optic,80.36,2169.72,3.0,Mailed check,2023-07-13,,No
+C1560,Male,0,33,One year,DSL,42.26,1394.58,0.0,Mailed check,2023-01-14,,No
+C0043,Male,0,18,Month-to-month,Fiber optic,69.52,1251.36,1.0,Credit card,2024-04-08,,No
+C0886,Female,0,30,Month-to-month,No,28.9,867.00,2.0,Mailed check,2023-04-14,,No
+C0102,Male,0,3,Month-to-month,Fiber optic,72.78,218.34,0.0,Mailed check,2025-07-02,Moved away,Yes
+C0276,Male,0,30,One year,Fiber optic,61.87,1856.10,1.0,Bank transfer,2023-04-14,,No
+C0287,Male,0,23,Month-to-month,Fiber optic,69.92,1608.16,3.0,Credit card,2023-11-10,Price,Yes
+C0447,Male,1,57,Month-to-month,DSL,42.01,2394.57,2.0,Credit card,2021-01-24,,No
+C0756,Male,0,30,,Fiber optic,64.57,1937.10,0.0,Electronic check,2023-04-14,,No
+C0250,Female,1,21,One year,Fiber optic,77.58,1629.18,3.0,Mailed check,2024-01-09,,No
+C0135,Male,0,29,One year,Fiber optic,63.67,1846.43,0.0,Mailed check,2023-05-14,,No
+C0575,Female,0,19,Two year,Fiber optic,77.8,1478.20,1.0,Electronic check,2024-03-09,,No
+C1341,Male,0,22,One year,Fiber optic,68.6,1509.20,0.0,Electronic check,2023-12-10,,No
+C0595,Male,1,33,One year,Fiber optic,76.48,2523.84,0.0,Electronic check,2023-01-14,,No
+C1617,Male,0,71,One year,Fiber optic,78.28,5557.88,1.0,Bank transfer,2019-12-01,,No
+C0573,Male,0,17,Month-to-month,No,15.0,255.00,3.0,Electronic check,2024-05-08,,No
+C1947,Female,1,41,One year,Fiber optic,71.39,2926.99,1.0,Credit card,2022-05-19,,No
+C0411,Male,0,31,Two year,Fiber optic,68.49,2123.19,1.0,Electronic check,2023-03-15,,No
+C1907,Female,0,20,Month-to-month,DSL,43.78,875.60,0.0,Credit card,2024-02-08,,No
+C1319,Male,0,14,Month-to-month,Fiber optic,75.75,1060.50,0.0,Electronic check,2024-08-06,,No
+C0605,Female,0,12,Two year,Fiber optic,88.42,1061.04,1.0,Bank transfer,2024-10-05,,No
+C2167,Male,0,18,Month-to-month,DSL,,563.76,0.0,Mailed check,2024-04-08,,No
+C1505,Male,0,36,Two year,No,23.48,845.28,4.0,Mailed check,2022-10-16,,No
+C0937,Male,0,31,One year,Fiber optic,81.79,2535.49,2.0,Mailed check,2023-03-15,,No
+C1147,Female,0,72,Month-to-month,Fiber optic,85.22,6135.84,0.0,Mailed check,2019-11-01,,No
+C1211,Female,0,43,One year,DSL,50.16,2156.88,5.0,Credit card,2022-03-20,,No
+C0325,Female,1,72,Month-to-month,DSL,43.51,3132.72,0.0,Mailed check,2019-11-01,,No
+C0079,Male,0,17,Month-to-month,Fiber optic,72.21,1227.57,2.0,Credit card,2024-05-08,Poor service,Yes
+C0541,Male,0,16,Month-to-month,No,20.33,325.28,2.0,Mailed check,2024-06-07,,No
+C0356,Male,1,10,Two year,Fiber optic,66.41,664.10,1.0,Credit card,2024-12-04,,No
+C0494,Female,0,30,One year,DSL,33.7,1011.00,1.0,Mailed check,2023-04-14,,No
+C0360,Male,0,25,Two year,DSL,39.1,977.50,3.0,Credit card,2023-09-11,,No
+C2103,Male,0,11,Two year,DSL,50.65,557.15,0.0,Bank transfer,2024-11-04,,No
+C0225,Female,0,20,Two year,Fiber optic,89.02,1780.40,3.0,Mailed check,2024-02-08,,No
+C1846,Female,0,12,Month-to-month,Fiber optic,73.63,883.56,1.0,Mailed check,2024-10-05,Moved away,Yes
+C1068,Male,0,13,month-to-month ,No,28.02,364.26,2.0,Electronic check,2024-09-05,,No
+C1122,Female,0,36,Month-to-month,No,15.0,540.00,2.0,Electronic check,2022-10-16,,No
+C1999,Female,0,15,Month-to-month,DSL,47.98,719.70,0.0,Electronic check,2024-07-07,,No
+C2130,Male,0,19,Month-to-month,DSL,53.33,1013.27,1.0,Credit card,2024-03-09,,No
+C0004,Female,0,25,Month-to-month,Fiber optic,82.65,2066.25,1.0,Mailed check,2023-09-11,,No
+C0216,Male,1,44,Month-to-month,Fiber optic,61.87,2722.28,1.0,Credit card,2022-02-18,,No
+C0099,Male,1,26,Month-to-month,Fiber optic,63.09,1640.34,1.0,Electronic check,2023-08-12,,No
+C1719,Female,0,28,One year,DSL,41.31,1156.68,2.0,Electronic check,2023-06-13,,No
+C1967,Female,0,37,Month-to-month,DSL,41.3,1528.10,2.0,Bank transfer,2022-09-16,,No
+C1546,Female,0,23,Month-to-month,Fiber optic,79.25,1822.75,0.0,Credit card,2023-11-10,,No
+C1951,Female,0,43,,DSL,41.24,1773.32,2.0,Credit card,2022-03-20,,No
+C1583,Male,0,13,Month-to-month,DSL,40.22,522.86,0.0,Mailed check,2024-09-05,,No
+C1798,Male,0,21,One year,Fiber optic,65.55,1376.55,1.0,Credit card,2024-01-09,,No
+C1127,Female,1,8,Two year,DSL,43.5,348.00,2.0,Bank transfer,2025-02-02,,No
+C1698,Male,0,28,Month-to-month,DSL,26.3,736.40,1.0,Electronic check,2023-06-13,,No
+C0168,Male,0,17,Month-to-month,DSL,59.07,1004.19,4.0,Mailed check,2024-05-08,,No
+C0805,Male,1,14,Month-to-month,DSL,52.59,736.26,1.0,Mailed check,2024-08-06,,No
+C0931,Male,0,9,One year,Fiber optic,87.95,791.55,1.0,Credit card,2025-01-03,,No
+C0493,Male,0,36,Two year,Fiber optic,84.62,3046.32,1.0,Bank transfer,2022-10-16,,No
+C0456,Female,0,22,Month-to-month,Fiber optic,74.51,1639.22,0.0,Credit card,2023-12-10,,No
+C1970,Female,0,16,One year,DSL,55.0,880.00,4.0,Credit card,2024-06-07,,No
+C1335,Female,0,19,One year,No,20.16,383.04,6.0,Credit card,2024-03-09,,No
+C0522,Female,1,11,Month-to-month,Fiber optic,59.97,659.67,2.0,Mailed check,2024-11-04,,No
+C1900,Male,0,20,Month-to-month,No,15.36,307.20,2.0,Mailed check,2024-02-08,,No
+C1549,Female,0,38,Month-to-month,No,25.06,952.28,2.0,Mailed check,2022-08-17,,No
+C1361,Male,0,55,Two year,DSL,43.25,2378.75,3.0,Mailed check,2021-03-25,,No
+C0014,Female,0,34,Month-to-month,DSL,42.99,1461.66,0.0,Mailed check,2022-12-15,,No
+C0390,Male,0,72,Month-to-month,Fiber optic,79.36,5713.92,1.0,Electronic check,2019-11-01,,No
+C2013,Male,0,38,Two year,DSL,63.56,2415.28,1.0,Bank transfer,2022-08-17,,No
+C1739,Female,0,21,Month-to-month,Fiber optic,85.69,1799.49,3.0,Bank transfer,2024-01-09,Poor service,Yes
+C0906,Female,1,43,Month-to-month,DSL,23.21,998.03,,Electronic check,2022-03-20,,No
+C1447,Female,0,72,One year,Fiber optic,,5276.88,1.0,Bank transfer,2019-11-01,,No
+C0607,Male,0,17,Month-to-month,Fiber optic,77.85,1323.45,1.0,Credit card,2024-05-08,,No
+C1465,Female,0,2,One year,No,16.1,32.20,2.0,Electronic check,2025-08-01,,No
+C1770,Female,0,8,Two year,DSL,48.39,387.12,1.0,Mailed check,2025-02-02,,No
+C1625,Female,0,19,Month-to-month,Fiber optic,69.4,1318.60,3.0,Credit card,2024-03-09,Price,Yes
+C0688,Female,0,5,Month-to-month,No,32.15,160.75,2.0,Electronic check,2025-05-03,Moved away,Yes
+C0876,Female,0,27,One year,No,32.76,884.52,0.0,Bank transfer,2023-07-13,,No
+C1923,Female,1,17,Month-to-month,No,21.3,362.10,0.0,Credit card,2024-05-08,,No
+C0502,Female,0,28,Two year,DSL,46.67,1306.76,3.0,Mailed check,2023-06-13,,No
+C2113,Female,0,21,Month-to-month,DSL,41.59,873.39,0.0,Mailed check,2024-01-09,,No
+C1722,Male,0,61,Month-to-month,DSL,31.2,1903.20,2.0,Electronic check,2020-09-26,,No
+C0429,Male,1,14,Month-to-month,DSL,46.98,657.72,2.0,Electronic check,2024-08-06,Poor service,Yes
+C1026,Male,0,49,Two year,No,15.0,735.00,1.0,Electronic check,2021-09-21,,No
+C1802,Female,0,12,Two year,DSL,47.96,575.52,2.0,Bank transfer,2024-10-05,,No
+C1509,Female,0,17,Month-to-month,Fiber optic,77.1,1310.70,2.0,Bank transfer,2024-05-08,Competitor offer,Yes
+C0026,Male,0,6,One year,DSL,56.26,337.56,1.0,Electronic check,2025-04-03,,No
+C2087,Male,0,3,Month-to-month,No,17.13,51.39,3.0,Credit card,2025-07-02,,No
+C1777,Female,0,29,One year,Fiber optic,73.61,2134.69,1.0,Mailed check,2023-05-14,,No
+C0716,Male,0,12,One year,Fiber optic,67.85,814.20,2.0,Bank transfer,2024-10-05,Price,Yes
+C1779,Female,1,72,Month-to-month,No,15.0,1080.00,1.0,Mailed check,2019-11-01,,No
+C1355,Male,0,18,Month-to-month,DSL,24.91,448.38,2.0,Electronic check,2024-04-08,,No
+C0116,Female,0,6,Two year,DSL,46.07,276.42,1.0,Electronic check,2025-04-03,,No
+C2102,Male,1,55,Month-to-month,Fiber optic,74.92,4120.60,2.0,Electronic check,2021-03-25,,No
+C0848,Female,0,2,One year,DSL,50.08,100.16,1.0,Electronic check,2025-08-01,,No
+C0371,Female,0,38,Month-to-month,DSL,46.47,1765.86,1.0,Mailed check,2022-08-17,,No
+C1152,Male,0,29,Month-to-month,DSL,50.44,1462.76,2.0,Mailed check,2023-05-14,,No
+C1359,Male,0,40,Two year,Fiber optic,76.08,3043.20,1.0,Credit card,2022-06-18,,No
+C0864,Female,0,47,Month-to-month,No,24.58,1155.26,0.0,Bank transfer,2021-11-20,,No
+C0954,Female,0,54,Month-to-month,No,30.13,1627.02,2.0,Mailed check,2021-04-24,,No
+C0097,Female,1,10,Two year,DSL,34.97,349.70,0.0,Mailed check,2024-12-04,,No
+C1725,Male,1,53,Two year,DSL,51.13,2709.89,2.0,Bank transfer,2021-05-24,,No
+C0587,Female,1,3,One year,No,18.77,56.31,1.0,Mailed check,2025-07-02,,No
+C1843,Female,0,21,Two year,No,26.52,556.92,2.0,Bank transfer,2024-01-09,,No
+C0612,Female,0,59,One year,DSL,46.24,2728.16,0.0,Bank transfer,2020-11-25,,No
+C1835,Male,0,8,Two year,Fiber optic,67.6,540.80,0.0,Mailed check,2025-02-02,,No
+C1821,Male,0,6,One year,Fiber optic,64.64,387.84,1.0,Mailed check,2025-04-03,,No
+C1023,Male,0,7,Month-to-month,No,21.71,151.97,4.0,Credit card,2025-03-04,Price,Yes
+C1528,Male,0,10,One year,DSL,34.03,340.30,3.0,Bank transfer,2024-12-04,,No
+C1634,Female,1,31,One year,Fiber optic,69.93,2167.83,3.0,Credit card,2023-03-15,,No
+C0512,Female,0,20,Month-to-month,DSL,60.79,1215.80,1.0,Mailed check,2024-02-08,,No
+C1839,Male,0,12,One year,Fiber optic,62.6,751.20,1.0,Credit card,2024-10-05,,No
+C0566,Female,0,3,One year,No,19.65,58.95,1.0,Mailed check,2025-07-02,,No
+C1418,Male,0,12,One year,DSL,45.96,551.52,3.0,Electronic check,2024-10-05,Price,Yes
+C0119,Female,0,2,Month-to-month,DSL,49.21,98.42,1.0,Mailed check,2025-08-01,,No
+C0506,Male,0,41,Month-to-month,Fiber optic,,2676.48,2.0,Electronic check,2022-05-19,,No
+C1796,Female,0,46,,No,,945.76,0.0,Mailed check,2021-12-20,,No
+C1137,Male,0,72,Month-to-month,DSL,48.65,3502.80,1.0,Mailed check,2019-11-01,,No
+C0022,Female,1,28,One year,DSL,32.79,918.12,0.0,Credit card,2023-06-13,,No
+C0501,Male,1,43,month-to-month ,DSL,44.73,1923.39,1.0,Mailed check,2022-03-20,Price,Yes
+C0825,Female,0,43,Two year,Fiber optic,82.88,3563.84,1.0,Mailed check,2022-03-20,,No
+C1767,Female,0,22,Two year,DSL,54.0,1188.00,2.0,Credit card,2023-12-10,,No
+C1459,Female,0,20,Two year,Fiber optic,63.37,1267.40,1.0,Bank transfer,2024-02-08,,No
+C1960,Male,0,25,Two year,No,,425.50,1.0,Credit card,2023-09-11,,No
+C0165,Female,0,43,Month-to-month,DSL,59.36,2552.48,0.0,Bank transfer,2022-03-20,Price,Yes
+C2021,Female,0,22,Two year,Fiber optic,73.54,1617.88,2.0,Bank transfer,2023-12-10,,No
+C1813,Female,0,27,Two year,DSL,28.01,756.27,5.0,Bank transfer,2023-07-13,,No
+C2111,Female,0,30,Month-to-month,DSL,36.29,1088.70,0.0,Mailed check,2023-04-14,,No
+C2040,Male,0,65,Two year,DSL,49.43,3212.95,,Bank transfer,2020-05-29,,No
+C0807,Female,0,55,One year,Fiber optic,70.97,3903.35,2.0,Mailed check,2021-03-25,,No
+C1339,Male,1,10,Month-to-month,DSL,48.14,481.40,,Bank transfer,2024-12-04,,No
+C1847,Male,0,35,Month-to-month,DSL,58.94,2062.90,2.0,Mailed check,2022-11-15,Price,Yes
+C0379,Female,0,19,One year,DSL,44.62,847.78,0.0,Electronic check,2024-03-09,,No
+C0064,Female,0,15,Month-to-month,Fiber optic,72.41,1086.15,1.0,Electronic check,2024-07-07,Competitor offer,Yes
+C0741,Female,1,13,Two year,DSL,47.1,612.30,0.0,Bank transfer,2024-09-05,,No
+C0936,Female,1,28,Two year,Fiber optic,71.29,1996.12,2.0,Electronic check,2023-06-13,,No
+C0699,Male,0,22,Month-to-month,Fiber optic,78.7,1731.40,3.0,Mailed check,2023-12-10,,No
+C1016,Male,0,36,Month-to-month,Fiber optic,97.61,3513.96,1.0,Mailed check,2022-10-16,,No
+C2172,Male,0,23,One year,No,21.12,485.76,2.0,Bank transfer,2023-11-10,,No
+C0295,Male,0,42,Month-to-month,DSL,43.4,1822.80,2.0,Mailed check,2022-04-19,,No
+C1241,Male,0,67,Two year,Fiber optic,72.8,4877.60,0.0,Electronic check,2020-03-30,,No
+C2151,Male,0,51,One year,Fiber optic,64.5,3289.50,5.0,Mailed check,2021-07-23,,No
+C0316,Female,0,36,Month-to-month,No,15.0,540.00,2.0,Bank transfer,2022-10-16,,No
+C0529,Male,0,7,One year,Fiber optic,100.87,706.09,2.0,Credit card,2025-03-04,Moved away,Yes
+C0131,Female,0,23,One year,DSL,48.7,1120.10,5.0,Electronic check,2023-11-10,,No
+C1943,Female,0,21,Two year,No,15.0,315.00,1.0,Mailed check,2024-01-09,,No
+C0190,Female,0,72,Month-to-month,Fiber optic,81.24,5849.28,2.0,Mailed check,2019-11-01,,No
+C0028,Male,1,21,One year,No,19.76,414.96,2.0,Bank transfer,2024-01-09,,No
+C0759,Male,1,52,Month-to-month,DSL,51.22,2663.44,1.0,Bank transfer,2021-06-23,,No
+C0650,Female,0,15,Month-to-month,Fiber optic,80.93,1213.95,,Mailed check,2024-07-07,Poor service,Yes
+C1166,Male,1,29,Month-to-month,Fiber optic,70.42,2042.18,2.0,Credit card,2023-05-14,,No
+C1115,Male,0,10,One year,DSL,33.79,337.90,1.0,Mailed check,2024-12-04,,No
+C1496,Female,0,16,Two year,DSL,45.16,722.56,1.0,Bank transfer,2024-06-07,,No
+C0928,Female,0,41,One year,Fiber optic,64.0,2624.00,2.0,Electronic check,2022-05-19,,No
+C1085,Male,0,42,One year,Fiber optic,63.25,2656.50,1.0,Mailed check,2022-04-19,,No
+C2004,Female,0,72,Month-to-month,Fiber optic,68.51,4932.72,3.0,Mailed check,2019-11-01,,No
+C1011,Male,0,50,Two year,Fiber optic,,3785.00,2.0,Credit card,2021-08-22,,No
+C0322,Female,0,22,One year,DSL,35.77,786.94,1.0,Electronic check,2023-12-10,,No
+C1911,Female,0,24,Month-to-month,DSL,33.34,800.16,5.0,Bank transfer,2023-10-11,Moved away,Yes
+C1423,Female,0,38,Month-to-month,Fiber optic,71.46,2715.48,0.0,Bank transfer,2022-08-17,,No
+C1278,Male,0,62,Two year,No,29.0,1798.00,1.0,Electronic check,2020-08-27,,No
+C0267,Female,0,31,Month-to-month,Fiber optic,57.06,1768.86,,Electronic check,2023-03-15,Moved away,Yes
+C1516,Male,0,18,,DSL,46.56,838.08,4.0,Mailed check,2024-04-08,,No
+C0586,Female,0,19,Two year,DSL,43.96,835.24,3.0,Mailed check,2024-03-09,,No
+C0711,Male,1,22,Month-to-month,No,15.0,330.00,0.0,Bank transfer,2023-12-10,Price,Yes
+C1372,Female,0,72,Month-to-month,DSL,46.66,3359.52,1.0,Mailed check,2019-11-01,,No
+C1652,Male,0,21,Month-to-month,Fiber optic,64.04,1344.84,1.0,Electronic check,2024-01-09,,No
+C1826,Female,0,72,Month-to-month,DSL,53.24,3833.28,0.0,Mailed check,2019-11-01,,No
+C0076,Male,0,5,Month-to-month,Fiber optic,84.69,423.45,1.0,Mailed check,2025-05-03,,No
+C1756,Female,0,36,One year,No,15.0,540.00,5.0,Electronic check,2022-10-16,,No
+C1689,Female,0,14,Month-to-month,DSL,47.41,663.74,1.0,Bank transfer,2024-08-06,,No
+C0220,Female,0,48,Month-to-month,No,15.0,720.00,2.0,Bank transfer,2021-10-21,,No
+C1037,Female,0,15,One year,Fiber optic,88.9,1333.50,0.0,Bank transfer,2024-07-07,,No
+C0303,Male,1,31,One year,DSL,48.51,1503.81,5.0,Electronic check,2023-03-15,,No
+C0572,Female,0,2,Month-to-month,Fiber optic,61.54,123.08,1.0,Electronic check,2025-08-01,Competitor offer,Yes
+C1328,Male,0,35,Month-to-month,DSL,38.96,1363.60,0.0,Mailed check,2022-11-15,,No
+C1925,Female,0,19,One year,DSL,56.06,1065.14,1.0,Electronic check,2024-03-09,,No
+C0631,Male,0,17,Two year,Fiber optic,78.32,1331.44,1.0,Bank transfer,2024-05-08,,No
+C1555,Female,0,9,Month-to-month,DSL,55.98,503.82,0.0,Credit card,2025-01-03,,No
+C1601,Female,1,24,Month-to-month,DSL,42.21,1013.04,0.0,Electronic check,2023-10-11,Moved away,Yes
+C1765,Male,0,51,Month-to-month,Fiber optic,88.83,4530.33,4.0,Electronic check,2021-07-23,Moved away,Yes
+C1692,Female,0,19,month-to-month ,No,25.84,490.96,2.0,Mailed check,2024-03-09,,No
+C1129,Male,1,57,Month-to-month,No,19.87,1132.59,5.0,Bank transfer,2021-01-24,,No
+C0181,Male,0,31,One year,Fiber optic,62.79,1946.49,,Mailed check,2023-03-15,,No
+C1671,Female,0,26,Month-to-month,Fiber optic,73.42,1908.92,3.0,Bank transfer,2023-08-12,Moved away,Yes
+C1833,Female,1,61,Month-to-month,No,26.32,1605.52,2.0,Credit card,2020-09-26,,No
+C1627,Male,0,2,Month-to-month,Fiber optic,71.11,142.22,2.0,Mailed check,2025-08-01,Competitor offer,Yes
+C1470,Male,0,26,Two year,DSL,41.91,1089.66,0.0,Credit card,2023-08-12,,No
+C1889,Female,0,32,Two year,DSL,44.12,1411.84,2.0,Credit card,2023-02-13,,No
+C0377,Male,1,28,Two year,Fiber optic,83.61,2341.08,1.0,Bank transfer,2023-06-13,,No
+C1480,Male,0,8,Two year,No,15.0,120.00,0.0,Bank transfer,2025-02-02,,No
+C0732,Male,0,26,One year,Fiber optic,91.65,2382.90,1.0,Bank transfer,2023-08-12,,No
+C0024,Female,0,41,One year,No,15.0,615.00,1.0,Bank transfer,2022-05-19,,No
+C1948,Female,0,47,Month-to-month,Fiber optic,89.72,4216.84,2.0,Credit card,2021-11-20,,No
+C0684,Male,0,34,Two year,Fiber optic,64.37,2188.58,2.0,Mailed check,2022-12-15,,No
+C0916,Female,0,6,Month-to-month,DSL,38.74,232.44,1.0,Mailed check,2025-04-03,Poor service,Yes
+C0347,Male,0,18,Month-to-month,DSL,57.1,1027.80,2.0,Credit card,2024-04-08,Price,Yes
+C2001,Male,0,9,Month-to-month,DSL,54.24,488.16,3.0,Bank transfer,2025-01-03,,No
+C0644,Male,0,31,Month-to-month,No,15.0,465.00,0.0,Electronic check,2023-03-15,,No
+C0900,Female,0,26,One year,No,15.58,405.08,3.0,Credit card,2023-08-12,,No
+C0390,Male,0,72,Month-to-month,Fiber optic,79.36,5713.92,1.0,Electronic check,2019-11-01,,No
+C0009,Female,0,46,Month-to-month,Fiber optic,65.51,3013.46,0.0,Bank transfer,2021-12-20,,No
+C2177,Male,0,18,Month-to-month,Fiber optic,72.92,1312.56,,Mailed check,2024-04-08,Price,Yes
+C0229,Male,0,72,Month-to-month,Fiber optic,,6063.84,3.0,Bank transfer,2019-11-01,,No
+C0490,Male,0,11,Month-to-month,DSL,44.63,490.93,4.0,Electronic check,2024-11-04,,No
+C0214,Male,0,16,Month-to-month,Fiber optic,87.91,1406.56,1.0,Electronic check,2024-06-07,,No
+C1352,Female,0,23,Month-to-month,Fiber optic,77.87,1791.01,0.0,Mailed check,2023-11-10,,No
+C0872,Male,0,15,Month-to-month,No,23.8,357.00,0.0,Mailed check,2024-07-07,Moved away,Yes
+C1121,Female,0,28,Two year,Fiber optic,72.98,2043.44,1.0,Bank transfer,2023-06-13,,No
+C1303,Male,0,25,Month-to-month,Fiber optic,70.63,1765.75,6.0,Mailed check,2023-09-11,Price,Yes
+C0450,Female,0,20,Two year,DSL,36.54,730.80,,Credit card,2024-02-08,Competitor offer,Yes
+C1660,Female,0,21,One year,Fiber optic,62.46,1311.66,2.0,Credit card,2024-01-09,,No
+C0016,Male,0,39,Month-to-month,DSL,51.32,2001.48,2.0,Mailed check,2022-07-18,,No
+C1375,Male,0,23,Month-to-month,Fiber optic,75.63,1739.49,1.0,Mailed check,2023-11-10,,No
+C1800,Male,0,51,Month-to-month,DSL,46.22,2357.22,0.0,Credit card,2021-07-23,,No
+C2099,Female,0,15,,DSL,41.81,627.15,0.0,Electronic check,2024-07-07,,No
+C1996,Male,0,30,Two year,No,24.19,725.70,0.0,Mailed check,2023-04-14,,No
+C1679,Male,1,72,Month-to-month,No,26.36,1897.92,1.0,Bank transfer,2019-11-01,,No
+C1938,Male,0,72,One year,Fiber optic,79.02,5689.44,0.0,Mailed check,2019-11-01,,No
+C0824,Female,0,34,One year,DSL,40.54,1378.36,3.0,Electronic check,2022-12-15,,No
+C1140,Female,0,33,Two year,Fiber optic,76.21,2514.93,,Mailed check,2023-01-14,,No
+C0547,Female,0,16,Month-to-month,Fiber optic,74.53,1192.48,0.0,Bank transfer,2024-06-07,Price,Yes
+C0728,Male,0,27,Month-to-month,No,15.0,405.00,1.0,Credit card,2023-07-13,Price,Yes
+C1413,Male,0,49,month-to-month ,DSL,35.84,1756.16,1.0,Mailed check,2021-09-21,,No
+C1272,Male,1,35,One year,No,15.77,551.95,1.0,Mailed check,2022-11-15,,No
+C0355,Female,0,53,Two year,Fiber optic,71.56,3792.68,1.0,Mailed check,2021-05-24,,No
+C0281,Male,0,14,Month-to-month,DSL,36.05,504.70,0.0,Mailed check,2024-08-06,Poor service,Yes
+C0208,Male,1,43,Month-to-month,Fiber optic,72.64,3123.52,1.0,Mailed check,2022-03-20,,No
+C1626,Male,0,9,Month-to-month,Fiber optic,67.2,604.80,1.0,Electronic check,2025-01-03,Moved away,Yes
+C0769,Male,0,13,Month-to-month,Fiber optic,65.65,853.45,0.0,Credit card,2024-09-05,,No
+C0952,Male,0,6,Month-to-month,Fiber optic,74.97,449.82,2.0,Bank transfer,2025-04-03,,No
+C1794,Female,0,18,Month-to-month,Fiber optic,62.44,1123.92,4.0,Mailed check,2024-04-08,,No
+C1868,Male,1,34,Month-to-month,Fiber optic,72.39,2461.26,0.0,Bank transfer,2022-12-15,,No
+C0417,Male,1,4,One year,DSL,44.17,176.68,1.0,Bank transfer,2025-06-02,,No
+C2015,Male,0,39,Month-to-month,Fiber optic,67.17,2619.63,1.0,Electronic check,2022-07-18,,No
+C1295,Male,0,19,Month-to-month,DSL,39.35,747.65,4.0,Credit card,2024-03-09,,No
+C1831,Male,0,31,Month-to-month,DSL,49.36,1530.16,1.0,Mailed check,2023-03-15,Poor service,Yes
+C1990,Male,0,13,Month-to-month,DSL,46.44,603.72,1.0,Bank transfer,2024-09-05,Price,Yes
+C1030,Male,0,27,Month-to-month,Fiber optic,72.91,1968.57,1.0,Mailed check,2023-07-13,,No
+C0443,Male,0,24,Month-to-month,Fiber optic,72.66,1743.84,1.0,Credit card,2023-10-11,,No
+C1337,Female,0,29,Two year,DSL,35.02,1015.58,2.0,Bank transfer,2023-05-14,,No
+C2005,Female,0,14,Month-to-month,Fiber optic,71.52,1001.28,1.0,Electronic check,2024-08-06,,No
+C1768,Female,0,38,One year,No,31.08,1181.04,3.0,Credit card,2022-08-17,,No
+C0537,Female,0,22,One year,DSL,51.46,1132.12,1.0,Mailed check,2023-12-10,,No
+C2178,Female,0,72,Month-to-month,No,20.1,1447.20,,Bank transfer,2019-11-01,,No
+C0784,Female,0,51,One year,Fiber optic,74.92,3820.92,3.0,Electronic check,2021-07-23,,No
+C0349,Male,0,18,Month-to-month,DSL,37.74,679.32,0.0,Bank transfer,2024-04-08,,No
+C0972,Female,0,16,Month-to-month,Fiber optic,79.96,1279.36,,Bank transfer,2024-06-07,Competitor offer,Yes
+C0404,Male,0,51,Month-to-month,Fiber optic,66.76,3404.76,0.0,Mailed check,2021-07-23,,No
+C0363,Male,0,6,Month-to-month,No,34.99,209.94,,Electronic check,2025-04-03,,No
+C0755,Female,0,3,Month-to-month,DSL,42.86,128.58,3.0,Credit card,2025-07-02,,No
+C0798,Male,0,61,Two year,Fiber optic,75.8,4623.80,1.0,Bank transfer,2020-09-26,,No
+C0027,Female,0,18,,Fiber optic,77.94,1402.92,3.0,Credit card,2024-04-08,,No
+C1353,Male,0,8,One year,DSL,30.99,247.92,2.0,Bank transfer,2025-02-02,,No
+C1521,Female,0,35,Month-to-month,Fiber optic,73.38,2568.30,1.0,Mailed check,2022-11-15,,No
+C0178,Female,0,45,Month-to-month,No,19.12,860.40,1.0,Electronic check,2022-01-19,,No
+C0357,Female,1,51,Month-to-month,Fiber optic,,3612.33,2.0,Credit card,2021-07-23,,No
+C1823,Female,0,28,One year,Fiber optic,79.13,2215.64,1.0,Mailed check,2023-06-13,,No
+C1402,Male,0,72,month-to-month ,No,15.0,1080.00,3.0,Mailed check,2019-11-01,,No
+C1922,Male,0,26,Month-to-month,No,15.0,390.00,0.0,Credit card,2023-08-12,,No
+C0253,Female,0,3,Two year,DSL,35.65,106.95,0.0,Electronic check,2025-07-02,,No
+C0733,Female,0,7,Month-to-month,DSL,55.0,385.00,1.0,Bank transfer,2025-03-04,,No
+C0415,Male,0,17,Month-to-month,No,18.58,315.86,4.0,Bank transfer,2024-05-08,Moved away,Yes
+C0559,Male,0,27,Two year,Fiber optic,73.62,1987.74,3.0,Credit card,2023-07-13,,No
+C0554,Female,0,41,Month-to-month,DSL,42.46,1740.86,0.0,Credit card,2022-05-19,,No
+C1398,Male,0,45,Two year,Fiber optic,92.99,4184.55,1.0,Electronic check,2022-01-19,,No
+C0194,Male,0,8,One year,Fiber optic,83.49,667.92,0.0,Credit card,2025-02-02,Moved away,Yes
+C2147,Female,0,11,Month-to-month,No,15.0,165.00,,Credit card,2024-11-04,,No
+C1386,Female,0,41,One year,No,21.29,872.89,,Bank transfer,2022-05-19,,No
+C0474,Female,0,36,Month-to-month,No,15.0,540.00,0.0,Bank transfer,2022-10-16,,No
+C1600,Female,0,16,Month-to-month,Fiber optic,74.72,1195.52,0.0,Mailed check,2024-06-07,,No
+C2170,Male,1,2,One year,DSL,41.95,83.90,3.0,Electronic check,2025-08-01,,No
+C0446,Male,0,10,Month-to-month,DSL,37.98,379.80,0.0,Credit card,2024-12-04,,No
+C1264,Female,0,24,Month-to-month,No,27.64,663.36,3.0,Mailed check,2023-10-11,,No
+C1289,Female,0,63,Month-to-month,DSL,51.16,3223.08,2.0,Bank transfer,2020-07-28,,No
+C1576,Female,1,29,Two year,DSL,41.93,1215.97,2.0,Credit card,2023-05-14,,No
+C1778,Male,0,7,Two year,DSL,61.89,433.23,0.0,Bank transfer,2025-03-04,,No
+C0452,Female,0,36,Month-to-month,Fiber optic,76.63,2758.68,3.0,Electronic check,2022-10-16,,No
+C1701,Male,0,52,Two year,DSL,39.91,2075.32,3.0,Electronic check,2021-06-23,,No
+C0465,Male,0,23,One year,Fiber optic,67.88,1561.24,0.0,Mailed check,2023-11-10,,No
+C0721,Female,0,64,Month-to-month,DSL,33.54,2146.56,2.0,Bank transfer,2020-06-28,,No
+C1464,Female,0,20,Two year,No,15.0,300.00,2.0,Mailed check,2024-02-08,,No
+C1456,Female,0,63,Month-to-month,No,18.35,1156.05,3.0,Electronic check,2020-07-28,,No
+C0459,Female,0,38,Two year,DSL,53.06,2016.28,1.0,Credit card,2022-08-17,,No
+C2079,Male,0,34,Month-to-month,No,29.02,986.68,1.0,Bank transfer,2022-12-15,,No
+C1181,Male,0,5,One year,No,22.0,110.00,2.0,Electronic check,2025-05-03,,No
+C2131,Female,1,14,Month-to-month,DSL,64.18,898.52,2.0,Bank transfer,2024-08-06,,No
+C0511,Female,0,27,Month-to-month,Fiber optic,75.97,2051.19,1.0,Mailed check,2023-07-13,Competitor offer,Yes
+C0370,Female,0,35,One year,DSL,35.34,1236.90,0.0,Credit card,2022-11-15,,No
+C0485,Female,1,25,month-to-month ,No,17.71,442.75,1.0,Bank transfer,2023-09-11,,No
+C1313,Female,0,72,Month-to-month,No,36.7,2642.40,7.0,Bank transfer,2019-11-01,,No
+C2060,Female,0,72,Month-to-month,No,15.0,1080.00,0.0,Electronic check,2019-11-01,,No
+C0308,Male,0,5,Month-to-month,Fiber optic,78.16,390.80,1.0,Mailed check,2025-05-03,Price,Yes
+C0286,Female,0,47,Month-to-month,No,23.87,1121.89,0.0,Electronic check,2021-11-20,,No
+C1780,Female,0,24,One year,No,24.01,576.24,2.0,Electronic check,2023-10-11,,No
+C1415,Female,0,31,Month-to-month,Fiber optic,78.49,2433.19,3.0,Electronic check,2023-03-15,,No
+C1702,Female,0,72,Month-to-month,DSL,36.12,2600.64,2.0,Electronic check,2019-11-01,,No
+C1983,Female,0,39,Month-to-month,Fiber optic,82.96,3235.44,0.0,Credit card,2022-07-18,,No
+C1904,Male,0,22,Two year,Fiber optic,63.27,1391.94,3.0,Electronic check,2023-12-10,,No
+C1029,Male,0,3,One year,DSL,48.56,145.68,1.0,Mailed check,2025-07-02,,No
+C1585,Male,0,52,Month-to-month,DSL,51.36,2670.72,2.0,Electronic check,2021-06-23,,No
+C1404,Male,0,49,Month-to-month,No,15.0,735.00,2.0,Mailed check,2021-09-21,,No
+C1524,Male,0,43,Month-to-month,No,29.34,1261.62,1.0,Mailed check,2022-03-20,,No
+C0622,Female,0,11,Month-to-month,DSL,43.3,476.30,1.0,Mailed check,2024-11-04,,No
+C2139,Female,0,14,Month-to-month,Fiber optic,77.81,1089.34,2.0,Mailed check,2024-08-06,,No
+C1902,Male,0,30,Month-to-month,Fiber optic,83.69,2510.70,2.0,Mailed check,2023-04-14,Price,Yes
+C1086,Male,1,11,Month-to-month,DSL,41.93,461.23,1.0,Mailed check,2024-11-04,,No
+C1984,Female,0,50,One year,Fiber optic,84.03,4201.50,2.0,Mailed check,2021-08-22,,No
+C0987,Female,0,7,Month-to-month,Fiber optic,73.35,513.45,1.0,Bank transfer,2025-03-04,,No
+C2082,Male,0,45,Month-to-month,No,15.86,713.70,1.0,Credit card,2022-01-19,,No
+C1572,Female,0,9,Month-to-month,Fiber optic,82.97,746.73,1.0,Bank transfer,2025-01-03,,No
+C1190,Male,0,12,Month-to-month,Fiber optic,71.9,862.80,1.0,Credit card,2024-10-05,,No
+C0775,Male,0,23,,Fiber optic,80.55,1852.65,2.0,Credit card,2023-11-10,,No
+C0978,Male,0,20,Month-to-month,Fiber optic,74.51,1490.20,1.0,Mailed check,2024-02-08,,No
+C1757,Male,0,48,Month-to-month,No,33.29,1597.92,1.0,Bank transfer,2021-10-21,,No
+C1534,Female,0,13,Month-to-month,No,24.6,319.80,1.0,Mailed check,2024-09-05,,No
+C0947,Male,0,9,Month-to-month,DSL,52.63,473.67,1.0,Credit card,2025-01-03,Price,Yes
+C1527,Female,0,51,Month-to-month,Fiber optic,74.36,3792.36,0.0,Mailed check,2021-07-23,,No
+C1035,Female,0,50,Two year,Fiber optic,88.59,4429.50,2.0,Electronic check,2021-08-22,,No
+C0098,Male,0,40,Month-to-month,No,18.62,744.80,2.0,Mailed check,2022-06-18,,No
+C1124,Female,0,34,Month-to-month,Fiber optic,69.43,2360.62,1.0,Bank transfer,2022-12-15,,No
+C1228,Male,0,30,Month-to-month,DSL,54.35,1630.50,3.0,Bank transfer,2023-04-14,,No
+C1550,Female,0,38,Two year,DSL,41.02,1558.76,2.0,Mailed check,2022-08-17,,No
+C0140,Female,0,14,Month-to-month,Fiber optic,87.22,1221.08,2.0,Credit card,2024-08-06,,No
+C1376,Female,0,72,Two year,DSL,53.5,3852.00,2.0,Credit card,2019-11-01,,No
+C0283,Female,1,17,Month-to-month,DSL,35.83,609.11,2.0,Electronic check,2024-05-08,,No
+C1869,Male,0,18,One year,Fiber optic,75.49,1358.82,2.0,Electronic check,2024-04-08,,No
+C1649,Female,0,44,Month-to-month,Fiber optic,74.87,3294.28,0.0,Bank transfer,2022-02-18,,No
+C2199,Female,0,7,One year,Fiber optic,82.72,579.04,3.0,Credit card,2025-03-04,Poor service,Yes
+C1491,Female,1,18,Two year,DSL,31.92,574.56,2.0,Electronic check,2024-04-08,,No
+C1172,Female,0,12,Month-to-month,Fiber optic,70.0,840.00,1.0,Mailed check,2024-10-05,,No
+C2110,Male,0,30,Month-to-month,Fiber optic,71.18,2135.40,0.0,Credit card,2023-04-14,Poor service,Yes
+C0726,Male,0,19,Two year,Fiber optic,68.11,1294.09,1.0,Electronic check,2024-03-09,,No
+C1434,Female,0,35,Month-to-month,DSL,46.72,1635.20,1.0,Credit card,2022-11-15,,No
+C1178,Male,0,21,Two year,No,32.22,676.62,3.0,Credit card,2024-01-09,,No
+C0678,Male,0,33,Two year,Fiber optic,69.21,2283.93,3.0,Mailed check,2023-01-14,,No
+C1887,Male,0,25,Month-to-month,Fiber optic,86.19,2154.75,2.0,Mailed check,2023-09-11,,No
+C0129,Male,0,21,One year,DSL,56.76,1191.96,0.0,Mailed check,2024-01-09,Competitor offer,Yes
+C1019,Male,0,72,One year,DSL,52.75,3798.00,1.0,Mailed check,2019-11-01,,No
+C2132,Male,0,23,Two year,Fiber optic,74.41,1711.43,3.0,Electronic check,2023-11-10,,No
+C1801,Male,0,72,Month-to-month,Fiber optic,85.8,6177.60,2.0,Electronic check,2019-11-01,,No
+C1330,Male,0,15,Month-to-month,No,19.18,287.70,3.0,Bank transfer,2024-07-07,,No
+C1654,Female,0,19,One year,DSL,62.5,1187.50,5.0,Mailed check,2024-03-09,,No
+C0523,Female,0,41,One year,No,26.21,1074.61,0.0,Credit card,2022-05-19,,No
+C0265,Female,1,63,Month-to-month,Fiber optic,85.27,5372.01,1.0,Electronic check,2020-07-28,,No
+C0167,Male,0,24,Month-to-month,No,15.61,374.64,2.0,Bank transfer,2023-10-11,Competitor offer,Yes
+C1640,Female,0,37,One year,DSL,29.84,1104.08,3.0,Electronic check,2022-09-16,,No
+C0873,Female,0,16,Month-to-month,Fiber optic,74.77,1196.32,2.0,Credit card,2024-06-07,,No
+C1935,Female,0,32,One year,DSL,56.18,1797.76,1.0,Electronic check,2023-02-13,,No
+C0888,Male,0,28,Two year,Fiber optic,87.56,2451.68,2.0,Bank transfer,2023-06-13,,No
+C0889,Female,0,11,Month-to-month,Fiber optic,,810.04,1.0,Mailed check,2024-11-04,Moved away,Yes
+C1481,Female,0,63,One year,Fiber optic,83.29,5247.27,2.0,Electronic check,2020-07-28,,No
+C0664,Male,0,49,One year,Fiber optic,82.18,4026.82,2.0,Bank transfer,2021-09-21,,No
+C0796,Male,0,54,Month-to-month,DSL,,2704.32,1.0,Mailed check,2021-04-24,,No
+C0632,Male,0,28,Two year,Fiber optic,71.94,2014.32,,Electronic check,2023-06-13,,No
+C0949,Female,0,35,One year,No,28.8,1008.00,2.0,Electronic check,2022-11-15,,No
+C0499,Male,0,72,One year,DSL,40.97,2949.84,2.0,Credit card,2019-11-01,,No
+C0946,Female,0,23,Month-to-month,Fiber optic,68.8,1582.40,3.0,Electronic check,2023-11-10,,No
+C0715,Male,0,43,Month-to-month,DSL,38.74,1665.82,,Electronic check,2022-03-20,Competitor offer,Yes
+C2194,Female,0,43,Month-to-month,DSL,54.01,2322.43,0.0,Mailed check,2022-03-20,,No
+C1615,Male,0,49,One year,No,15.42,755.58,1.0,Bank transfer,2021-09-21,,No
+C2053,Male,0,10,One year,No,19.73,197.30,1.0,Bank transfer,2024-12-04,,No
+C1878,Male,0,24,,Fiber optic,,1884.96,1.0,Electronic check,2023-10-11,,No
+C0433,Male,1,33,Month-to-month,Fiber optic,78.38,2586.54,1.0,Bank transfer,2023-01-14,Poor service,Yes
+C1915,Male,0,27,Month-to-month,DSL,39.06,1054.62,0.0,Bank transfer,2023-07-13,,No
+C2191,Female,0,17,Month-to-month,Fiber optic,77.97,1325.49,0.0,Mailed check,2024-05-08,,No
+C1773,Male,0,36,Month-to-month,DSL,43.52,1566.72,0.0,Electronic check,2022-10-16,,No
+C0069,Male,1,72,Month-to-month,Fiber optic,72.2,5198.40,0.0,Mailed check,2019-11-01,,No
+C2133,Female,0,18,Month-to-month,No,17.92,322.56,1.0,Credit card,2024-04-08,,No
+C0618,Male,0,27,Month-to-month,Fiber optic,71.72,1936.44,1.0,Mailed check,2023-07-13,Poor service,Yes
+C1603,Male,0,7,One year,DSL,54.3,380.10,0.0,Credit card,2025-03-04,,No
+C1454,Female,0,46,Month-to-month,DSL,,2467.90,2.0,Credit card,2021-12-20,,No
+C0124,Female,0,72,Month-to-month,Fiber optic,85.36,6145.92,1.0,Mailed check,2019-11-01,Price,Yes
+C0574,Female,0,41,One year,Fiber optic,66.04,2707.64,1.0,Electronic check,2022-05-19,,No
+C0335,Female,0,5,One year,Fiber optic,71.29,356.45,1.0,Electronic check,2025-05-03,Moved away,Yes
+C0834,Male,0,49,Two year,Fiber optic,71.67,3511.83,2.0,Electronic check,2021-09-21,,No
+C0339,Male,0,17,Month-to-month,Fiber optic,80.11,1361.87,3.0,Electronic check,2024-05-08,Poor service,Yes
+C2064,Female,1,16,Two year,Fiber optic,83.18,1330.88,1.0,Electronic check,2024-06-07,,No
+C1538,Female,0,17,Month-to-month,DSL,51.42,874.14,4.0,Mailed check,2024-05-08,,No
+C1421,Female,0,8,Month-to-month,Fiber optic,81.66,653.28,1.0,Mailed check,2025-02-02,,No
+C0665,Male,1,6,Two year,No,25.75,154.50,0.0,Bank transfer,2025-04-03,,No
+C0384,Male,0,40,Two year,Fiber optic,,2735.20,1.0,Credit card,2022-06-18,,No
+C1807,Male,0,60,Month-to-month,DSL,33.46,2007.60,1.0,Electronic check,2020-10-26,,No
+C0919,Female,0,40,Month-to-month,DSL,,1969.20,3.0,Electronic check,2022-06-18,Price,Yes
+C0056,Female,0,16,One year,Fiber optic,79.94,1279.04,3.0,Mailed check,2024-06-07,Competitor offer,Yes
+C1414,Male,1,64,Two year,DSL,30.24,1935.36,2.0,Mailed check,2020-06-28,,No
+C0582,Male,0,19,One year,DSL,48.08,913.52,2.0,Electronic check,2024-03-09,,No
+C1705,Female,0,20,Month-to-month,Fiber optic,66.85,1337.00,1.0,Credit card,2024-02-08,,No
+C1867,Male,0,23,One year,Fiber optic,66.84,1537.32,0.0,Electronic check,2023-11-10,,No
+C1045,Female,0,63,Month-to-month,Fiber optic,,4110.12,1.0,Mailed check,2020-07-28,,No
+C2043,Female,0,13,One year,Fiber optic,64.36,836.68,1.0,Mailed check,2024-09-05,,No
+C0171,Male,0,9,Two year,Fiber optic,80.76,726.84,2.0,Credit card,2025-01-03,,No
+C0829,Female,0,30,Month-to-month,No,16.29,488.70,2.0,Credit card,2023-04-14,,No
+C0992,Female,0,72,Month-to-month,No,15.0,1080.00,5.0,Credit card,2019-11-01,,No
+C0174,Male,0,32,Month-to-month,DSL,49.67,1589.44,0.0,Bank transfer,2023-02-13,,No
+C1192,Male,0,1,month-to-month ,Fiber optic,76.98,76.98,4.0,Bank transfer,2025-08-31,Competitor offer,Yes
+C0801,Female,1,21,One year,DSL,42.04,882.84,0.0,Mailed check,2024-01-09,,No
+C0856,Female,0,7,One year,Fiber optic,80.14,560.98,0.0,Mailed check,2025-03-04,,No
+C0958,Male,0,19,Month-to-month,Fiber optic,64.05,1216.95,1.0,Electronic check,2024-03-09,,No
+C0838,Female,0,15,One year,Fiber optic,71.68,1075.20,0.0,Bank transfer,2024-07-07,,No
+C0327,Female,0,39,Month-to-month,No,47.49,1852.11,2.0,Electronic check,2022-07-18,,No
+C0504,Male,0,18,Month-to-month,Fiber optic,73.13,1316.34,3.0,Mailed check,2024-04-08,Price,Yes
+C1715,Male,0,72,month-to-month ,No,15.0,1080.00,2.0,Credit card,2019-11-01,,No
+C1638,Female,0,29,Month-to-month,Fiber optic,83.22,2413.38,1.0,Bank transfer,2023-05-14,,No
+C2014,Female,0,46,Month-to-month,Fiber optic,89.37,4111.02,2.0,Mailed check,2021-12-20,Competitor offer,Yes
+C0410,Male,0,22,Month-to-month,DSL,45.74,1006.28,2.0,Electronic check,2023-12-10,,No
+C1153,Female,0,12,Month-to-month,DSL,41.1,493.20,3.0,Electronic check,2024-10-05,,No
+C0298,Male,0,9,Month-to-month,DSL,39.98,359.82,3.0,Mailed check,2025-01-03,Competitor offer,Yes
+C0926,Male,0,51,Month-to-month,Fiber optic,64.7,3299.70,1.0,Credit card,2021-07-23,,No
+C1486,Female,0,14,Month-to-month,DSL,43.03,602.42,1.0,Credit card,2024-08-06,,No
+C2160,Female,0,16,Month-to-month,DSL,41.23,659.68,2.0,Credit card,2024-06-07,Moved away,Yes
+C1728,Male,0,54,Month-to-month,No,25.73,1389.42,2.0,Bank transfer,2021-04-24,,No
+C0729,Female,0,33,Month-to-month,DSL,37.91,1251.03,2.0,Bank transfer,2023-01-14,,No
+C1123,Male,1,39,One year,Fiber optic,79.32,3093.48,2.0,Electronic check,2022-07-18,,No
+C1040,Female,0,27,Two year,Fiber optic,83.26,2248.02,3.0,Electronic check,2023-07-13,,No
+C1058,Male,1,19,Month-to-month,No,15.0,285.00,1.0,Electronic check,2024-03-09,,No
+C1117,Male,0,51,One year,Fiber optic,71.94,3668.94,1.0,Electronic check,2021-07-23,,No
+C0672,Male,0,35,Month-to-month,DSL,32.69,1144.15,1.0,Credit card,2022-11-15,,No
+C0649,Female,1,45,Month-to-month,Fiber optic,85.23,3835.35,3.0,Mailed check,2022-01-19,,No
+C1843,Female,0,21,Two year,No,26.52,556.92,2.0,Bank transfer,2024-01-09,,No
+C2046,Male,0,15,One year,DSL,47.8,717.00,2.0,Electronic check,2024-07-07,,No
+C1877,Male,1,12,Two year,DSL,43.77,525.24,1.0,Electronic check,2024-10-05,,No
+C0202,Female,0,30,Two year,Fiber optic,82.15,2464.50,1.0,Bank transfer,2023-04-14,,No
+C1885,Male,0,39,Month-to-month,DSL,51.92,2024.88,5.0,Mailed check,2022-07-18,,No
+C1963,Female,0,26,Two year,DSL,50.76,1319.76,0.0,Bank transfer,2023-08-12,,No
+C0532,Female,0,23,,No,25.04,575.92,1.0,Mailed check,2023-11-10,,No
+C0200,Male,0,30,Month-to-month,No,24.52,735.60,2.0,Credit card,2023-04-14,,No
+C1065,Female,0,11,One year,Fiber optic,76.28,839.08,1.0,Bank transfer,2024-11-04,Poor service,Yes
+C0693,Female,0,27,Month-to-month,DSL,32.85,886.95,1.0,Electronic check,2023-07-13,,No
+C2107,Female,0,26,Month-to-month,Fiber optic,68.2,1773.20,1.0,Mailed check,2023-08-12,,No
+C1525,Male,0,12,Month-to-month,Fiber optic,,674.64,2.0,Mailed check,2024-10-05,Price,Yes
+C0818,Male,0,6,One year,DSL,63.82,382.92,3.0,Electronic check,2025-04-03,,No
+C0217,Male,0,7,Month-to-month,Fiber optic,85.81,600.67,5.0,Bank transfer,2025-03-04,,No
+C0153,Female,0,72,One year,Fiber optic,79.4,5716.80,1.0,Credit card,2019-11-01,,No
+C1554,Male,0,15,Month-to-month,Fiber optic,72.76,1091.40,1.0,Mailed check,2024-07-07,Poor service,Yes
+C1173,Female,0,10,Month-to-month,No,20.62,206.20,2.0,Credit card,2024-12-04,Poor service,Yes
+C2030,Female,0,18,Month-to-month,DSL,42.3,761.40,0.0,Mailed check,2024-04-08,,No
+C0479,Male,0,36,One year,DSL,,1315.08,2.0,Mailed check,2022-10-16,,No
+C1508,Female,0,23,Month-to-month,Fiber optic,61.91,1423.93,3.0,Credit card,2023-11-10,Poor service,Yes
+C1635,Male,0,38,Two year,Fiber optic,73.21,2781.98,1.0,Credit card,2022-08-17,,No
+C1693,Female,0,36,One year,Fiber optic,84.55,3043.80,2.0,Electronic check,2022-10-16,Price,Yes
+C1683,Male,0,10,month-to-month ,Fiber optic,63.45,634.50,4.0,Bank transfer,2024-12-04,Poor service,Yes
+C1523,Male,1,30,Two year,Fiber optic,74.59,2237.70,3.0,Mailed check,2023-04-14,,No
+C1009,Male,0,19,Month-to-month,DSL,63.69,1210.11,1.0,Mailed check,2024-03-09,,No
+C1362,Male,0,18,One year,DSL,59.34,1068.12,2.0,Credit card,2024-04-08,,No
+C0968,Male,0,31,Month-to-month,No,17.59,545.29,2.0,Electronic check,2023-03-15,,No
+C1616,Male,1,33,One year,Fiber optic,69.34,2288.22,2.0,Electronic check,2023-01-14,,No
+C1829,Male,0,38,Month-to-month,DSL,34.65,1316.70,4.0,Electronic check,2022-08-17,Price,Yes
+C0973,Female,0,15,Month-to-month,Fiber optic,94.28,1414.20,,Credit card,2024-07-07,,No
+C0188,Female,0,60,One year,Fiber optic,71.0,4260.00,1.0,Bank transfer,2020-10-26,,No
+C0247,Female,0,12,Month-to-month,No,17.64,211.68,,Credit card,2024-10-05,,No
+C1157,Male,0,51,Month-to-month,DSL,28.49,1452.99,1.0,Mailed check,2021-07-23,,No
+C1694,Female,0,6,Month-to-month,No,18.94,113.64,2.0,Credit card,2025-04-03,,No
+C0284,Female,0,24,Two year,Fiber optic,84.49,2027.76,1.0,Electronic check,2023-10-11,,No
+C1422,Male,0,67,Month-to-month,Fiber optic,76.56,5129.52,1.0,Bank transfer,2020-03-30,Moved away,Yes
+C1154,Female,0,31,One year,Fiber optic,81.6,2529.60,2.0,Credit card,2023-03-15,,No
+C0904,Female,0,48,Month-to-month,Fiber optic,74.22,3562.56,2.0,Mailed check,2021-10-21,,No
+C1533,Male,0,15,,No,28.08,421.20,0.0,Bank transfer,2024-07-07,,No
+C0976,Male,0,24,Month-to-month,Fiber optic,71.5,1716.00,2.0,Credit card,2023-10-11,,No
+C1991,Male,0,33,Two year,No,15.81,521.73,2.0,Credit card,2023-01-14,,No
+C0123,Male,0,4,Month-to-month,Fiber optic,,325.68,2.0,Bank transfer,2025-06-02,,No
+C1514,Female,0,24,Two year,Fiber optic,77.13,1851.12,1.0,Mailed check,2023-10-11,,No
+C1688,Female,0,34,One year,No,28.24,960.16,1.0,Bank transfer,2022-12-15,,No
+C0870,Male,0,32,Month-to-month,Fiber optic,69.7,2230.40,1.0,Electronic check,2023-02-13,,No
+C1333,Female,0,3,One year,Fiber optic,74.91,224.73,1.0,Electronic check,2025-07-02,,No
+C1302,Female,0,65,Month-to-month,Fiber optic,74.93,4870.45,1.0,Mailed check,2020-05-29,,No
+C0757,Female,0,60,One year,DSL,41.89,2513.40,3.0,Mailed check,2020-10-26,,No
+C0068,Male,1,32,Month-to-month,DSL,34.09,1090.88,1.0,Electronic check,2023-02-13,,No
+C1369,Female,0,5,Month-to-month,Fiber optic,67.61,338.05,1.0,Mailed check,2025-05-03,,No
+C0333,Male,1,12,Month-to-month,DSL,48.74,584.88,4.0,Mailed check,2024-10-05,,No
+C0337,Male,0,24,Month-to-month,Fiber optic,69.12,1658.88,1.0,Bank transfer,2023-10-11,,No
+C0913,Male,0,21,Two year,DSL,45.02,945.42,1.0,Bank transfer,2024-01-09,,No
+C1252,Female,0,52,Two year,No,18.65,969.80,1.0,Mailed check,2021-06-23,,No
+C0473,Male,0,30,One year,DSL,45.08,1352.40,1.0,Electronic check,2023-04-14,,No
+C0902,Male,0,25,month-to-month ,Fiber optic,75.44,1886.00,0.0,Credit card,2023-09-11,Moved away,Yes
+C1981,Male,0,31,One year,Fiber optic,67.33,2087.23,0.0,Electronic check,2023-03-15,,No
+C1953,Male,0,30,Two year,Fiber optic,80.64,2419.20,3.0,Credit card,2023-04-14,,No
+C0478,Male,0,5,One year,DSL,,311.60,,Credit card,2025-05-03,Competitor offer,Yes
+C1224,Male,0,12,One year,DSL,47.27,567.24,0.0,Bank transfer,2024-10-05,,No
+C2068,Male,0,7,Month-to-month,Fiber optic,72.37,506.59,1.0,Credit card,2025-03-04,,No
+C0133,Male,0,30,Month-to-month,DSL,40.8,1224.00,,Electronic check,2023-04-14,,No
+C2071,Female,0,36,Month-to-month,DSL,31.27,1125.72,0.0,Credit card,2022-10-16,,No
+C0982,Female,0,36,Month-to-month,Fiber optic,79.75,2871.00,2.0,Mailed check,2022-10-16,Competitor offer,Yes
+C2187,Male,0,11,One year,Fiber optic,75.58,831.38,1.0,Mailed check,2024-11-04,,No
+C0257,Female,1,16,Month-to-month,Fiber optic,76.66,1226.56,2.0,Bank transfer,2024-06-07,,No
+C0551,Female,0,57,Month-to-month,Fiber optic,73.43,4185.51,1.0,Electronic check,2021-01-24,Price,Yes
+C2123,Female,0,8,One year,DSL,38.42,307.36,2.0,Credit card,2025-02-02,,No
+C0899,Male,0,19,Two year,DSL,47.46,901.74,3.0,Electronic check,2024-03-09,Price,Yes
+C0290,Male,0,31,One year,Fiber optic,87.44,2710.64,1.0,Bank transfer,2023-03-15,,No
+C1561,Female,0,24,Month-to-month,Fiber optic,68.07,1633.68,1.0,Bank transfer,2023-10-11,,No
+C0778,Male,1,15,Month-to-month,No,28.57,428.55,1.0,Mailed check,2024-07-07,,No
+C0054,Female,0,45,Two year,DSL,,1420.20,3.0,Mailed check,2022-01-19,,No
+C0558,Female,0,21,Month-to-month,DSL,31.5,661.50,3.0,Credit card,2024-01-09,,No
+C0041,Female,0,19,Month-to-month,DSL,45.36,861.84,2.0,Electronic check,2024-03-09,,No
+C1277,Male,0,11,One year,Fiber optic,75.68,832.48,2.0,Credit card,2024-11-04,,No
+C0262,Male,0,47,Month-to-month,DSL,27.77,1305.19,0.0,Credit card,2021-11-20,,No
+C1597,Male,1,50,Month-to-month,Fiber optic,75.61,3780.50,3.0,Electronic check,2021-08-22,,No
+C0084,Male,0,23,Month-to-month,DSL,54.07,1243.61,1.0,Electronic check,2023-11-10,Price,Yes
+C1476,Male,0,13,Month-to-month,Fiber optic,81.97,1065.61,6.0,Mailed check,2024-09-05,Competitor offer,Yes
+C1084,Male,0,72,One year,DSL,47.79,3440.88,2.0,Mailed check,2019-11-01,,No
+C2083,Male,0,11,Month-to-month,Fiber optic,70.49,775.39,1.0,Bank transfer,2024-11-04,,No
+C1148,Male,0,35,One year,Fiber optic,78.29,2740.15,1.0,Mailed check,2022-11-15,,No
+C0031,Female,0,29,Two year,DSL,44.98,1304.42,1.0,Mailed check,2023-05-14,,No
+C1861,Male,0,19,Month-to-month,Fiber optic,,1542.42,2.0,Electronic check,2024-03-09,,No
+C2036,Male,0,38,One year,Fiber optic,80.45,3057.10,3.0,Bank transfer,2022-08-17,,No
+C1318,Female,0,35,Month-to-month,No,15.0,525.00,3.0,Credit card,2022-11-15,,No
+C1021,Female,1,17,Month-to-month,No,29.01,493.17,4.0,Credit card,2024-05-08,,No
+C1937,Female,1,21,Month-to-month,Fiber optic,90.42,1898.82,4.0,Mailed check,2024-01-09,Price,Yes
+C1134,Male,0,35,Month-to-month,Fiber optic,78.98,2764.30,0.0,Credit card,2022-11-15,,No
+C2159,Male,1,24,One year,Fiber optic,65.58,1573.92,2.0,Credit card,2023-10-11,,No
+C0049,Male,0,34,Month-to-month,Fiber optic,74.99,2549.66,0.0,Bank transfer,2022-12-15,,No
+C1445,Male,1,2,Two year,DSL,37.3,74.60,2.0,Mailed check,2025-08-01,,No
+C0894,Male,0,20,Month-to-month,DSL,55.25,1105.00,1.0,Electronic check,2024-02-08,,No
+C0154,Male,0,46,One year,No,19.03,875.38,1.0,Bank transfer,2021-12-20,,No
+C0395,Female,0,25,Month-to-month,DSL,38.02,950.50,2.0,Credit card,2023-09-11,,No
+C0269,Female,0,18,Two year,No,15.0,270.00,1.0,Mailed check,2024-04-08,,No
+C0386,Female,0,42,Two year,No,24.12,1013.04,1.0,Mailed check,2022-04-19,,No
+C0042,Male,0,9,Two year,Fiber optic,83.73,753.57,0.0,Bank transfer,2025-01-03,,No
+C0598,Male,0,43,Month-to-month,Fiber optic,80.09,3443.87,1.0,Mailed check,2022-03-20,,No
+C1090,Female,0,17,Month-to-month,Fiber optic,69.62,1183.54,,Bank transfer,2024-05-08,Moved away,Yes
+C0681,Male,1,21,Month-to-month,Fiber optic,82.07,1723.47,2.0,Credit card,2024-01-09,,No
+C1314,Male,0,4,One year,Fiber optic,69.02,276.08,,Credit card,2025-06-02,,No
+C0525,Male,1,17,Two year,Fiber optic,71.1,1208.70,1.0,Credit card,2024-05-08,,No
+C1276,Male,0,34,One year,Fiber optic,74.49,2532.66,1.0,Bank transfer,2022-12-15,,No
+C2164,Female,0,27,Two year,DSL,42.86,1157.22,2.0,Mailed check,2023-07-13,,No
+C1309,Female,0,24,Month-to-month,DSL,49.13,1179.12,0.0,Bank transfer,2023-10-11,Moved away,Yes
+C1017,Male,1,10,Two year,Fiber optic,71.04,710.40,1.0,Electronic check,2024-12-04,,No
+C1574,Female,0,26,Two year,Fiber optic,76.4,1986.40,1.0,Electronic check,2023-08-12,,No
+C1222,Male,0,18,month-to-month ,Fiber optic,64.41,1159.38,2.0,Bank transfer,2024-04-08,,No
+C1325,Female,0,36,Month-to-month,No,15.0,540.00,1.0,Bank transfer,2022-10-16,,No
+C0226,Female,0,52,Month-to-month,Fiber optic,57.18,2973.36,2.0,Mailed check,2021-06-23,,No
+C1498,Male,0,66,Month-to-month,DSL,48.68,3212.88,1.0,Electronic check,2020-04-29,Poor service,Yes
+C2127,Female,1,19,One year,No,22.46,426.74,2.0,Mailed check,2024-03-09,Price,Yes
+C1209,Male,1,45,Two year,DSL,46.02,2070.90,0.0,Credit card,2022-01-19,,No
+C1160,Female,0,44,Two year,Fiber optic,91.46,4024.24,1.0,Bank transfer,2022-02-18,,No
+C2175,Male,0,46,Month-to-month,No,28.75,1322.50,2.0,Bank transfer,2021-12-20,,No
+C0206,Female,0,8,One year,Fiber optic,74.99,599.92,3.0,Credit card,2025-02-02,,No
+C1028,Male,0,20,Month-to-month,DSL,44.97,899.40,0.0,Electronic check,2024-02-08,,No
+C2010,Female,0,22,One year,Fiber optic,58.21,1280.62,1.0,Electronic check,2023-12-10,,No
+C1678,Male,0,30,Month-to-month,Fiber optic,75.55,2266.50,2.0,Mailed check,2023-04-14,,No
+C1047,Male,1,34,Two year,DSL,24.71,840.14,0.0,Electronic check,2022-12-15,,No
+C0694,Female,0,10,Month-to-month,Fiber optic,91.32,913.20,0.0,Bank transfer,2024-12-04,Competitor offer,Yes
+C1420,Male,1,72,One year,DSL,,3780.00,0.0,Bank transfer,2019-11-01,,No
+C2118,Female,0,32,Month-to-month,Fiber optic,78.38,2508.16,2.0,Bank transfer,2023-02-13,Poor service,Yes
+C1188,Male,0,18,Two year,DSL,35.13,632.34,1.0,Mailed check,2024-04-08,,No
+C1288,Male,0,51,Month-to-month,Fiber optic,61.48,3135.48,0.0,Mailed check,2021-07-23,,No
+C1863,Male,0,59,Month-to-month,No,32.28,1904.52,1.0,Bank transfer,2020-11-25,,No
+C1462,Male,0,55,One year,No,28.56,1570.80,1.0,Mailed check,2021-03-25,Competitor offer,Yes
+C1989,Female,0,20,Month-to-month,Fiber optic,74.47,1489.40,0.0,Electronic check,2024-02-08,Price,Yes
+C0158,Female,0,55,Month-to-month,DSL,41.27,2269.85,2.0,Credit card,2021-03-25,,No
+C1282,Female,0,63,Month-to-month,Fiber optic,63.22,3982.86,5.0,Mailed check,2020-07-28,,No
+C0306,Female,0,15,Two year,Fiber optic,79.2,1188.00,1.0,Mailed check,2024-07-07,,No
+C0657,Male,0,44,Month-to-month,Fiber optic,73.61,3238.84,1.0,Electronic check,2022-02-18,,No
+C0400,Male,0,14,Month-to-month,DSL,48.18,674.52,0.0,Bank transfer,2024-08-06,,No
+C0799,Male,0,30,Month-to-month,Fiber optic,71.78,2153.40,0.0,Bank transfer,2023-04-14,,No
+C2120,Male,1,15,Month-to-month,No,16.33,244.95,3.0,Electronic check,2024-07-07,,No
+C0619,Female,0,13,Two year,DSL,47.44,616.72,1.0,Credit card,2024-09-05,,No
+C0509,Male,0,17,Two year,Fiber optic,71.64,1217.88,0.0,Electronic check,2024-05-08,,No
+C1669,Male,0,30,Month-to-month,No,26.32,789.60,,Electronic check,2023-04-14,,No
+C0737,Male,0,6,Month-to-month,DSL,49.78,298.68,0.0,Electronic check,2025-04-03,,No
+C1392,Male,0,3,Month-to-month,Fiber optic,73.8,221.40,1.0,Credit card,2025-07-02,,No
+C2037,Male,1,13,One year,Fiber optic,83.71,1088.23,1.0,Credit card,2024-09-05,,No
+C1545,Male,1,43,Two year,DSL,42.85,1842.55,0.0,Bank transfer,2022-03-20,,No
+C0868,Female,1,8,Month-to-month,Fiber optic,75.45,603.60,5.0,Mailed check,2025-02-02,Moved away,Yes
+C0460,Male,0,49,Month-to-month,Fiber optic,61.66,3021.34,2.0,Mailed check,2021-09-21,,No
+C1685,Female,0,38,Month-to-month,DSL,42.0,1596.00,1.0,Mailed check,2022-08-17,,No
+C0063,Female,1,65,One year,Fiber optic,53.32,3465.80,1.0,Credit card,2020-05-29,,No
+C0600,Male,0,12,Two year,Fiber optic,81.38,976.56,4.0,Electronic check,2024-10-05,,No
+C1229,Male,0,24,Month-to-month,DSL,41.39,993.36,2.0,Bank transfer,2023-10-11,,No
+C1927,Male,0,32,Month-to-month,DSL,40.0,1280.00,2.0,Bank transfer,2023-02-13,,No
+C0458,Female,1,14,Month-to-month,DSL,42.08,589.12,1.0,Bank transfer,2024-08-06,Price,Yes
+C1189,Male,0,31,Month-to-month,No,18.04,559.24,2.0,Bank transfer,2023-03-15,,No
+C1118,Female,0,33,Month-to-month,DSL,45.59,1504.47,0.0,Bank transfer,2023-01-14,,No
+C0871,Female,1,47,One year,No,15.0,705.00,0.0,Bank transfer,2021-11-20,,No
+C0791,Male,0,7,Month-to-month,DSL,36.54,255.78,0.0,Mailed check,2025-03-04,,No
+C2186,Female,0,27,Two year,DSL,53.76,1451.52,1.0,Mailed check,2023-07-13,,No
+C1455,Female,0,51,One year,Fiber optic,58.16,2966.16,1.0,Electronic check,2021-07-23,,No
+C0761,Male,0,39,Month-to-month,No,15.11,589.29,2.0,Bank transfer,2022-07-18,,No
+C0955,Female,0,9,Two year,DSL,40.56,365.04,0.0,Mailed check,2025-01-03,,No
+C0651,Male,1,11,One year,Fiber optic,73.48,808.28,1.0,Credit card,2024-11-04,,No
+C1507,Female,0,24,Two year,No,15.0,360.00,1.0,Electronic check,2023-10-11,,No
+C2093,Male,0,23,Month-to-month,Fiber optic,92.27,2122.21,5.0,Bank transfer,2023-11-10,,No
+C0380,Female,0,26,Month-to-month,DSL,56.64,1472.64,2.0,Mailed check,2023-08-12,,No
+C0565,Female,0,24,Two year,Fiber optic,76.28,1830.72,0.0,Credit card,2023-10-11,,No
+C1562,Female,1,30,Month-to-month,No,15.29,458.70,2.0,Credit card,2023-04-14,,No
+C0957,Male,0,42,Two year,Fiber optic,80.82,3394.44,3.0,Mailed check,2022-04-19,,No
+C0742,Male,0,7,Two year,No,21.02,147.14,0.0,Electronic check,2025-03-04,,No
+C1201,Female,0,25,Month-to-month,DSL,60.93,1523.25,1.0,Mailed check,2023-09-11,,No
+C0232,Female,0,33,Month-to-month,DSL,34.2,1128.60,2.0,Electronic check,2023-01-14,,No
+C1870,Male,1,32,Two year,Fiber optic,60.85,1947.20,2.0,Credit card,2023-02-13,,No
+C0383,Female,0,12,Month-to-month,Fiber optic,76.27,915.24,2.0,Credit card,2024-10-05,,No
+C1676,Female,0,40,One year,No,23.68,947.20,0.0,Bank transfer,2022-06-18,,No
+C0073,Male,0,16,Two year,Fiber optic,77.8,1244.80,1.0,Mailed check,2024-06-07,,No
+C1095,Male,0,44,Month-to-month,No,23.52,1034.88,,Bank transfer,2022-02-18,,No
+C1622,Male,0,25,One year,No,32.74,818.50,3.0,Electronic check,2023-09-11,,No
+C1317,Female,0,11,Two year,Fiber optic,69.37,763.07,1.0,Electronic check,2024-11-04,Price,Yes
+C0172,Female,1,32,Month-to-month,Fiber optic,65.1,2083.20,2.0,Credit card,2023-02-13,,No
+C1569,Male,0,41,One year,DSL,,1717.08,1.0,Credit card,2022-05-19,,No
+C0169,Male,0,40,Month-to-month,Fiber optic,70.38,2815.20,0.0,Credit card,2022-06-18,,No
+C1628,Male,0,19,Month-to-month,DSL,59.16,1124.04,4.0,Credit card,2024-03-09,,No
+C0273,Male,0,5,Month-to-month,Fiber optic,86.41,432.05,0.0,Electronic check,2025-05-03,Price,Yes
+C0421,Male,0,9,Month-to-month,Fiber optic,82.71,744.39,3.0,Bank transfer,2025-01-03,Poor service,Yes
+C1119,Male,0,52,Month-to-month,DSL,49.47,2572.44,6.0,Bank transfer,2021-06-23,,No
+C1845,Male,1,27,Month-to-month,No,15.52,419.04,1.0,Bank transfer,2023-07-13,,No
+C1939,Female,0,10,Two year,Fiber optic,77.42,774.20,0.0,Bank transfer,2024-12-04,,No
+C1067,Female,0,24,Two year,DSL,46.58,1117.92,2.0,Bank transfer,2023-10-11,,No
+C0057,Female,0,27,Month-to-month,Fiber optic,65.79,1776.33,1.0,Electronic check,2023-07-13,,No
+C1128,Female,0,17,One year,DSL,36.81,625.77,3.0,Bank transfer,2024-05-08,,No
+C1348,Female,1,10,Month-to-month,DSL,46.23,462.30,0.0,Bank transfer,2024-12-04,Poor service,Yes
+C1458,Male,1,58,Month-to-month,Fiber optic,78.35,4544.30,0.0,Credit card,2020-12-25,,No
+C2173,Male,0,6,Two year,Fiber optic,92.75,556.50,1.0,Bank transfer,2025-04-03,,No
+C0039,Male,0,40,One year,No,15.0,600.00,0.0,Credit card,2022-06-18,,No
+C0307,Female,0,43,Month-to-month,DSL,39.22,1686.46,0.0,Bank transfer,2022-03-20,,No
+C0007,Female,0,36,One year,DSL,39.7,1429.20,0.0,Bank transfer,2022-10-16,,No
+C1105,Male,1,36,Month-to-month,Fiber optic,99.52,3582.72,2.0,Electronic check,2022-10-16,Poor service,Yes
+C0783,Male,0,8,Month-to-month,DSL,59.61,476.88,1.0,Credit card,2025-02-02,,No
+C0409,Female,1,20,One year,Fiber optic,82.62,1652.40,5.0,Electronic check,2024-02-08,Poor service,Yes
+C1982,Male,1,20,Month-to-month,DSL,36.86,737.20,2.0,Credit card,2024-02-08,,No
+C0782,Male,0,25,Month-to-month,Fiber optic,65.23,1630.75,1.0,Electronic check,2023-09-11,,No
+C1191,Female,0,32,One year,Fiber optic,69.42,2221.44,1.0,Credit card,2023-02-13,,No
+C0535,Male,0,10,Two year,Fiber optic,64.91,649.10,2.0,Credit card,2024-12-04,,No
+C0584,Female,0,12,Two year,Fiber optic,69.97,839.64,1.0,Credit card,2024-10-05,,No
+C1529,Male,0,17,Two year,Fiber optic,80.37,1366.29,0.0,Electronic check,2024-05-08,,No
+C2185,Female,0,9,One year,Fiber optic,68.4,615.60,2.0,Bank transfer,2025-01-03,,No
+C1738,Male,1,21,Two year,Fiber optic,,1749.09,1.0,Mailed check,2024-01-09,,No
+C1506,Male,0,24,Two year,DSL,45.22,1085.28,1.0,Bank transfer,2023-10-11,Price,Yes
+C1351,Female,0,19,Month-to-month,DSL,46.09,875.71,2.0,Mailed check,2024-03-09,,No
+C1307,Male,0,22,Two year,Fiber optic,62.27,1369.94,1.0,Mailed check,2023-12-10,,No
+C0814,Female,0,49,One year,No,18.6,911.40,3.0,Credit card,2021-09-21,,No
+C0317,Female,0,19,Month-to-month,Fiber optic,85.96,1633.24,2.0,Bank transfer,2024-03-09,Price,Yes
+C2144,Male,0,26,Month-to-month,Fiber optic,91.4,2376.40,0.0,Bank transfer,2023-08-12,,No
+C2073,Female,0,14,Month-to-month,DSL,45.51,637.14,1.0,Mailed check,2024-08-06,Poor service,Yes
+C0517,Male,0,56,Month-to-month,No,25.73,1440.88,0.0,Electronic check,2021-02-23,,No
+C1540,Male,0,26,Month-to-month,DSL,33.8,878.80,2.0,Electronic check,2023-08-12,,No
+C2035,Male,0,35,Month-to-month,Fiber optic,70.37,2462.95,2.0,Electronic check,2022-11-15,Moved away,Yes
+C0534,Male,0,15,Month-to-month,DSL,37.6,564.00,2.0,Bank transfer,2024-07-07,,No
+C1322,Female,0,21,Two year,Fiber optic,79.03,1659.63,5.0,Mailed check,2024-01-09,,No
+C1675,Male,0,25,Month-to-month,No,15.94,398.50,0.0,Mailed check,2023-09-11,,No
+C0272,Male,0,1,Month-to-month,No,16.41,16.41,2.0,Bank transfer,2025-08-31,,No
+C0549,Male,1,24,Month-to-month,Fiber optic,74.69,1792.56,4.0,Bank transfer,2023-10-11,Moved away,Yes
+C0965,Male,0,4,Two year,DSL,31.34,125.36,,Mailed check,2025-06-02,,No
+C2057,Male,0,22,Month-to-month,Fiber optic,64.32,1415.04,1.0,Bank transfer,2023-12-10,,No
+C1992,Female,0,41,Month-to-month,Fiber optic,83.11,3407.51,0.0,Mailed check,2022-05-19,,No
+C0599,Female,0,72,Two year,DSL,25.83,1859.76,2.0,Mailed check,2019-11-01,,No
+C1957,Male,0,30,Month-to-month,Fiber optic,78.51,2355.30,2.0,Electronic check,2023-04-14,,No
+C0571,Female,0,26,One year,Fiber optic,76.6,1991.60,3.0,Bank transfer,2023-08-12,Moved away,Yes
+C0075,Female,1,23,One year,No,31.05,714.15,2.0,Electronic check,2023-11-10,,No
+C0062,Female,0,45,Month-to-month,DSL,46.27,2082.15,0.0,Mailed check,2022-01-19,,No
+C1248,Female,0,22,Month-to-month,No,17.28,380.16,2.0,Bank transfer,2023-12-10,,No
+C1337,Female,0,29,Two year,DSL,35.02,1015.58,2.0,Bank transfer,2023-05-14,,No
+C0810,Female,0,52,Month-to-month,DSL,46.86,2436.72,2.0,Credit card,2021-06-23,,No
+C0245,Male,0,25,Month-to-month,Fiber optic,83.03,2075.75,1.0,Bank transfer,2023-09-11,,No
+C1050,Male,0,27,One year,Fiber optic,84.04,2269.08,3.0,Mailed check,2023-07-13,,No
+C1388,Male,0,15,One year,DSL,41.95,629.25,3.0,Mailed check,2024-07-07,,No
+C1247,Female,0,38,One year,No,17.95,682.10,0.0,Bank transfer,2022-08-17,,No
+C1761,Female,0,21,One year,DSL,47.43,996.03,0.0,Bank transfer,2024-01-09,,No
+C0106,Male,0,26,Month-to-month,DSL,46.63,1212.38,0.0,Bank transfer,2023-08-12,,No
+C0674,Male,0,72,Month-to-month,Fiber optic,68.1,4903.20,2.0,Electronic check,2019-11-01,,No
+C0643,Male,0,44,Two year,Fiber optic,69.7,3066.80,4.0,Electronic check,2022-02-18,,No
+C1548,Female,0,29,Month-to-month,Fiber optic,70.13,2033.77,2.0,Credit card,2023-05-14,,No
+C0666,Female,0,43,Two year,No,22.11,950.73,0.0,Mailed check,2022-03-20,,No
+C0510,Female,0,10,One year,No,23.46,234.60,1.0,Bank transfer,2024-12-04,,No
+C0132,Female,0,21,Two year,No,15.0,315.00,1.0,Credit card,2024-01-09,,No
+C0445,Male,0,10,,Fiber optic,78.75,787.50,1.0,Electronic check,2024-12-04,,No
+C0867,Female,0,65,Month-to-month,DSL,44.52,2893.80,5.0,Mailed check,2020-05-29,,No
+C0481,Female,0,17,month-to-month ,Fiber optic,67.32,1144.44,2.0,Credit card,2024-05-08,,No
+C1994,Male,0,66,Month-to-month,Fiber optic,79.69,5259.54,1.0,Credit card,2020-04-29,,No
+C1972,Male,1,30,Month-to-month,Fiber optic,80.75,2422.50,0.0,Bank transfer,2023-04-14,,No
+C0209,Female,1,30,Month-to-month,DSL,39.48,1184.40,1.0,Credit card,2023-04-14,,No
+C0058,Male,0,30,Two year,Fiber optic,77.4,2322.00,1.0,Electronic check,2023-04-14,,No
+C1793,Male,0,14,Two year,No,,210.00,3.0,Credit card,2024-08-06,,No
+C2016,Male,0,31,Two year,Fiber optic,76.2,2362.20,1.0,Credit card,2023-03-15,,No
+C1299,Female,0,15,Month-to-month,No,18.42,276.30,2.0,Mailed check,2024-07-07,,No
+C1637,Female,1,24,One year,DSL,44.27,1062.48,0.0,Mailed check,2023-10-11,,No
+C0087,Female,0,8,Month-to-month,Fiber optic,72.89,583.12,2.0,Electronic check,2025-02-02,,No
+C2145,Female,1,25,One year,DSL,36.12,903.00,1.0,Mailed check,2023-09-11,,No
+C0772,Female,0,19,One year,Fiber optic,60.38,1147.22,2.0,Mailed check,2024-03-09,,No
+C1500,Female,0,26,Month-to-month,Fiber optic,90.79,2360.54,3.0,Mailed check,2023-08-12,Poor service,Yes
+C1484,Male,0,71,One year,Fiber optic,89.12,6327.52,0.0,Credit card,2019-12-01,,No
+C0709,Male,0,50,Month-to-month,DSL,34.61,1730.50,1.0,Credit card,2021-08-22,,No
+C1110,Female,0,57,One year,DSL,42.22,2406.54,4.0,Mailed check,2021-01-24,,No
+C1895,Male,0,18,month-to-month ,DSL,50.43,907.74,0.0,Bank transfer,2024-04-08,,No
+C1629,Male,0,43,Month-to-month,No,21.15,909.45,3.0,Bank transfer,2022-03-20,,No
+C1901,Male,0,46,Month-to-month,Fiber optic,73.99,3403.54,0.0,Bank transfer,2021-12-20,Poor service,Yes
+C0539,Male,0,12,Month-to-month,No,15.0,180.00,1.0,Bank transfer,2024-10-05,,No
+C1749,Female,0,14,One year,DSL,42.93,601.02,1.0,Bank transfer,2024-08-06,,No
+C1433,Male,0,20,Month-to-month,DSL,51.14,1022.80,1.0,Mailed check,2024-02-08,Poor service,Yes
+C1890,Female,0,1,One year,Fiber optic,72.98,72.98,0.0,Credit card,2025-08-31,,No
+C1591,Male,0,32,Month-to-month,DSL,39.77,1272.64,2.0,Credit card,2023-02-13,,No
+C0419,Female,0,56,One year,Fiber optic,60.18,3370.08,1.0,Electronic check,2021-02-23,,No
+C0498,Female,0,46,Month-to-month,DSL,46.2,2125.20,0.0,Mailed check,2021-12-20,,No
+C1074,Male,1,39,Two year,Fiber optic,74.39,2901.21,0.0,Bank transfer,2022-07-18,,No
+C2058,Female,0,19,Two year,Fiber optic,78.95,1500.05,2.0,Mailed check,2024-03-09,,No
+C1559,Male,1,31,Month-to-month,DSL,53.36,1654.16,2.0,Electronic check,2023-03-15,,No
+C0852,Male,1,2,One year,No,18.06,36.12,2.0,Mailed check,2025-08-01,,No
+C1005,Male,0,6,Two year,No,15.0,90.00,1.0,Bank transfer,2025-04-03,,No
+C0437,Female,0,7,Month-to-month,Fiber optic,88.43,619.01,1.0,Credit card,2025-03-04,,No
+C1280,Male,0,33,One year,Fiber optic,,2521.53,0.0,Mailed check,2023-01-14,,No
+C1004,Female,0,24,Month-to-month,DSL,40.7,976.80,,Electronic check,2023-10-11,,No
+C1279,Female,0,49,Month-to-month,No,18.54,908.46,0.0,Electronic check,2021-09-21,Moved away,Yes
+C1033,Female,0,34,Month-to-month,DSL,50.16,1705.44,2.0,Credit card,2022-12-15,,No
+C1581,Female,0,14,,No,30.07,420.98,,Credit card,2024-08-06,Competitor offer,Yes
+C2137,Female,0,72,Two year,DSL,50.21,3615.12,3.0,Mailed check,2019-11-01,,No
+C2106,Male,0,24,Month-to-month,DSL,53.47,1283.28,3.0,Credit card,2023-10-11,,No
+C0305,Female,0,58,Month-to-month,DSL,36.43,2112.94,2.0,Electronic check,2020-12-25,,No
+C1838,Female,0,8,Month-to-month,Fiber optic,76.49,611.92,4.0,Electronic check,2025-02-02,Competitor offer,Yes
+C1099,Male,1,15,Month-to-month,No,15.0,225.00,7.0,Mailed check,2024-07-07,Moved away,Yes
+C0336,Female,0,12,Month-to-month,No,35.88,430.56,3.0,Credit card,2024-10-05,Price,Yes
+C0996,Female,1,10,,Fiber optic,60.8,608.00,0.0,Credit card,2024-12-04,,No
+C0570,Female,0,26,Two year,Fiber optic,69.51,1807.26,2.0,Mailed check,2023-08-12,,No
+C0089,Female,0,23,Month-to-month,DSL,48.89,1124.47,0.0,Electronic check,2023-11-10,,No
+C0875,Male,0,72,One year,No,19.34,1392.48,2.0,Credit card,2019-11-01,,No
+C1566,Female,0,21,Month-to-month,Fiber optic,,1790.67,2.0,Bank transfer,2024-01-09,,No
+C1242,Female,0,47,Two year,DSL,50.23,2360.81,,Electronic check,2021-11-20,,No
+C1852,Female,0,40,Two year,Fiber optic,72.01,2880.40,2.0,Bank transfer,2022-06-18,,No
+C0713,Female,0,12,Month-to-month,Fiber optic,,806.04,1.0,Credit card,2024-10-05,,No
+C1069,Female,0,30,One year,Fiber optic,79.61,2388.30,0.0,Electronic check,2023-04-14,,No
+C1818,Female,0,26,One year,Fiber optic,71.78,1866.28,,Electronic check,2023-08-12,,No
+C2142,Female,0,33,Month-to-month,No,,495.00,2.0,Mailed check,2023-01-14,,No
+C1677,Female,0,11,Month-to-month,DSL,48.03,528.33,1.0,Electronic check,2024-11-04,,No
+C0222,Female,0,15,Month-to-month,No,28.98,434.70,0.0,Mailed check,2024-07-07,,No
+C0320,Male,1,19,One year,DSL,49.49,940.31,1.0,Electronic check,2024-03-09,,No
+C0520,Male,1,49,Two year,Fiber optic,69.05,3383.45,1.0,Electronic check,2021-09-21,,No
+C0879,Female,0,23,month-to-month ,DSL,,720.82,3.0,Bank transfer,2023-11-10,,No
+C0630,Male,0,25,month-to-month ,Fiber optic,87.72,2193.00,0.0,Credit card,2023-09-11,,No
+C0826,Male,1,72,Two year,No,28.21,2031.12,1.0,Credit card,2019-11-01,,No
+C1199,Female,0,68,Two year,DSL,59.71,4060.28,0.0,Credit card,2020-02-29,,No
+C1291,Female,1,12,One year,DSL,43.45,521.40,0.0,Electronic check,2024-10-05,,No
+C1031,Male,0,25,Two year,Fiber optic,87.15,2178.75,2.0,Mailed check,2023-09-11,Price,Yes
+C1781,Female,0,72,Month-to-month,DSL,42.97,3093.84,1.0,Mailed check,2019-11-01,,No
+C0139,Male,0,69,Two year,Fiber optic,65.55,4522.95,3.0,Electronic check,2020-01-30,,No
+C0164,Female,0,27,Two year,DSL,48.95,1321.65,1.0,Bank transfer,2023-07-13,,No
+C0002,Male,0,43,Month-to-month,Fiber optic,78.1,3358.30,2.0,Electronic check,2022-03-20,,No
+C2146,Male,0,39,Month-to-month,DSL,50.76,1979.64,2.0,Bank transfer,2022-07-18,Moved away,Yes
+C0961,Male,0,9,Month-to-month,DSL,44.27,398.43,2.0,Mailed check,2025-01-03,,No
+C1872,Female,0,48,Month-to-month,DSL,55.3,2654.40,1.0,Electronic check,2021-10-21,,No
+C1511,Male,1,37,Month-to-month,DSL,45.63,1688.31,2.0,Bank transfer,2022-09-16,,No
+C1432,Female,0,28,Month-to-month,Fiber optic,81.08,2270.24,0.0,Credit card,2023-06-13,,No
+C2200,Female,0,11,One year,Fiber optic,80.87,889.57,2.0,Mailed check,2024-11-04,,No
+C1582,Female,0,7,Month-to-month,DSL,34.15,239.05,1.0,Electronic check,2025-03-04,,No
+C1060,Female,0,31,One year,DSL,44.02,1364.62,3.0,Mailed check,2023-03-15,,No
+C0634,Male,0,23,Month-to-month,No,15.0,345.00,1.0,Bank transfer,2023-11-10,Poor service,Yes
+C1243,Female,0,16,,Fiber optic,83.6,1337.60,2.0,Bank transfer,2024-06-07,Moved away,Yes
+C1442,Female,1,26,Month-to-month,Fiber optic,74.57,1938.82,3.0,Bank transfer,2023-08-12,Moved away,Yes
+C0656,Female,0,20,Two year,Fiber optic,69.59,1391.80,0.0,Mailed check,2024-02-08,,No
+C0017,Male,0,24,Two year,Fiber optic,86.92,2086.08,0.0,Bank transfer,2023-10-11,Moved away,Yes
+C1986,Male,0,31,Month-to-month,DSL,27.91,865.21,6.0,Mailed check,2023-03-15,,No
+C2005,Female,0,14,Month-to-month,Fiber optic,71.52,1001.28,1.0,Electronic check,2024-08-06,,No
+C0138,Female,0,24,Month-to-month,DSL,41.55,997.20,2.0,Electronic check,2023-10-11,,No
+C1492,Male,0,52,Two year,Fiber optic,73.67,3830.84,2.0,Credit card,2021-06-23,,No
+C0698,Male,0,72,month-to-month ,DSL,50.68,3648.96,2.0,Bank transfer,2019-11-01,,No
+C1098,Male,1,26,One year,DSL,42.81,1113.06,2.0,Electronic check,2023-08-12,,No
+C1460,Female,0,30,Month-to-month,No,,480.00,1.0,Credit card,2023-04-14,,No
+C1964,Female,0,14,Month-to-month,DSL,40.68,569.52,0.0,Mailed check,2024-08-06,,No
+C0449,Female,0,19,Two year,No,27.38,520.22,2.0,Electronic check,2024-03-09,,No
+C0036,Female,0,12,One year,Fiber optic,75.44,905.28,1.0,Electronic check,2024-10-05,,No
+C1267,Female,1,45,Month-to-month,DSL,47.42,2133.90,0.0,Mailed check,2022-01-19,,No
+C0328,Female,0,8,One year,DSL,48.35,386.80,1.0,Credit card,2025-02-02,,No
+C0318,Female,0,10,One year,DSL,37.07,370.70,2.0,Credit card,2024-12-04,,No
+C1858,Female,1,18,Month-to-month,Fiber optic,73.75,1327.50,1.0,Electronic check,2024-04-08,,No
+C1170,Male,0,72,Month-to-month,DSL,45.11,3247.92,3.0,Credit card,2019-11-01,,No
+C0527,Female,0,8,Month-to-month,Fiber optic,73.73,589.84,1.0,Bank transfer,2025-02-02,,No
+C0088,Male,1,69,Month-to-month,DSL,47.81,3298.89,1.0,Mailed check,2020-01-30,,No
+C1363,Male,0,43,Month-to-month,DSL,46.05,1980.15,5.0,Bank transfer,2022-03-20,,No
+C1987,Male,1,31,One year,DSL,39.6,1227.60,3.0,Credit card,2023-03-15,,No
+C1427,Female,0,17,Month-to-month,No,40.95,696.15,3.0,Bank transfer,2024-05-08,Moved away,Yes
+C0149,Female,0,65,Month-to-month,Fiber optic,70.9,4608.50,2.0,Mailed check,2020-05-29,,No
+C1974,Male,0,32,Two year,DSL,44.78,1432.96,2.0,Bank transfer,2023-02-13,,No
+C1995,Male,0,20,Month-to-month,Fiber optic,76.27,1525.40,3.0,Electronic check,2024-02-08,Poor service,Yes
+C1474,Female,0,25,Month-to-month,Fiber optic,68.87,1721.75,2.0,Bank transfer,2023-09-11,Competitor offer,Yes
+C1776,Female,0,25,Month-to-month,DSL,42.4,1060.00,3.0,Electronic check,2023-09-11,,No
+C2020,Female,0,24,Month-to-month,Fiber optic,73.2,1756.80,1.0,Bank transfer,2023-10-11,,No
+C0366,Female,0,2,Month-to-month,DSL,40.38,80.76,1.0,Bank transfer,2025-08-01,Competitor offer,Yes
+C0590,Female,0,29,Month-to-month,DSL,45.6,1322.40,0.0,Electronic check,2023-05-14,,No
+C2196,Male,1,57,Month-to-month,Fiber optic,73.99,4217.43,,Bank transfer,2021-01-24,,No
+C0199,Male,0,28,One year,DSL,36.24,1014.72,2.0,Credit card,2023-06-13,,No
+C2171,Male,0,35,Month-to-month,DSL,44.17,1545.95,1.0,Bank transfer,2022-11-15,,No
+C0193,Female,0,60,,Fiber optic,79.11,4746.60,3.0,Credit card,2020-10-26,,No
+C0405,Male,0,13,,DSL,48.27,627.51,1.0,Credit card,2024-09-05,,No
+C1914,Female,1,7,Two year,DSL,45.13,315.91,1.0,Bank transfer,2025-03-04,,No
+C0251,Male,0,20,Month-to-month,No,15.0,300.00,0.0,Electronic check,2024-02-08,,No
+C0484,Male,1,11,One year,Fiber optic,71.27,783.97,0.0,Mailed check,2024-11-04,,No
+C1183,Female,1,3,Two year,Fiber optic,77.89,233.67,2.0,Credit card,2025-07-02,Moved away,Yes
+C1340,Female,1,56,Month-to-month,No,22.75,1274.00,2.0,Electronic check,2021-02-23,,No
+C1281,Female,0,50,Month-to-month,No,27.19,1359.50,2.0,Bank transfer,2021-08-22,,No
+C1775,Female,0,33,One year,Fiber optic,71.01,2343.33,1.0,Mailed check,2023-01-14,,No
+C0792,Female,0,14,,Fiber optic,87.98,1231.72,1.0,Credit card,2024-08-06,,No
+C0800,Female,0,19,Month-to-month,DSL,40.4,767.60,1.0,Credit card,2024-03-09,,No
+C0385,Male,0,58,Month-to-month,No,23.36,1354.88,2.0,Bank transfer,2020-12-25,,No
+C0751,Male,0,36,Two year,Fiber optic,66.69,2400.84,1.0,Credit card,2022-10-16,,No
+C1202,Female,0,6,Two year,Fiber optic,67.48,404.88,1.0,Electronic check,2025-04-03,,No
+C0423,Male,0,20,Month-to-month,No,22.95,459.00,4.0,Electronic check,2024-02-08,,No
+C0315,Female,0,31,Month-to-month,No,34.11,1057.41,1.0,Bank transfer,2023-03-15,,No
+C1022,Male,0,16,Month-to-month,DSL,35.39,566.24,3.0,Mailed check,2024-06-07,,No
+C1382,Male,0,25,Month-to-month,DSL,43.31,1082.75,2.0,Credit card,2023-09-11,,No
+C1323,Female,0,15,Month-to-month,No,37.13,556.95,0.0,Credit card,2024-07-07,,No
+C0544,Male,0,28,Month-to-month,DSL,63.82,1786.96,1.0,Credit card,2023-06-13,,No
+C0914,Female,0,12,One year,Fiber optic,79.24,950.88,0.0,Bank transfer,2024-10-05,,No
+C0663,Female,0,6,Month-to-month,DSL,45.87,275.22,3.0,Credit card,2025-04-03,Poor service,Yes
+C0903,Female,0,18,One year,No,23.77,427.86,1.0,Mailed check,2024-04-08,,No
+C1699,Male,0,28,Month-to-month,No,34.36,962.08,1.0,Credit card,2023-06-13,,No
+C0686,Male,0,49,Month-to-month,No,18.17,890.33,0.0,Mailed check,2021-09-21,,No
+C2038,Male,0,19,Month-to-month,No,15.0,285.00,2.0,Credit card,2024-03-09,,No
+C0160,Female,0,45,One year,Fiber optic,71.0,3195.00,0.0,Credit card,2022-01-19,,No
+C1000,Male,0,29,Two year,DSL,55.75,1616.75,1.0,Electronic check,2023-05-14,,No
+C1623,Female,1,13,Month-to-month,No,15.0,195.00,1.0,Mailed check,2024-09-05,Competitor offer,Yes
+C1385,Male,0,17,Month-to-month,DSL,29.76,505.92,3.0,Credit card,2024-05-08,,No
+C2095,Male,0,56,Month-to-month,No,15.0,840.00,1.0,Bank transfer,2021-02-23,,No
+C0203,Female,0,19,Month-to-month,Fiber optic,77.5,1472.50,1.0,Credit card,2024-03-09,,No
+C1024,Male,0,31,Month-to-month,No,15.0,465.00,1.0,Bank transfer,2023-03-15,,No
+C2025,Male,0,19,Month-to-month,DSL,45.29,860.51,2.0,Credit card,2024-03-09,,No
+C1443,Male,0,37,Month-to-month,Fiber optic,61.07,2259.59,0.0,Mailed check,2022-09-16,,No
+C0113,Female,0,27,Month-to-month,Fiber optic,86.45,2334.15,3.0,Electronic check,2023-07-13,,No
+C2114,Female,0,36,Month-to-month,Fiber optic,55.55,1999.80,3.0,Bank transfer,2022-10-16,,No
+C1332,Female,1,21,Month-to-month,DSL,35.55,746.55,5.0,Credit card,2024-01-09,,No
+C1503,Male,1,38,Month-to-month,No,19.59,744.42,2.0,Credit card,2022-08-17,,No
+C0981,Male,0,30,Month-to-month,Fiber optic,86.26,2587.80,0.0,Mailed check,2023-04-14,,No
+C0923,Male,0,51,One year,Fiber optic,79.04,4031.04,0.0,Credit card,2021-07-23,,No
+C2044,Male,0,54,One year,Fiber optic,79.43,4289.22,0.0,Mailed check,2021-04-24,,No
+C1931,Male,0,18,month-to-month ,DSL,51.65,929.70,0.0,Mailed check,2024-04-08,,No
+C1724,Male,0,6,Month-to-month,No,,90.00,1.0,Mailed check,2025-04-03,,No
+C1512,Female,0,63,Month-to-month,No,26.51,1670.13,1.0,Mailed check,2020-07-28,,No
+C1320,Female,0,7,One year,Fiber optic,85.02,595.14,1.0,Electronic check,2025-03-04,,No
+C0816,Female,0,36,Month-to-month,DSL,44.06,1586.16,1.0,Credit card,2022-10-16,,No
+C1658,Female,1,43,Month-to-month,Fiber optic,82.29,3538.47,2.0,Electronic check,2022-03-20,,No
+C2076,Male,0,13,Month-to-month,Fiber optic,71.95,935.35,0.0,Credit card,2024-09-05,Moved away,Yes
+C0680,Female,0,17,Month-to-month,DSL,38.22,649.74,0.0,Bank transfer,2024-05-08,,No
+C1094,Female,0,39,One year,DSL,49.48,1929.72,3.0,Credit card,2022-07-18,,No
+C0081,Male,0,72,Two year,DSL,51.53,3710.16,3.0,Mailed check,2019-11-01,,No
+C0613,Male,0,44,Month-to-month,No,16.23,714.12,3.0,Electronic check,2022-02-18,,No
+C2085,Female,0,5,Two year,No,15.0,75.00,3.0,Electronic check,2025-05-03,,No
+C1862,Female,0,47,One year,DSL,40.55,1905.85,1.0,Mailed check,2021-11-20,,No
+C0753,Female,1,28,Two year,Fiber optic,84.07,2353.96,5.0,Mailed check,2023-06-13,,No
+C1240,Male,0,57,One year,DSL,45.06,2568.42,1.0,Bank transfer,2021-01-24,,No
+C1270,Male,0,72,Month-to-month,No,23.4,1684.80,1.0,Electronic check,2019-11-01,,No
+C1055,Male,0,72,One year,Fiber optic,76.94,5539.68,1.0,Mailed check,2019-11-01,,No
+C0243,Female,1,30,Month-to-month,DSL,32.58,977.40,1.0,Mailed check,2023-04-14,,No
+C1630,Female,0,59,Two year,DSL,38.67,2281.53,2.0,Credit card,2020-11-25,,No
+C0642,Male,0,2,One year,No,43.67,87.34,2.0,Mailed check,2025-08-01,,No
+C0697,Male,0,36,Month-to-month,No,18.33,659.88,1.0,Mailed check,2022-10-16,,No
+C0210,Female,0,60,One year,DSL,52.11,3126.60,2.0,Credit card,2020-10-26,,No
+C0503,Male,0,25,Month-to-month,DSL,37.64,941.00,2.0,Credit card,2023-09-11,,No
+C0771,Female,0,14,One year,Fiber optic,74.89,1048.46,0.0,Credit card,2024-08-06,,No
+C0754,Female,0,38,Month-to-month,Fiber optic,69.62,2645.56,1.0,Electronic check,2022-08-17,,No
+C0436,Male,0,14,Month-to-month,Fiber optic,75.89,1062.46,1.0,Electronic check,2024-08-06,,No
+C1064,Female,0,14,month-to-month ,Fiber optic,90.09,1261.26,1.0,Credit card,2024-08-06,Moved away,Yes
+C1446,Female,0,72,Month-to-month,No,16.23,1168.56,0.0,Electronic check,2019-11-01,,No
+C0975,Male,0,36,Two year,Fiber optic,,2814.84,2.0,Mailed check,2022-10-16,,No
+C0552,Male,0,39,One year,DSL,38.26,1492.14,2.0,Bank transfer,2022-07-18,Price,Yes
+C1696,Female,0,28,Month-to-month,Fiber optic,61.26,1715.28,3.0,Electronic check,2023-06-13,,No
+C1706,Female,0,8,Month-to-month,Fiber optic,,550.96,0.0,Mailed check,2025-02-02,,No
+C1014,Male,0,14,One year,No,18.93,265.02,0.0,Electronic check,2024-08-06,,No
+C1008,Male,0,17,One year,Fiber optic,64.89,1103.13,2.0,Bank transfer,2024-05-08,,No
+C1428,Male,0,34,Month-to-month,DSL,46.46,1579.64,1.0,Electronic check,2022-12-15,,No
+C1275,Male,0,29,Month-to-month,Fiber optic,87.96,2550.84,3.0,Mailed check,2023-05-14,,No
+C1387,Male,0,21,One year,Fiber optic,64.19,1347.99,1.0,Mailed check,2024-01-09,,No
+C1296,Male,0,15,Month-to-month,Fiber optic,76.52,1147.80,2.0,Electronic check,2024-07-07,Moved away,Yes
+C0467,Male,0,21,Month-to-month,DSL,40.02,840.42,2.0,Bank transfer,2024-01-09,Moved away,Yes
+C1792,Female,1,25,Month-to-month,Fiber optic,78.99,1974.75,1.0,Credit card,2023-09-11,Price,Yes
+C1590,Male,0,20,Month-to-month,Fiber optic,73.71,1474.20,0.0,Mailed check,2024-02-08,,No
+C0278,Female,0,34,One year,DSL,56.5,1921.00,1.0,Mailed check,2022-12-15,,No
+C1070,Male,0,33,Month-to-month,DSL,48.54,1601.82,0.0,Mailed check,2023-01-14,,No
+C1018,Male,0,9,One year,Fiber optic,71.04,639.36,4.0,Credit card,2025-01-03,,No
+C1797,Male,0,14,Two year,No,22.38,313.32,2.0,Credit card,2024-08-06,,No
+C1825,Male,0,3,Month-to-month,Fiber optic,67.0,201.00,3.0,Mailed check,2025-07-02,Competitor offer,Yes
+C0723,Male,0,67,Month-to-month,Fiber optic,64.77,4339.59,2.0,Electronic check,2020-03-30,,No
+C0941,Male,0,2,One year,No,21.05,42.10,1.0,Bank transfer,2025-08-01,,No
+C0787,Male,0,14,Month-to-month,No,18.56,259.84,0.0,Bank transfer,2024-08-06,,No
+C1880,Male,0,11,,DSL,53.74,591.14,0.0,Credit card,2024-11-04,,No
+C1467,Male,0,29,One year,Fiber optic,65.39,1896.31,2.0,Mailed check,2023-05-14,,No
+C1324,Female,0,64,Month-to-month,Fiber optic,72.15,4617.60,3.0,Electronic check,2020-06-28,,No
+C1593,Male,1,24,One year,DSL,54.02,1296.48,4.0,Mailed check,2023-10-11,,No
+C1400,Male,0,10,Month-to-month,Fiber optic,66.92,669.20,2.0,Bank transfer,2024-12-04,Price,Yes
+C1662,Female,0,12,Month-to-month,Fiber optic,90.64,1087.68,1.0,Bank transfer,2024-10-05,Price,Yes
+C1450,Female,0,15,One year,Fiber optic,74.46,1116.90,2.0,Electronic check,2024-07-07,,No
+C1840,Female,1,13,One year,Fiber optic,70.44,915.72,2.0,Credit card,2024-09-05,,No
+C0907,Male,0,40,Two year,Fiber optic,76.52,3060.80,2.0,Credit card,2022-06-18,,No
+C1542,Female,0,13,Month-to-month,DSL,44.55,579.15,0.0,Electronic check,2024-09-05,,No
+C0564,Male,1,21,Month-to-month,DSL,56.3,1182.30,2.0,Mailed check,2024-01-09,,No
+C1250,Male,0,72,Month-to-month,Fiber optic,85.08,6125.76,1.0,Credit card,2019-11-01,,No
+C0389,Male,0,8,Two year,DSL,44.06,352.48,1.0,Electronic check,2025-02-02,,No
+C0023,Male,1,46,Month-to-month,Fiber optic,64.59,2971.14,1.0,Mailed check,2021-12-20,,No
+C1488,Female,0,20,Two year,Fiber optic,73.87,1477.40,2.0,Bank transfer,2024-02-08,,No
+C0125,Female,0,10,Month-to-month,DSL,53.82,538.20,3.0,Electronic check,2024-12-04,,No
+C1448,Male,0,47,Month-to-month,Fiber optic,75.31,3539.57,2.0,Credit card,2021-11-20,,No
+C1515,Female,0,9,month-to-month ,No,15.0,135.00,1.0,Electronic check,2025-01-03,,No
+C0774,Male,0,43,Month-to-month,Fiber optic,61.52,2645.36,3.0,Electronic check,2022-03-20,,No
+C0881,Female,0,72,Month-to-month,Fiber optic,80.26,5778.72,0.0,Bank transfer,2019-11-01,Poor service,Yes
+C2022,Female,1,23,Month-to-month,Fiber optic,77.02,1771.46,3.0,Mailed check,2023-11-10,Moved away,Yes
+C1145,Male,1,36,Month-to-month,Fiber optic,75.94,2733.84,1.0,Credit card,2022-10-16,,No
+C1167,Male,0,56,Month-to-month,Fiber optic,86.48,4842.88,4.0,Bank transfer,2021-02-23,,No
+C0051,Male,1,19,One year,Fiber optic,82.68,1570.92,4.0,Credit card,2024-03-09,,No
+C1985,Female,0,15,Month-to-month,DSL,40.7,610.50,3.0,Mailed check,2024-07-07,,No
+C1772,Male,1,42,Month-to-month,Fiber optic,65.74,2761.08,2.0,Bank transfer,2022-04-19,,No
+C1106,Male,0,8,One year,DSL,34.23,273.84,0.0,Mailed check,2025-02-02,,No
+C0704,Female,0,40,Month-to-month,DSL,35.65,1426.00,2.0,Credit card,2022-06-18,,No
+C0483,Female,0,70,month-to-month ,Fiber optic,89.43,6260.10,2.0,Credit card,2019-12-31,,No
+C1346,Male,0,27,Month-to-month,Fiber optic,68.95,1861.65,3.0,Credit card,2023-07-13,Price,Yes
+C1146,Male,0,20,Two year,DSL,29.18,583.60,2.0,Electronic check,2024-02-08,,No
+C0204,Male,0,21,Month-to-month,Fiber optic,65.65,1378.65,3.0,Credit card,2024-01-09,Price,Yes
+C0067,Male,0,6,Month-to-month,Fiber optic,88.49,530.94,4.0,Electronic check,2025-04-03,,No
+C0847,Female,0,17,Month-to-month,No,15.0,255.00,0.0,Electronic check,2024-05-08,,No
+C0734,Male,0,4,Two year,No,30.48,121.92,0.0,Mailed check,2025-06-02,,No
+C2101,Male,0,15,One year,DSL,60.98,914.70,2.0,Bank transfer,2024-07-07,,No
+C0802,Female,0,27,One year,DSL,48.71,1315.17,0.0,Bank transfer,2023-07-13,,No
+C1881,Female,0,20,Month-to-month,DSL,35.94,718.80,2.0,Mailed check,2024-02-08,Price,Yes
+C1784,Male,0,61,Month-to-month,No,25.34,1545.74,1.0,Credit card,2020-09-26,,No
+C0908,Female,1,41,Month-to-month,No,29.62,1214.42,1.0,Mailed check,2022-05-19,,No
+C0032,Female,1,42,Month-to-month,Fiber optic,90.76,3811.92,1.0,Electronic check,2022-04-19,,No
+C0418,Male,0,26,One year,Fiber optic,,1740.18,3.0,Bank transfer,2023-08-12,,No
+C0882,Male,1,20,One year,Fiber optic,81.69,1633.80,2.0,Bank transfer,2024-02-08,,No
+C0633,Male,0,18,Month-to-month,No,21.17,381.06,1.0,Bank transfer,2024-04-08,,No
+C1898,Female,0,49,Month-to-month,No,32.38,1586.62,0.0,Mailed check,2021-09-21,,No
+C1751,Male,0,12,One year,DSL,49.17,590.04,0.0,Electronic check,2024-10-05,,No
+C0065,Male,1,19,Month-to-month,Fiber optic,78.4,1489.60,2.0,Electronic check,2024-03-09,,No
+C1973,Female,1,15,One year,DSL,57.14,857.10,0.0,Electronic check,2024-07-07,,No
+C1430,Male,0,54,Month-to-month,DSL,39.36,2125.44,1.0,Electronic check,2021-04-24,,No
+C1954,Female,0,36,One year,No,18.0,648.00,1.0,Mailed check,2022-10-16,,No
+C0078,Male,1,28,Month-to-month,No,23.65,662.20,1.0,Mailed check,2023-06-13,,No
+C0492,Male,0,7,Two year,DSL,51.91,363.37,1.0,Electronic check,2025-03-04,,No
+C1713,Male,0,17,Month-to-month,DSL,39.63,673.71,2.0,Bank transfer,2024-05-08,,No
+C1854,Male,0,41,One year,DSL,33.15,1359.15,1.0,Credit card,2022-05-19,,No
+C0533,Male,1,18,Month-to-month,Fiber optic,80.39,1447.02,0.0,Electronic check,2024-04-08,,No
+C0066,Female,0,40,Two year,Fiber optic,88.12,3524.80,2.0,Credit card,2022-06-18,,No
+C2052,Female,0,33,One year,DSL,56.96,1879.68,3.0,Credit card,2023-01-14,,No
+C1436,Male,0,9,Month-to-month,Fiber optic,85.17,766.53,3.0,Mailed check,2025-01-03,,No
+C1285,Male,0,42,Month-to-month,DSL,45.52,1911.84,2.0,Bank transfer,2022-04-19,,No
+C0297,Male,0,30,month-to-month ,Fiber optic,75.57,2267.10,1.0,Mailed check,2023-04-14,,No
+C0592,Female,0,46,Month-to-month,DSL,36.84,1694.64,2.0,Mailed check,2021-12-20,,No
+C1444,Male,0,72,Two year,Fiber optic,81.62,5876.64,0.0,Electronic check,2019-11-01,,No
+C0768,Male,1,21,Month-to-month,Fiber optic,77.96,1637.16,0.0,Bank transfer,2024-01-09,Moved away,Yes
+C2136,Female,0,21,One year,Fiber optic,75.95,1594.95,0.0,Bank transfer,2024-01-09,,No
+C1286,Female,0,13,One year,DSL,56.74,737.62,2.0,Electronic check,2024-09-05,,No
+C0725,Male,0,37,One year,No,24.24,896.88,2.0,Mailed check,2022-09-16,,No
+C1733,Female,1,27,Month-to-month,Fiber optic,73.13,1974.51,4.0,Mailed check,2023-07-13,,No
+C1306,Male,0,56,Month-to-month,No,17.66,988.96,1.0,Bank transfer,2021-02-23,,No
+C0627,Male,0,67,Month-to-month,Fiber optic,75.06,5029.02,0.0,Mailed check,2020-03-30,,No
+C1377,Female,0,18,One year,DSL,42.14,758.52,2.0,Bank transfer,2024-04-08,,No
+C1710,Female,0,27,One year,DSL,53.36,1440.72,2.0,Mailed check,2023-07-13,,No
+C0746,Female,0,10,One year,Fiber optic,73.51,735.10,2.0,Electronic check,2024-12-04,Competitor offer,Yes
+C1213,Male,0,37,One year,Fiber optic,78.72,2912.64,2.0,Credit card,2022-09-16,,No
+C1959,Male,0,59,Month-to-month,DSL,44.41,2620.19,1.0,Electronic check,2020-11-25,,No
+C0252,Female,0,4,Two year,No,19.44,77.76,2.0,Electronic check,2025-06-02,,No
+C0477,Male,0,34,One year,Fiber optic,88.12,2996.08,0.0,Electronic check,2022-12-15,,No
+C1539,Female,0,51,Month-to-month,Fiber optic,69.0,3519.00,2.0,Bank transfer,2021-07-23,,No
+C1918,Female,1,9,Month-to-month,DSL,51.78,466.02,,Mailed check,2025-01-03,,No
+C2180,Female,0,42,,DSL,43.37,1821.54,2.0,Bank transfer,2022-04-19,,No
+C0983,Male,0,16,Month-to-month,Fiber optic,74.74,1195.84,1.0,Mailed check,2024-06-07,Price,Yes
+C0980,Female,0,43,One year,Fiber optic,70.75,3042.25,2.0,Mailed check,2022-03-20,,No
+C0707,Female,0,58,Month-to-month,DSL,44.93,2605.94,2.0,Credit card,2020-12-25,,No
+C0488,Male,0,21,Month-to-month,Fiber optic,48.89,1026.69,3.0,Mailed check,2024-01-09,Competitor offer,Yes
+C0274,Female,0,31,Month-to-month,Fiber optic,75.06,2326.86,0.0,Bank transfer,2023-03-15,,No
+C1865,Male,0,43,One year,DSL,50.42,2168.06,3.0,Credit card,2022-03-20,,No
+C2155,Female,0,38,Month-to-month,Fiber optic,72.12,2740.56,1.0,Credit card,2022-08-17,,No
+C0964,Female,0,2,Month-to-month,DSL,38.96,77.92,1.0,Bank transfer,2025-08-01,Poor service,Yes
+C0878,Male,0,10,Month-to-month,DSL,41.22,412.20,3.0,Bank transfer,2024-12-04,,No
+C1704,Female,0,72,Month-to-month,Fiber optic,66.09,4758.48,5.0,Electronic check,2019-11-01,Moved away,Yes
+C2126,Female,1,43,Month-to-month,DSL,33.14,1425.02,3.0,Bank transfer,2022-03-20,,No
+C0980,Female,0,43,One year,Fiber optic,70.75,3042.25,2.0,Mailed check,2022-03-20,,No
+C0412,Male,0,15,Month-to-month,Fiber optic,71.34,1070.10,1.0,Electronic check,2024-07-07,,No
+C1913,Male,1,39,Two year,DSL,70.01,2730.39,3.0,Electronic check,2022-07-18,,No
+C1760,Female,0,23,Two year,Fiber optic,77.21,1775.83,2.0,Bank transfer,2023-11-10,,No
+C2000,Female,0,23,Month-to-month,Fiber optic,81.33,1870.59,1.0,Mailed check,2023-11-10,Poor service,Yes
+C0668,Female,0,31,Month-to-month,DSL,48.08,1490.48,0.0,Bank transfer,2023-03-15,,No
+C1263,Male,0,36,Month-to-month,DSL,45.0,1620.00,2.0,Credit card,2022-10-16,,No
+C0150,Male,0,21,Two year,DSL,56.57,1187.97,3.0,Bank transfer,2024-01-09,,No
+C0645,Male,0,25,Month-to-month,Fiber optic,62.2,1555.00,1.0,Electronic check,2023-09-11,Competitor offer,Yes
+C0573,Male,0,17,Month-to-month,No,15.0,255.00,3.0,Electronic check,2024-05-08,,No
+C0219,Male,1,23,Two year,Fiber optic,65.61,1509.03,1.0,Electronic check,2023-11-10,,No
+C0240,Male,0,39,One year,Fiber optic,,2859.87,0.0,Bank transfer,2022-07-18,,No
+C1132,Male,0,41,Month-to-month,DSL,40.49,1660.09,1.0,Mailed check,2022-05-19,,No
+C1217,Female,0,8,Month-to-month,No,26.29,210.32,1.0,Electronic check,2025-02-02,,No
+C0793,Female,0,35,Two year,Fiber optic,72.66,2543.10,2.0,Bank transfer,2022-11-15,,No
+C0192,Female,0,18,Month-to-month,Fiber optic,64.78,1166.04,2.0,Electronic check,2024-04-08,,No
+C0334,Female,0,56,One year,DSL,48.62,2722.72,1.0,Mailed check,2021-02-23,,No
+C1607,Female,0,43,Two year,No,17.14,737.02,2.0,Bank transfer,2022-03-20,,No
+C1611,Female,1,33,Month-to-month,DSL,49.32,1627.56,2.0,Credit card,2023-01-14,,No
+C0963,Female,0,27,Month-to-month,Fiber optic,84.16,2272.32,2.0,Bank transfer,2023-07-13,,No
+C1746,Male,0,33,One year,DSL,50.58,1669.14,2.0,Credit card,2023-01-14,,No
+C1873,Female,0,48,Month-to-month,DSL,49.61,2381.28,0.0,Credit card,2021-10-21,,No
+C2106,Male,0,24,Month-to-month,DSL,53.47,1283.28,3.0,Credit card,2023-10-11,,No
+C2007,Female,0,25,Month-to-month,Fiber optic,74.02,1850.50,2.0,Electronic check,2023-09-11,,No
+C1750,Female,0,20,Month-to-month,No,22.35,447.00,3.0,Electronic check,2024-02-08,,No
+C1965,Male,0,15,Two year,Fiber optic,80.52,1207.80,1.0,Bank transfer,2024-07-07,,No
+C0583,Male,0,6,One year,Fiber optic,74.47,446.82,2.0,Bank transfer,2025-04-03,,No
+C2184,Male,0,10,One year,Fiber optic,80.67,806.70,1.0,Bank transfer,2024-12-04,,No
+C1745,Male,0,15,Month-to-month,DSL,47.48,712.20,3.0,Electronic check,2024-07-07,,No
+C0840,Male,0,23,Month-to-month,No,20.99,482.77,5.0,Electronic check,2023-11-10,Poor service,Yes
+C0628,Male,0,32,One year,DSL,42.77,1368.64,0.0,Electronic check,2023-02-13,,No
+C2188,Male,1,25,Two year,DSL,43.68,1092.00,1.0,Bank transfer,2023-09-11,,No
+C0324,Male,1,6,Month-to-month,Fiber optic,75.78,454.68,1.0,Credit card,2025-04-03,,No
+C1998,Male,0,12,Month-to-month,Fiber optic,67.58,810.96,2.0,Credit card,2024-10-05,,No
+C1161,Female,0,22,Month-to-month,Fiber optic,76.88,1691.36,2.0,Electronic check,2023-12-10,Competitor offer,Yes
+C0779,Female,0,29,Month-to-month,Fiber optic,66.51,1928.79,2.0,Mailed check,2023-05-14,,No
+C1077,Female,0,20,Month-to-month,Fiber optic,75.16,1503.20,1.0,Mailed check,2024-02-08,Price,Yes
+C0940,Female,0,13,Month-to-month,Fiber optic,74.69,970.97,3.0,Credit card,2024-09-05,,No
+C0438,Male,1,16,Month-to-month,DSL,40.0,640.00,4.0,Mailed check,2024-06-07,Poor service,Yes
+C0120,Female,0,10,Month-to-month,No,15.0,150.00,1.0,Electronic check,2024-12-04,,No
+C1651,Male,0,27,Month-to-month,Fiber optic,68.99,1862.73,1.0,Mailed check,2023-07-13,Price,Yes
+C1899,Female,0,24,Month-to-month,Fiber optic,77.32,1855.68,1.0,Credit card,2023-10-11,,No
+C1366,Female,0,9,One year,No,31.04,279.36,1.0,Credit card,2025-01-03,,No
+C1027,Female,1,37,Month-to-month,DSL,38.57,1427.09,3.0,Mailed check,2022-09-16,Moved away,Yes
+C1254,Female,0,31,Two year,No,18.81,583.11,2.0,Mailed check,2023-03-15,,No
+C1673,Female,0,21,One year,Fiber optic,69.39,1457.19,1.0,Credit card,2024-01-09,,No
+C1381,Male,0,27,Two year,DSL,36.79,993.33,0.0,Mailed check,2023-07-13,,No
+C0077,Male,1,25,Two year,Fiber optic,84.26,2106.50,0.0,Credit card,2023-09-11,,No
+C1054,Female,0,25,One year,DSL,43.26,1081.50,2.0,Electronic check,2023-09-11,,No
+C0901,Male,0,3,Month-to-month,Fiber optic,76.69,230.07,1.0,Mailed check,2025-07-02,,No
+C0372,Female,0,31,Month-to-month,DSL,53.61,1661.91,1.0,Bank transfer,2023-03-15,Poor service,Yes
+C1205,Male,1,11,Month-to-month,Fiber optic,81.07,891.77,1.0,Electronic check,2024-11-04,,No
+C1754,Male,0,68,Month-to-month,Fiber optic,71.3,4848.40,2.0,Mailed check,2020-02-29,,No
+C0950,Female,1,37,Two year,No,15.0,555.00,4.0,Credit card,2022-09-16,,No
+C0942,Female,0,16,Month-to-month,DSL,42.8,684.80,2.0,Mailed check,2024-06-07,,No
+C0578,Male,0,16,Month-to-month,Fiber optic,67.64,1082.24,1.0,Credit card,2024-06-07,,No
+C0820,Female,1,22,Month-to-month,DSL,38.88,855.36,1.0,Credit card,2023-12-10,,No
+C1782,Female,0,30,Two year,Fiber optic,69.87,2096.10,1.0,Credit card,2023-04-14,,No
+C1810,Male,0,15,One year,DSL,53.97,809.55,2.0,Bank transfer,2024-07-07,,No
+C2075,Female,1,33,One year,Fiber optic,65.11,2148.63,2.0,Credit card,2023-01-14,,No
+C1584,Male,0,9,Two year,DSL,42.14,379.26,0.0,Bank transfer,2025-01-03,,No
+C1674,Male,0,6,Month-to-month,No,24.3,145.80,1.0,Mailed check,2025-04-03,,No
+C1614,Male,0,25,One year,Fiber optic,76.12,1903.00,0.0,Mailed check,2023-09-11,,No
+C0887,Female,1,65,Month-to-month,DSL,52.87,3436.55,1.0,Credit card,2020-05-29,,No
+C0969,Male,0,15,Month-to-month,DSL,54.49,817.35,3.0,Mailed check,2024-07-07,,No
+C1940,Female,1,6,Two year,No,21.92,131.52,3.0,Credit card,2025-04-03,,No
+C0786,Female,0,23,Month-to-month,Fiber optic,72.72,1672.56,1.0,Electronic check,2023-11-10,Competitor offer,Yes
+C1875,Female,0,35,Month-to-month,Fiber optic,68.64,2402.40,8.0,Credit card,2022-11-15,Poor service,Yes
+C2041,Male,0,38,One year,DSL,45.92,1744.96,0.0,Mailed check,2022-08-17,,No
+C1956,Male,0,20,Two year,DSL,45.81,916.20,2.0,Credit card,2024-02-08,,No
+C0302,Male,0,17,Month-to-month,DSL,62.05,1054.85,1.0,Credit card,2024-05-08,,No
+C0690,Female,0,29,Month-to-month,DSL,36.7,1064.30,3.0,Mailed check,2023-05-14,,No
+C0813,Female,0,52,Two year,Fiber optic,58.85,3060.20,3.0,Credit card,2021-06-23,,No
+C1062,Female,0,24,One year,Fiber optic,77.18,1852.32,1.0,Electronic check,2023-10-11,,No
+C1378,Male,0,11,One year,No,44.36,487.96,2.0,Credit card,2024-11-04,,No
+C1522,Female,0,13,Month-to-month,DSL,44.05,572.65,1.0,Credit card,2024-09-05,,No
+C0237,Female,0,53,One year,Fiber optic,83.3,4414.90,2.0,Electronic check,2021-05-24,,No
+C1116,Male,0,41,Month-to-month,DSL,39.78,1630.98,2.0,Mailed check,2022-05-19,,No
+C1647,Female,1,43,One year,Fiber optic,74.01,3182.43,0.0,Bank transfer,2022-03-20,,No
+C0500,Male,0,24,Month-to-month,No,16.73,401.52,2.0,Electronic check,2023-10-11,Price,Yes
+C2012,Female,0,34,Month-to-month,Fiber optic,73.95,2514.30,0.0,Credit card,2022-12-15,Competitor offer,Yes
+C1578,Female,1,6,Month-to-month,Fiber optic,68.55,411.30,1.0,Electronic check,2025-04-03,Moved away,Yes
+C1080,Male,0,39,One year,DSL,44.91,1751.49,4.0,Credit card,2022-07-18,,No
+C1327,Male,0,37,One year,Fiber optic,60.29,2230.73,1.0,Electronic check,2022-09-16,,No
+C0795,Male,0,10,Month-to-month,DSL,22.36,223.60,0.0,Mailed check,2024-12-04,,No
+C2197,Female,1,33,Month-to-month,Fiber optic,84.77,2797.41,2.0,Mailed check,2023-01-14,,No
+C1976,Male,0,32,Month-to-month,Fiber optic,79.25,2536.00,3.0,Credit card,2023-02-13,,No
+C1447,Female,0,72,One year,Fiber optic,,5276.88,1.0,Bank transfer,2019-11-01,,No
+C0991,Female,0,24,Month-to-month,DSL,,1241.76,2.0,Credit card,2023-10-11,,No
+C2067,Female,0,8,Month-to-month,Fiber optic,89.72,717.76,,Electronic check,2025-02-02,,No
+C0935,Female,1,63,Month-to-month,DSL,26.32,1658.16,2.0,Bank transfer,2020-07-28,,No
+C0388,Male,0,27,One year,Fiber optic,76.4,2062.80,2.0,Bank transfer,2023-07-13,,No
+C1783,Male,0,17,Two year,Fiber optic,72.78,1237.26,4.0,Mailed check,2024-05-08,,No
+C0391,Female,0,31,Month-to-month,Fiber optic,81.65,2531.15,1.0,Bank transfer,2023-03-15,,No
+C0744,Male,0,25,Two year,Fiber optic,63.53,1588.25,1.0,Bank transfer,2023-09-11,,No
+C0353,Male,1,2,One year,Fiber optic,,166.96,0.0,Bank transfer,2025-08-01,,No
+C1218,Male,0,23,Two year,Fiber optic,73.41,1688.43,3.0,Electronic check,2023-11-10,,No
+C0236,Female,0,20,Month-to-month,Fiber optic,58.46,1169.20,3.0,Credit card,2024-02-08,,No
+C2059,Male,0,4,Two year,DSL,43.35,173.40,1.0,Electronic check,2025-06-02,,No
+C0481,Female,0,17,month-to-month ,Fiber optic,67.32,1144.44,2.0,Credit card,2024-05-08,,No
+C0568,Female,0,62,One year,DSL,51.11,3168.82,6.0,Mailed check,2020-08-27,,No
+C1141,Male,1,72,One year,DSL,29.89,2152.08,1.0,Credit card,2019-11-01,,No
+C1633,Female,0,10,Month-to-month,Fiber optic,70.71,707.10,2.0,Credit card,2024-12-04,Competitor offer,Yes
+C2042,Female,0,15,Month-to-month,No,22.89,343.35,2.0,Credit card,2024-07-07,,No
+C0101,Male,0,27,Month-to-month,Fiber optic,78.36,2115.72,0.0,Bank transfer,2023-07-13,,No
+C1817,Female,0,72,Two year,Fiber optic,73.73,5308.56,2.0,Bank transfer,2019-11-01,,No
+C1903,Male,0,11,Month-to-month,DSL,52.47,577.17,0.0,Mailed check,2024-11-04,,No
+C0121,Male,1,72,Two year,No,15.0,1080.00,1.0,Mailed check,2019-11-01,,No
+C1389,Male,0,49,Two year,Fiber optic,79.84,3912.16,1.0,Electronic check,2021-09-21,,No
+C0491,Female,1,53,Two year,DSL,39.71,2104.63,1.0,Mailed check,2021-05-24,,No
+C1025,Female,0,20,One year,Fiber optic,82.21,1644.20,2.0,Credit card,2024-02-08,,No
+C1087,Female,0,29,Month-to-month,Fiber optic,82.16,2382.64,1.0,Credit card,2023-05-14,Price,Yes
+C1273,Male,1,36,One year,DSL,50.57,1820.52,0.0,Credit card,2022-10-16,,No
+C1478,Female,0,24,Two year,DSL,44.56,1069.44,0.0,Bank transfer,2023-10-11,,No
+C0927,Male,0,29,Month-to-month,Fiber optic,82.64,2396.56,1.0,Mailed check,2023-05-14,Poor service,Yes
+C0516,Male,0,26,Two year,No,,689.78,2.0,Mailed check,2023-08-12,,No
+C1595,Male,0,36,Month-to-month,No,15.0,540.00,0.0,Mailed check,2022-10-16,,No
+C0224,Female,1,33,Month-to-month,Fiber optic,68.03,2244.99,3.0,Mailed check,2023-01-14,,No
+C1793,Male,0,14,Two year,No,,210.00,3.0,Credit card,2024-08-06,,No
+C0614,Male,0,37,Two year,DSL,51.95,1922.15,1.0,Credit card,2022-09-16,,No
+C0844,Female,0,34,One year,Fiber optic,64.96,2208.64,1.0,Bank transfer,2022-12-15,,No
+C1246,Male,0,26,Month-to-month,No,24.18,628.68,1.0,Electronic check,2023-08-12,,No
+C1626,Male,0,9,Month-to-month,Fiber optic,67.2,604.80,1.0,Electronic check,2025-01-03,Moved away,Yes
+C1850,Female,0,47,Month-to-month,DSL,53.46,2512.62,1.0,Credit card,2021-11-20,,No
+C1490,Female,0,6,Two year,No,15.0,90.00,4.0,Electronic check,2025-04-03,,No
+C0053,Male,0,11,Two year,Fiber optic,63.03,693.33,1.0,Credit card,2024-11-04,,No
+C0530,Female,0,29,Month-to-month,DSL,54.76,1588.04,1.0,Mailed check,2023-05-14,,No
+C0486,Female,0,21,Month-to-month,DSL,37.46,786.66,1.0,Bank transfer,2024-01-09,,No
+C2189,Female,0,15,One year,No,15.0,225.00,0.0,Bank transfer,2024-07-07,,No
+C0819,Female,0,23,One year,DSL,48.23,1109.29,0.0,Mailed check,2023-11-10,,No
+C2100,Female,0,34,One year,No,21.92,745.28,1.0,Credit card,2022-12-15,,No
+C0156,Female,0,20,Month-to-month,No,22.09,441.80,3.0,Credit card,2024-02-08,,No
+C1367,Male,0,33,Month-to-month,DSL,44.44,1466.52,2.0,Electronic check,2023-01-14,,No
+C0601,Male,0,10,Month-to-month,DSL,30.01,300.10,3.0,Mailed check,2024-12-04,,No
+C2074,Male,0,17,Month-to-month,DSL,59.9,1018.30,3.0,Bank transfer,2024-05-08,Moved away,Yes
+C0249,Female,0,52,Month-to-month,Fiber optic,65.96,3429.92,1.0,Bank transfer,2021-06-23,,No
+C0762,Male,0,32,Month-to-month,No,19.66,629.12,0.0,Credit card,2023-02-13,,No
+C1466,Male,0,37,Month-to-month,Fiber optic,82.09,3037.33,3.0,Credit card,2022-09-16,,No
+C0589,Male,0,5,Month-to-month,Fiber optic,64.56,322.80,0.0,Electronic check,2025-05-03,,No
+C1131,Male,1,35,Month-to-month,Fiber optic,,2536.80,3.0,Electronic check,2022-11-15,,No
+C0543,Male,0,35,Month-to-month,DSL,33.71,1179.85,0.0,Credit card,2022-11-15,,No
+C0794,Male,0,30,Month-to-month,DSL,41.36,1240.80,2.0,Bank transfer,2023-04-14,,No
+C1142,Female,0,59,Two year,DSL,45.65,2693.35,1.0,Credit card,2020-11-25,,No
+C1769,Female,0,42,Month-to-month,Fiber optic,71.71,3011.82,3.0,Electronic check,2022-04-19,,No
+C0629,Male,0,15,Month-to-month,DSL,40.11,601.65,1.0,Bank transfer,2024-07-07,,No
+C0151,Male,1,32,Two year,DSL,56.7,1814.40,0.0,Electronic check,2023-02-13,,No
+C1997,Female,0,7,Month-to-month,No,23.67,165.69,2.0,Electronic check,2025-03-04,,No
+C0292,Male,0,60,Month-to-month,No,17.03,1021.80,2.0,Mailed check,2020-10-26,,No
+C1564,Female,0,23,One year,DSL,55.38,1273.74,2.0,Bank transfer,2023-11-10,,No
+C0382,Female,0,72,Month-to-month,Fiber optic,68.92,4962.24,4.0,Credit card,2019-11-01,,No
+C0687,Male,1,45,Month-to-month,DSL,32.45,1460.25,1.0,Mailed check,2022-01-19,,No
+C1368,Female,0,46,Two year,Fiber optic,60.95,2803.70,4.0,Credit card,2021-12-20,,No
+C1225,Female,0,3,Month-to-month,No,19.23,57.69,0.0,Credit card,2025-07-02,,No
+C1621,Female,0,34,Two year,No,16.16,549.44,2.0,Credit card,2022-12-15,,No
+C0898,Female,0,35,Two year,No,15.0,525.00,2.0,Electronic check,2022-11-15,,No
+C2081,Male,0,72,One year,No,15.56,1120.32,4.0,Credit card,2019-11-01,,No
+C0855,Female,0,17,Month-to-month,Fiber optic,80.38,1366.46,5.0,Mailed check,2024-05-08,,No
+C1072,Female,0,17,month-to-month ,No,15.0,255.00,2.0,Bank transfer,2024-05-08,,No
+C0555,Female,0,13,Two year,No,28.83,374.79,3.0,Electronic check,2024-09-05,,No
+C1856,Male,0,18,Two year,Fiber optic,85.21,1533.78,3.0,Credit card,2024-04-08,,No
+C0616,Female,0,38,Two year,Fiber optic,,2872.80,3.0,Bank transfer,2022-08-17,,No
+C0866,Male,0,28,Month-to-month,No,28.57,799.96,0.0,Credit card,2023-06-13,,No
+C1530,Male,0,42,Two year,Fiber optic,69.2,2906.40,0.0,Mailed check,2022-04-19,,No
+C0892,Female,0,50,Month-to-month,Fiber optic,81.24,4062.00,1.0,Electronic check,2021-08-22,,No
+C2086,Male,0,32,Month-to-month,DSL,42.93,1373.76,2.0,Mailed check,2023-02-13,,No
+C1720,Female,0,8,Month-to-month,Fiber optic,79.96,639.68,1.0,Credit card,2025-02-02,Moved away,Yes
+C0536,Female,1,64,,DSL,44.49,2847.36,3.0,Electronic check,2020-06-28,Price,Yes
+C1365,Male,0,28,Month-to-month,DSL,30.94,866.32,3.0,Electronic check,2023-06-13,,No
+C0616,Female,0,38,Two year,Fiber optic,,2872.80,3.0,Bank transfer,2022-08-17,,No
+C0155,Female,0,24,Two year,No,15.0,360.00,0.0,Bank transfer,2023-10-11,,No
+C1194,Female,0,5,Two year,Fiber optic,78.46,392.30,1.0,Mailed check,2025-05-03,,No
+C1814,Female,0,31,Month-to-month,No,21.08,653.48,4.0,Bank transfer,2023-03-15,,No
+C2063,Female,0,13,Month-to-month,DSL,31.96,415.48,0.0,Electronic check,2024-09-05,,No
+C0561,Male,0,11,Month-to-month,Fiber optic,64.2,706.20,2.0,Mailed check,2024-11-04,,No
+C2097,Female,0,71,One year,Fiber optic,66.52,4722.92,2.0,Credit card,2019-12-01,,No
+C0323,Female,0,38,Two year,Fiber optic,70.9,2694.20,0.0,Mailed check,2022-08-17,,No
+C1883,Male,0,18,month-to-month ,Fiber optic,72.09,1297.62,1.0,Bank transfer,2024-04-08,Poor service,Yes
+C1882,Male,0,72,One year,Fiber optic,76.77,5527.44,2.0,Bank transfer,2019-11-01,,No
+C1283,Male,1,39,One year,Fiber optic,72.72,2836.08,2.0,Electronic check,2022-07-18,,No
+C0083,Female,0,48,One year,DSL,42.19,2025.12,3.0,Electronic check,2021-10-21,,No
+C0513,Male,0,33,Month-to-month,Fiber optic,57.32,1891.56,3.0,Electronic check,2023-01-14,,No
+C1489,Male,0,41,One year,Fiber optic,73.69,3021.29,1.0,Electronic check,2022-05-19,,No
+C1855,Male,1,19,Month-to-month,No,16.36,310.84,3.0,Mailed check,2024-03-09,,No
+C1806,Female,0,8,Month-to-month,DSL,40.62,324.96,0.0,Mailed check,2025-02-02,,No
+C1575,Female,0,4,Month-to-month,Fiber optic,79.67,318.68,4.0,Electronic check,2025-06-02,Competitor offer,Yes
+C0930,Male,1,16,Month-to-month,Fiber optic,87.94,1407.04,,Mailed check,2024-06-07,,No
+C1988,Male,1,64,One year,DSL,49.38,3160.32,2.0,Electronic check,2020-06-28,,No
+C1358,Male,0,62,Month-to-month,DSL,48.14,2984.68,1.0,Electronic check,2020-08-27,,No
+C0011,Male,0,57,Month-to-month,Fiber optic,74.82,4264.74,1.0,Mailed check,2021-01-24,,No
+C1495,Male,0,28,Two year,DSL,41.15,1152.20,0.0,Electronic check,2023-06-13,,No
+C0832,Female,0,28,Month-to-month,DSL,66.62,1865.36,0.0,Bank transfer,2023-06-13,Price,Yes
+C0033,Female,0,20,Month-to-month,No,15.0,300.00,2.0,Electronic check,2024-02-08,,No
+C1837,Female,0,23,Month-to-month,No,15.57,358.11,1.0,Credit card,2023-11-10,,No
+C0414,Female,0,31,Two year,DSL,36.83,1141.73,1.0,Credit card,2023-03-15,,No
+C0581,Male,0,7,Month-to-month,Fiber optic,67.46,472.22,1.0,Electronic check,2025-03-04,,No
+C1407,Female,1,30,Month-to-month,Fiber optic,80.46,2413.80,0.0,Mailed check,2023-04-14,,No
+C1886,Female,0,10,Month-to-month,Fiber optic,82.79,827.90,1.0,Credit card,2024-12-04,Poor service,Yes
+C1812,Female,0,19,Two year,DSL,58.8,1117.20,3.0,Electronic check,2024-03-09,,No
+C0108,Female,0,20,One year,Fiber optic,60.74,1214.80,0.0,Bank transfer,2024-02-08,,No
+C0615,Female,0,16,Month-to-month,DSL,29.51,472.16,2.0,Mailed check,2024-06-07,Competitor offer,Yes
+C1046,Female,1,13,Month-to-month,Fiber optic,72.65,944.45,2.0,Mailed check,2024-09-05,Competitor offer,Yes
+C1403,Male,0,72,Month-to-month,No,26.4,1900.80,5.0,Electronic check,2019-11-01,,No
+C1015,Female,0,11,One year,Fiber optic,63.08,693.88,1.0,Mailed check,2024-11-04,Competitor offer,Yes
+C0090,Male,0,59,Month-to-month,No,15.82,933.38,2.0,Credit card,2020-11-25,,No
+C1010,Male,0,42,Month-to-month,Fiber optic,68.3,2868.60,1.0,Electronic check,2022-04-19,,No
+C1848,Male,1,31,Two year,DSL,35.65,1105.15,1.0,Electronic check,2023-03-15,,No
+C0602,Male,0,17,Month-to-month,No,,255.00,3.0,Mailed check,2024-05-08,Price,Yes
+C1238,Female,0,38,One year,No,15.0,570.00,2.0,Credit card,2022-08-17,,No
+C2135,Male,0,27,Month-to-month,DSL,50.57,1365.39,2.0,Bank transfer,2023-07-13,,No
+C0134,Male,0,36,Month-to-month,DSL,60.47,2176.92,1.0,Credit card,2022-10-16,,No
+C1371,Female,0,14,Two year,DSL,43.95,615.30,0.0,Bank transfer,2024-08-06,,No
+C0556,Male,0,45,Month-to-month,No,18.56,835.20,0.0,Bank transfer,2022-01-19,,No
+C1032,Female,0,2,Month-to-month,No,25.79,51.58,2.0,Credit card,2025-08-01,,No
+C1905,Female,0,64,One year,DSL,58.07,3716.48,1.0,Electronic check,2020-06-28,,No
+C0321,Female,0,20,Month-to-month,No,,597.40,2.0,Mailed check,2024-02-08,,No
+C0256,Female,0,72,Two year,Fiber optic,75.47,5433.84,0.0,Mailed check,2019-11-01,,No
+C1212,Female,1,17,One year,Fiber optic,72.92,1239.64,2.0,Electronic check,2024-05-08,,No
+C2080,Male,0,19,Month-to-month,No,20.21,383.99,1.0,Electronic check,2024-03-09,Competitor offer,Yes
+C0635,Male,0,40,One year,DSL,41.51,1660.40,2.0,Credit card,2022-06-18,,No
+C0553,Female,0,37,month-to-month ,DSL,48.46,1793.02,0.0,Mailed check,2022-09-16,,No
+C1329,Female,0,22,One year,Fiber optic,79.16,1741.52,2.0,Credit card,2023-12-10,,No
+C1056,Female,0,35,Two year,No,15.0,525.00,1.0,Electronic check,2022-11-15,,No
+C2029,Male,0,13,,Fiber optic,,1042.47,4.0,Electronic check,2024-09-05,,No
+C1709,Female,0,72,Two year,No,29.54,2126.88,1.0,Electronic check,2019-11-01,,No
+C0797,Female,0,7,One year,Fiber optic,75.81,530.67,2.0,Mailed check,2025-03-04,,No
+C2019,Male,1,13,One year,Fiber optic,65.42,850.46,4.0,Bank transfer,2024-09-05,Price,Yes
+C1752,Female,0,34,Month-to-month,DSL,54.24,1844.16,1.0,Credit card,2022-12-15,,No
+C1265,Female,0,3,One year,DSL,52.31,156.93,,Bank transfer,2025-07-02,,No
+C2062,Male,1,64,One year,No,31.45,2012.80,1.0,Credit card,2020-06-28,,No
+C0175,Female,0,34,Month-to-month,Fiber optic,85.15,2895.10,1.0,Bank transfer,2022-12-15,Price,Yes
+C0767,Male,0,24,Two year,DSL,37.33,895.92,0.0,Electronic check,2023-10-11,,No
+C0246,Female,0,13,Month-to-month,DSL,42.32,550.16,0.0,Mailed check,2024-09-05,,No
+C1081,Female,0,72,Month-to-month,DSL,,2467.44,2.0,Bank transfer,2019-11-01,,No
+C1655,Male,1,21,Month-to-month,DSL,50.06,1051.26,1.0,Bank transfer,2024-01-09,Poor service,Yes
+C0066,Female,0,40,Two year,Fiber optic,88.12,3524.80,2.0,Credit card,2022-06-18,,No
+C0145,Female,0,10,One year,DSL,44.8,448.00,1.0,Mailed check,2024-12-04,,No
+C0146,Male,0,31,Month-to-month,Fiber optic,86.18,2671.58,2.0,Credit card,2023-03-15,,No
+C0091,Female,0,19,Month-to-month,Fiber optic,90.07,1711.33,1.0,Electronic check,2024-03-09,Price,Yes
+C1703,Male,1,34,Two year,No,28.22,959.48,1.0,Bank transfer,2022-12-15,,No
+C1417,Male,1,28,Month-to-month,DSL,44.48,1245.44,2.0,Credit card,2023-06-13,,No
+C1919,Female,0,9,One year,Fiber optic,86.26,776.34,2.0,Mailed check,2025-01-03,,No
+C0683,Female,0,46,Two year,DSL,50.23,2310.58,1.0,Electronic check,2021-12-20,,No
+C0311,Male,0,13,Two year,Fiber optic,94.26,1225.38,4.0,Bank transfer,2024-09-05,,No
+C1384,Male,0,24,Month-to-month,Fiber optic,77.36,1856.64,3.0,Credit card,2023-10-11,,No
+C0094,Female,0,7,Two year,DSL,59.07,413.49,2.0,Bank transfer,2025-03-04,,No
+C1908,Male,0,7,Month-to-month,Fiber optic,65.47,458.29,5.0,Credit card,2025-03-04,,No
+C0925,Male,0,10,Two year,DSL,35.96,359.60,3.0,Mailed check,2024-12-04,,No
+C2048,Male,0,43,One year,Fiber optic,80.35,3455.05,2.0,Electronic check,2022-03-20,,No
+C1036,Male,0,24,Month-to-month,DSL,38.58,925.92,3.0,Mailed check,2023-10-11,,No
+C1401,Female,0,23,Two year,Fiber optic,72.07,1657.61,1.0,Electronic check,2023-11-10,,No
+C0244,Female,0,27,Month-to-month,No,35.08,947.16,1.0,Mailed check,2023-07-13,,No
+C1501,Male,0,7,Month-to-month,DSL,45.06,315.42,4.0,Electronic check,2025-03-04,,No
+C1112,Female,0,36,One year,DSL,41.4,1490.40,1.0,Bank transfer,2022-10-16,,No
+C0215,Male,0,12,Month-to-month,Fiber optic,83.43,1001.16,1.0,Electronic check,2024-10-05,Competitor offer,Yes
+C1469,Female,0,32,Two year,Fiber optic,74.93,2397.76,1.0,Credit card,2023-02-13,,No
+C1198,Female,0,4,,Fiber optic,70.95,283.80,0.0,Mailed check,2025-06-02,Price,Yes
+C0999,Male,0,25,Two year,Fiber optic,75.42,1885.50,2.0,Bank transfer,2023-09-11,,No
+C0854,Female,0,28,Month-to-month,Fiber optic,82.65,2314.20,0.0,Credit card,2023-06-13,,No
+C0426,Male,0,72,Month-to-month,Fiber optic,71.67,5160.24,0.0,Bank transfer,2019-11-01,,No
+C2088,Male,0,72,Two year,Fiber optic,68.94,4963.68,2.0,Bank transfer,2019-11-01,,No
+C1143,Female,0,45,Month-to-month,DSL,49.12,2210.40,2.0,Electronic check,2022-01-19,Price,Yes
+C1144,Male,0,62,Month-to-month,DSL,50.1,3106.20,0.0,Credit card,2020-08-27,,No
+C1700,Female,0,26,Month-to-month,Fiber optic,79.78,2074.28,3.0,Bank transfer,2023-08-12,,No
+C0227,Female,1,53,Month-to-month,DSL,42.06,2229.18,0.0,Electronic check,2021-05-24,,No
+C1980,Female,0,56,One year,Fiber optic,69.9,3914.40,2.0,Bank transfer,2021-02-23,,No
+C0001,Female,0,32,One year,No,38.32,1226.24,1.0,Mailed check,2023-02-13,,No
+C1419,Female,1,40,Month-to-month,No,21.98,879.20,1.0,Bank transfer,2022-06-18,,No
+C0402,Male,0,4,One year,Fiber optic,69.82,279.28,0.0,Mailed check,2025-06-02,Poor service,Yes
+C1429,Male,0,47,One year,DSL,48.6,2284.20,1.0,Credit card,2021-11-20,,No
+C1104,Female,0,72,Month-to-month,Fiber optic,74.06,5332.32,1.0,Bank transfer,2019-11-01,,No
+C0085,Male,1,15,Month-to-month,Fiber optic,88.31,1324.65,1.0,Bank transfer,2024-07-07,Price,Yes
+C0163,Female,0,44,One year,DSL,57.59,2533.96,4.0,Bank transfer,2022-02-18,,No
+C0115,Male,0,12,Month-to-month,Fiber optic,61.8,741.60,1.0,Credit card,2024-10-05,Price,Yes
+C0671,Male,0,22,Month-to-month,Fiber optic,96.43,2121.46,0.0,Mailed check,2023-12-10,,No
+C1175,Female,1,19,Month-to-month,No,35.69,678.11,2.0,Electronic check,2024-03-09,Price,Yes
+C2148,Female,0,14,Two year,Fiber optic,80.35,1124.90,3.0,Mailed check,2024-08-06,,No
+C2169,Male,0,19,One year,DSL,56.11,1066.09,2.0,Credit card,2024-03-09,,No
+C1586,Female,0,22,One year,Fiber optic,70.78,1557.16,1.0,Bank transfer,2023-12-10,,No
+C1393,Female,0,7,One year,Fiber optic,69.21,484.47,0.0,Bank transfer,2025-03-04,,No
+C1568,Male,0,38,Month-to-month,DSL,42.53,1616.14,1.0,Mailed check,2022-08-17,,No
+C0890,Male,0,56,month-to-month ,No,15.0,840.00,1.0,Bank transfer,2021-02-23,,No
+C1502,Female,0,31,Month-to-month,DSL,37.46,1161.26,,Bank transfer,2023-03-15,,No
+C1661,Male,0,29,Two year,Fiber optic,70.53,2045.37,0.0,Credit card,2023-05-14,,No
+C1557,Female,0,72,Month-to-month,Fiber optic,69.09,4974.48,1.0,Mailed check,2019-11-01,Competitor offer,Yes
+C0626,Male,1,6,Month-to-month,Fiber optic,68.86,413.16,2.0,Electronic check,2025-04-03,Price,Yes
+C2051,Female,1,50,Two year,Fiber optic,80.51,4025.50,4.0,Credit card,2021-08-22,,No
+C1537,Male,1,39,Month-to-month,No,36.0,1404.00,0.0,Electronic check,2022-07-18,,No
+C2179,Male,0,36,One year,Fiber optic,68.81,2477.16,3.0,Electronic check,2022-10-16,,No
+C1097,Male,0,12,One year,Fiber optic,74.9,898.80,0.0,Bank transfer,2024-10-05,,No
+C0953,Male,0,51,Month-to-month,Fiber optic,98.19,5007.69,2.0,Electronic check,2021-07-23,Competitor offer,Yes
+C0808,Male,1,54,One year,No,21.59,1165.86,1.0,Bank transfer,2021-04-24,,No
+C0259,Male,0,28,Month-to-month,DSL,40.22,1126.16,1.0,Electronic check,2023-06-13,,No
+C0625,Female,0,4,Month-to-month,Fiber optic,73.76,295.04,2.0,Electronic check,2025-06-02,Competitor offer,Yes
+C0827,Male,0,24,One year,DSL,31.82,763.68,1.0,Electronic check,2023-10-11,,No
+C0235,Male,0,10,Month-to-month,DSL,31.63,316.30,3.0,Bank transfer,2024-12-04,,No
+C0136,Female,0,27,Month-to-month,Fiber optic,65.82,1777.14,0.0,Electronic check,2023-07-13,,No
+C0617,Male,0,10,Two year,DSL,37.97,379.70,2.0,Electronic check,2024-12-04,,No
+C1541,Female,0,28,Two year,Fiber optic,79.53,2226.84,2.0,Mailed check,2023-06-13,,No
+C1006,Male,0,1,One year,Fiber optic,73.73,73.73,1.0,Electronic check,2025-08-31,,No
+C0837,Female,1,17,Month-to-month,DSL,43.87,745.79,1.0,Mailed check,2024-05-08,Moved away,Yes
+C0843,Male,0,17,Month-to-month,DSL,45.04,765.68,1.0,Electronic check,2024-05-08,,No
+C0960,Male,0,70,One year,Fiber optic,73.66,5156.20,3.0,Bank transfer,2019-12-31,,No
+C1827,Female,1,39,Month-to-month,Fiber optic,80.84,3152.76,0.0,Mailed check,2022-07-18,,No
+C2117,Female,0,67,Month-to-month,No,26.32,1763.44,1.0,Electronic check,2020-03-30,,No
+C0593,Male,0,40,Month-to-month,Fiber optic,73.07,2922.80,0.0,Mailed check,2022-06-18,,No
+C1315,Male,1,13,Month-to-month,No,15.0,195.00,0.0,Mailed check,2024-09-05,Poor service,Yes
+C1526,Female,0,5,Month-to-month,DSL,45.24,226.20,1.0,Electronic check,2025-05-03,,No
+C1563,Female,0,12,,Fiber optic,71.68,860.16,1.0,Mailed check,2024-10-05,Price,Yes
+C1292,Female,0,22,Two year,DSL,48.2,1060.40,0.0,Credit card,2023-12-10,,No
+C1753,Male,0,6,Month-to-month,No,22.47,134.82,2.0,Bank transfer,2025-04-03,,No
+C1606,Male,0,38,month-to-month ,Fiber optic,85.44,3246.72,3.0,Bank transfer,2022-08-17,,No
+C0344,Female,0,34,One year,Fiber optic,69.68,2369.12,3.0,Mailed check,2022-12-15,,No
+C2092,Male,0,32,Month-to-month,Fiber optic,73.85,2363.20,2.0,Bank transfer,2023-02-13,,No
+C1916,Male,1,9,month-to-month ,Fiber optic,66.93,602.37,2.0,Electronic check,2025-01-03,Price,Yes
+C0294,Male,0,20,One year,Fiber optic,86.86,1737.20,1.0,Mailed check,2024-02-08,,No
+C0365,Female,0,24,One year,Fiber optic,77.75,1866.00,1.0,Credit card,2023-10-11,,No
+C0179,Female,0,44,Month-to-month,No,15.0,660.00,1.0,Credit card,2022-02-18,,No
+C0660,Female,0,34,One year,DSL,51.95,1766.30,0.0,Electronic check,2022-12-15,,No
+C0997,Female,0,40,Month-to-month,DSL,44.27,1770.80,0.0,Electronic check,2022-06-18,,No
+C0015,Male,0,17,Month-to-month,DSL,38.05,646.85,3.0,Mailed check,2024-05-08,,No
+C1711,Male,0,53,One year,Fiber optic,75.01,3975.53,1.0,Mailed check,2021-05-24,,No
+C1111,Female,0,7,Month-to-month,No,26.76,187.32,2.0,Mailed check,2025-03-04,,No
+C1395,Male,0,17,One year,No,15.0,255.00,1.0,Electronic check,2024-05-08,,No
+C0166,Male,0,42,One year,DSL,43.72,1836.24,1.0,Credit card,2022-04-19,,No
+C2163,Male,0,22,Two year,Fiber optic,67.65,1488.30,1.0,Bank transfer,2023-12-10,,No
+C1360,Female,0,4,Month-to-month,DSL,32.59,130.36,0.0,Electronic check,2025-06-02,,No
+C0060,Male,0,11,Two year,No,19.48,214.28,0.0,Mailed check,2024-11-04,,No
+C0710,Male,1,26,One year,No,15.0,390.00,3.0,Electronic check,2023-08-12,,No
+C2108,Male,0,10,One year,Fiber optic,85.72,857.20,1.0,Bank transfer,2024-12-04,Moved away,Yes
+C0677,Male,0,38,Month-to-month,No,15.0,570.00,2.0,Mailed check,2022-08-17,,No
+C1379,Male,1,15,Month-to-month,Fiber optic,70.48,1057.20,2.0,Electronic check,2024-07-07,,No
+C0781,Male,0,22,Month-to-month,Fiber optic,68.96,1517.12,2.0,Mailed check,2023-12-10,,No
+C0425,Female,0,72,Month-to-month,No,24.77,1783.44,0.0,Mailed check,2019-11-01,,No
+C0293,Female,0,21,One year,DSL,50.24,1055.04,0.0,Electronic check,2024-01-09,,No
+C1066,Male,0,19,One year,Fiber optic,76.86,1460.34,2.0,Mailed check,2024-03-09,,No
+C2104,Female,0,57,One year,Fiber optic,79.16,4512.12,2.0,Bank transfer,2021-01-24,,No
+C0330,Female,1,72,Month-to-month,Fiber optic,64.63,4653.36,1.0,Bank transfer,2019-11-01,,No
+C1639,Male,0,49,Month-to-month,DSL,57.98,2841.02,2.0,Credit card,2021-09-21,,No
+C0430,Male,1,19,One year,DSL,45.77,869.63,2.0,Electronic check,2024-03-09,,No
+C1013,Female,1,40,One year,No,20.33,813.20,3.0,Credit card,2022-06-18,,No
+C0080,Male,0,11,Two year,Fiber optic,81.14,892.54,0.0,Bank transfer,2024-11-04,Price,Yes
+C1718,Female,0,22,Two year,Fiber optic,67.33,1481.26,0.0,Electronic check,2023-12-10,Poor service,Yes
+C1053,Male,0,13,Month-to-month,Fiber optic,,1029.21,0.0,Mailed check,2024-09-05,,No
+C0938,Male,0,30,Month-to-month,Fiber optic,72.3,2169.00,1.0,Mailed check,2023-04-14,,No
+C1732,Female,0,42,Month-to-month,Fiber optic,77.16,3240.72,1.0,Bank transfer,2022-04-19,,No
+C0835,Female,1,14,Two year,DSL,49.71,695.94,2.0,Bank transfer,2024-08-06,,No
+C0750,Female,0,32,One year,No,25.23,807.36,2.0,Credit card,2023-02-13,,No
+C0891,Female,0,5,Month-to-month,DSL,50.31,251.55,0.0,Credit card,2025-05-03,,No
+C0255,Male,1,14,Two year,DSL,58.17,814.38,3.0,Mailed check,2024-08-06,,No
+C1185,Female,0,12,Month-to-month,No,15.0,180.00,2.0,Credit card,2024-10-05,,No
+C1483,Male,0,62,Month-to-month,Fiber optic,55.69,3452.78,2.0,Electronic check,2020-08-27,,No
+C1847,Male,0,35,Month-to-month,DSL,58.94,2062.90,2.0,Mailed check,2022-11-15,Price,Yes
+C1408,Male,0,27,Month-to-month,DSL,54.86,1481.22,3.0,Credit card,2023-07-13,Poor service,Yes
+C1338,Male,0,12,One year,Fiber optic,68.52,822.24,1.0,Bank transfer,2024-10-05,,No
+C1109,Female,0,12,Month-to-month,Fiber optic,71.9,862.80,3.0,Electronic check,2024-10-05,,No
+C1599,Male,0,4,Month-to-month,No,23.21,92.84,0.0,Electronic check,2025-06-02,,No
+C2166,Male,0,45,Month-to-month,DSL,40.7,1831.50,2.0,Credit card,2022-01-19,,No
+C0137,Female,1,14,Two year,Fiber optic,82.54,1155.56,0.0,Credit card,2024-08-06,,No
+C1136,Male,1,55,One year,Fiber optic,61.77,3397.35,0.0,Credit card,2021-03-25,,No
+C1219,Female,0,14,Two year,DSL,33.36,467.04,2.0,Credit card,2024-08-06,,No
+C0853,Female,1,24,One year,DSL,41.2,988.80,0.0,Mailed check,2023-10-11,,No
+C1203,Male,0,11,One year,DSL,49.55,545.05,2.0,Electronic check,2024-11-04,,No
+C1580,Male,1,7,One year,No,25.3,177.10,2.0,Electronic check,2025-03-04,,No
+C0724,Female,0,16,Two year,Fiber optic,85.45,1367.20,2.0,Bank transfer,2024-06-07,,No
+C0860,Female,1,17,Two year,Fiber optic,66.65,1133.05,0.0,Electronic check,2024-05-08,,No
+C0970,Male,0,11,Month-to-month,Fiber optic,79.63,875.93,1.0,Bank transfer,2024-11-04,Price,Yes
+C0497,Male,0,20,Month-to-month,DSL,55.31,1106.20,3.0,Mailed check,2024-02-08,,No
+C0951,Male,0,51,Month-to-month,No,15.0,765.00,0.0,Bank transfer,2021-07-23,,No
+C0806,Male,0,27,One year,No,19.37,522.99,3.0,Credit card,2023-07-13,,No
+C1830,Female,0,18,month-to-month ,No,15.0,270.00,1.0,Mailed check,2024-04-08,,No
+C0130,Female,0,35,Month-to-month,DSL,54.87,1920.45,0.0,Mailed check,2022-11-15,Moved away,Yes
+C1740,Female,0,40,Month-to-month,Fiber optic,78.67,3146.80,3.0,Mailed check,2022-06-18,,No
+C0338,Female,1,5,Month-to-month,No,19.04,95.20,1.0,Mailed check,2025-05-03,Competitor offer,Yes
+C0731,Female,1,35,One year,Fiber optic,72.7,2544.50,0.0,Credit card,2022-11-15,,No
+C0609,Female,1,7,Month-to-month,DSL,46.25,323.75,1.0,Mailed check,2025-03-04,,No
+C1149,Male,1,54,One year,No,15.0,810.00,3.0,Mailed check,2021-04-24,,No
+C0196,Male,0,37,Month-to-month,DSL,49.56,1833.72,4.0,Credit card,2022-09-16,,No
+C1251,Female,0,24,Two year,Fiber optic,83.67,2008.08,0.0,Electronic check,2023-10-11,,No
+C1714,Male,0,6,One year,Fiber optic,60.43,362.58,1.0,Credit card,2025-04-03,,No
+C1293,Male,0,8,One year,No,25.96,207.68,2.0,Credit card,2025-02-02,,No
+C1210,Male,0,19,Month-to-month,Fiber optic,62.7,1191.30,4.0,Electronic check,2024-03-09,Poor service,Yes
+C0910,Male,0,27,Month-to-month,Fiber optic,80.86,2183.22,3.0,Bank transfer,2023-07-13,Moved away,Yes
+C0585,Female,0,72,Month-to-month,DSL,45.34,3264.48,1.0,Mailed check,2019-11-01,,No
+C1921,Male,0,32,Month-to-month,DSL,55.03,1760.96,2.0,Electronic check,2023-02-13,,No
+C0104,Male,1,12,,No,26.09,313.08,3.0,Mailed check,2024-10-05,,No
+C1618,Male,1,20,Month-to-month,DSL,44.34,886.80,0.0,Bank transfer,2024-02-08,,No
+C2143,Female,0,32,Month-to-month,DSL,54.51,1744.32,0.0,Mailed check,2023-02-13,,No
+C0988,Female,0,38,Month-to-month,No,15.0,570.00,0.0,Bank transfer,2022-08-17,,No
+C1811,Female,0,6,Two year,DSL,41.74,250.44,0.0,Mailed check,2025-04-03,,No
+C0720,Female,0,33,Two year,Fiber optic,74.2,2448.60,3.0,Bank transfer,2023-01-14,,No
+C0885,Female,0,32,One year,Fiber optic,80.85,2587.20,,Mailed check,2023-02-13,,No
+C0777,Male,0,9,Two year,No,34.81,313.29,1.0,Electronic check,2025-01-03,,No
+C1570,Male,0,33,Month-to-month,DSL,49.49,1633.17,3.0,Electronic check,2023-01-14,,No
+C0850,Female,0,31,Two year,Fiber optic,82.38,2553.78,,Electronic check,2023-03-15,,No
+C0895,Male,1,20,Two year,Fiber optic,90.56,1811.20,2.0,Bank transfer,2024-02-08,,No
+C0228,Female,1,23,Two year,Fiber optic,71.66,1648.18,0.0,Bank transfer,2023-11-10,,No
+C0435,Male,0,25,Month-to-month,No,21.61,540.25,0.0,Electronic check,2023-09-11,,No
+C1326,Male,0,33,Two year,Fiber optic,83.43,2753.19,1.0,Mailed check,2023-01-14,,No
+C1879,Male,0,33,One year,DSL,49.81,1643.73,1.0,Credit card,2023-01-14,,No
+C1300,Female,0,30,One year,Fiber optic,73.05,2191.50,2.0,Bank transfer,2023-04-14,,No
+C0127,Female,0,19,Two year,DSL,25.58,486.02,0.0,Credit card,2024-03-09,,No
+C0406,Female,1,33,Month-to-month,Fiber optic,70.54,2327.82,0.0,Electronic check,2023-01-14,,No
+C0776,Male,0,28,One year,Fiber optic,73.01,2044.28,1.0,Mailed check,2023-06-13,,No
+C0822,Female,0,37,One year,Fiber optic,75.01,2775.37,0.0,Credit card,2022-09-16,,No
+C0712,Female,0,63,Month-to-month,No,16.69,1051.47,2.0,Bank transfer,2020-07-28,,No
+C1790,Female,0,44,One year,DSL,40.63,1787.72,4.0,Mailed check,2022-02-18,,No
+C1708,Female,1,21,One year,Fiber optic,79.97,1679.37,2.0,Electronic check,2024-01-09,,No
+C1774,Female,0,42,Month-to-month,Fiber optic,79.7,3347.40,2.0,Bank transfer,2022-04-19,,No
+C0457,Female,0,27,One year,DSL,54.53,1472.31,1.0,Electronic check,2023-07-13,,No
+C1061,Female,0,32,Month-to-month,Fiber optic,73.31,2345.92,,Bank transfer,2023-02-13,,No
+C1164,Male,0,25,Two year,DSL,,1219.75,2.0,Electronic check,2023-09-11,,No
+C0304,Male,0,37,One year,DSL,54.21,2005.77,5.0,Electronic check,2022-09-16,,No
+C0268,Female,0,19,Month-to-month,Fiber optic,67.03,1273.57,1.0,Credit card,2024-03-09,Moved away,Yes
+C1859,Female,1,14,Two year,Fiber optic,75.9,1062.60,0.0,Mailed check,2024-08-06,,No
+C1558,Male,0,72,month-to-month ,No,15.0,1080.00,1.0,Bank transfer,2019-11-01,,No
+C0546,Female,0,40,Month-to-month,Fiber optic,58.77,2350.80,3.0,Mailed check,2022-06-18,,No
+C0213,Male,0,27,One year,Fiber optic,72.37,1953.99,1.0,Electronic check,2023-07-13,,No
+C0897,Female,0,18,Two year,No,21.83,392.94,3.0,Electronic check,2024-04-08,,No
+C1493,Female,0,42,month-to-month ,DSL,47.9,2011.80,2.0,Mailed check,2022-04-19,,No
+C1223,Female,0,32,One year,No,15.0,480.00,2.0,Bank transfer,2023-02-13,,No
+C1942,Female,0,8,One year,DSL,52.65,421.20,4.0,Credit card,2025-02-02,,No
+C1892,Female,1,34,Month-to-month,Fiber optic,85.72,2914.48,2.0,Bank transfer,2022-12-15,,No
+C1697,Male,0,10,Month-to-month,Fiber optic,72.39,723.90,1.0,Electronic check,2024-12-04,,No
+C0917,Male,0,3,Two year,DSL,40.88,122.64,0.0,Electronic check,2025-07-02,Price,Yes
+C1552,Female,1,33,Month-to-month,Fiber optic,70.74,2334.42,3.0,Mailed check,2023-01-14,Poor service,Yes
+C0676,Female,0,24,Month-to-month,DSL,65.55,1573.20,2.0,Bank transfer,2023-10-11,,No
+C1290,Male,0,30,Month-to-month,Fiber optic,81.93,2457.90,0.0,Electronic check,2023-04-14,Price,Yes
+C0815,Male,0,22,Month-to-month,Fiber optic,87.88,1933.36,2.0,Electronic check,2023-12-10,,No
+C1266,Male,0,19,One year,DSL,51.36,975.84,,Credit card,2024-03-09,,No
+C0343,Male,0,72,One year,DSL,53.41,3845.52,2.0,Credit card,2019-11-01,,No
+C0550,Male,1,36,One year,Fiber optic,74.41,2678.76,1.0,Mailed check,2022-10-16,,No
+C1411,Male,0,10,One year,DSL,44.34,443.40,0.0,Mailed check,2024-12-04,,No
+C1215,Male,0,50,One year,Fiber optic,76.45,3822.50,3.0,Electronic check,2021-08-22,,No
+C0967,Female,0,72,Two year,DSL,28.65,2062.80,1.0,Mailed check,2019-11-01,,No
+C1231,Female,0,62,Month-to-month,DSL,53.34,3307.08,1.0,Credit card,2020-08-27,,No
+C0296,Female,0,9,Month-to-month,Fiber optic,71.76,645.84,1.0,Bank transfer,2025-01-03,Poor service,Yes
+C0696,Female,0,65,Month-to-month,DSL,43.43,2822.95,3.0,Credit card,2020-05-29,,No
+C1453,Male,0,20,Two year,Fiber optic,68.81,1376.20,2.0,Mailed check,2024-02-08,,No
+C0074,Female,0,52,One year,Fiber optic,76.33,3969.16,3.0,Credit card,2021-06-23,,No
+C0606,Female,0,32,Month-to-month,No,25.65,820.80,2.0,Bank transfer,2023-02-13,,No
+C0105,Female,0,47,One year,Fiber optic,65.91,3097.77,1.0,Credit card,2021-11-20,,No
+C0646,Female,0,45,month-to-month ,DSL,51.07,2298.15,,Credit card,2022-01-19,,No
+C1405,Male,0,11,Month-to-month,DSL,34.27,376.97,2.0,Bank transfer,2024-11-04,,No
+C0495,Male,0,33,One year,Fiber optic,91.75,3027.75,4.0,Electronic check,2023-01-14,,No
+C1041,Male,0,46,Month-to-month,DSL,20.34,935.64,1.0,Mailed check,2021-12-20,,No
+C0440,Male,1,42,One year,DSL,39.13,1643.46,3.0,Mailed check,2022-04-19,,No
+C1020,Female,1,27,month-to-month ,No,34.51,931.77,3.0,Bank transfer,2023-07-13,,No
+C0092,Male,0,35,Two year,No,23.38,818.30,1.0,Mailed check,2022-11-15,,No
+C1113,Male,0,6,One year,DSL,43.47,260.82,2.0,Bank transfer,2025-04-03,Poor service,Yes
+C0823,Female,0,21,One year,DSL,39.94,838.74,2.0,Mailed check,2024-01-09,,No
+C0909,Male,0,22,Two year,Fiber optic,,1979.12,1.0,Electronic check,2023-12-10,,No
+C1475,Female,0,28,Month-to-month,DSL,49.22,1378.16,2.0,Mailed check,2023-06-13,,No
+C1742,Female,0,22,Month-to-month,No,28.32,623.04,1.0,Bank transfer,2023-12-10,,No
+C0103,Female,1,13,Month-to-month,DSL,44.2,574.60,5.0,Bank transfer,2024-09-05,Competitor offer,Yes
+C0239,Male,0,21,Month-to-month,Fiber optic,64.72,1359.12,0.0,Credit card,2024-01-09,,No
+C1463,Female,0,43,Two year,DSL,47.66,2049.38,3.0,Electronic check,2022-03-20,Price,Yes
+C0943,Female,0,35,Two year,No,15.82,553.70,3.0,Electronic check,2022-11-15,,No
+C1271,Male,0,11,Month-to-month,Fiber optic,60.3,663.30,3.0,Mailed check,2024-11-04,Moved away,Yes
+C0939,Female,0,37,Month-to-month,Fiber optic,84.92,3142.04,1.0,Bank transfer,2022-09-16,Competitor offer,Yes
+C1425,Female,0,4,Month-to-month,Fiber optic,70.23,280.92,1.0,Mailed check,2025-06-02,Moved away,Yes
+C1182,Female,0,54,One year,DSL,53.61,2894.94,5.0,Mailed check,2021-04-24,,No
+C1504,Male,1,33,Month-to-month,Fiber optic,72.38,2388.54,0.0,Electronic check,2023-01-14,,No
+C1863,Male,0,59,Month-to-month,No,32.28,1904.52,1.0,Bank transfer,2020-11-25,,No
+C1670,Male,0,36,Two year,Fiber optic,82.29,2962.44,1.0,Electronic check,2022-10-16,,No
+C0006,Male,0,27,Month-to-month,No,30.49,823.23,3.0,Bank transfer,2023-07-13,,No
+C0248,Male,1,39,Month-to-month,DSL,47.88,1867.32,1.0,Credit card,2022-07-18,,No
+C1896,Male,0,24,Month-to-month,DSL,35.04,840.96,1.0,Bank transfer,2023-10-11,,No
+C0966,Female,0,12,Month-to-month,Fiber optic,77.58,930.96,0.0,Credit card,2024-10-05,,No
+C0019,Male,0,43,One year,Fiber optic,79.43,3415.49,0.0,Bank transfer,2022-03-20,,No
+C1431,Male,0,32,Month-to-month,Fiber optic,83.16,2661.12,0.0,Electronic check,2023-02-13,,No
+C0122,Female,0,12,,Fiber optic,70.4,844.80,2.0,Bank transfer,2024-10-05,,No
+C1971,Male,1,6,Two year,DSL,40.1,240.60,1.0,Bank transfer,2025-04-03,,No
+C0662,Female,0,16,One year,DSL,47.19,755.04,0.0,Credit card,2024-06-07,,No
+C2090,Female,1,47,Month-to-month,No,21.92,1030.24,1.0,Credit card,2021-11-20,,No
+C0275,Male,1,21,Two year,No,27.17,570.57,0.0,Electronic check,2024-01-09,,No
+C0434,Female,1,11,Month-to-month,Fiber optic,78.77,866.47,0.0,Credit card,2024-11-04,,No
+C0812,Male,0,25,Month-to-month,Fiber optic,66.78,1669.50,2.0,Bank transfer,2023-09-11,Price,Yes
+C1301,Female,0,23,One year,Fiber optic,78.34,1801.82,4.0,Mailed check,2023-11-10,,No
+C1336,Male,0,48,Month-to-month,DSL,38.36,1841.28,1.0,Electronic check,2021-10-21,,No
+C2157,Female,0,26,Two year,DSL,57.65,1498.90,3.0,Bank transfer,2023-08-12,,No
+C0261,Male,0,41,Month-to-month,DSL,,1908.55,2.0,Credit card,2022-05-19,,No
+C1805,Female,1,23,One year,Fiber optic,80.36,1848.28,3.0,Bank transfer,2023-11-10,,No
+C1571,Male,0,15,One year,Fiber optic,81.56,1223.40,1.0,Credit card,2024-07-07,,No
+C0182,Female,1,23,Month-to-month,Fiber optic,63.59,1462.57,0.0,Credit card,2023-11-10,,No
+C0185,Male,1,65,One year,Fiber optic,76.52,4973.80,0.0,Credit card,2020-05-29,,No
+C0407,Male,1,59,Month-to-month,DSL,44.74,2639.66,0.0,Mailed check,2020-11-25,,No
+C1744,Male,0,37,Month-to-month,DSL,65.83,2435.71,0.0,Electronic check,2022-09-16,,No
+C1631,Female,0,50,One year,DSL,30.37,1518.50,3.0,Mailed check,2021-08-22,,No
+C1717,Male,0,30,Two year,Fiber optic,69.94,2098.20,0.0,Mailed check,2023-04-14,,No
+C0521,Male,0,44,Month-to-month,Fiber optic,79.91,3516.04,1.0,Mailed check,2022-02-18,,No
+C2017,Male,0,15,Month-to-month,Fiber optic,63.28,949.20,0.0,Credit card,2024-07-07,,No
+C1659,Male,0,44,One year,Fiber optic,64.14,2822.16,2.0,Bank transfer,2022-02-18,,No
+C1613,Male,0,29,Month-to-month,Fiber optic,81.7,2369.30,2.0,Electronic check,2023-05-14,,No
+C1418,Male,0,12,One year,DSL,45.96,551.52,3.0,Electronic check,2024-10-05,Price,Yes
+C0608,Female,0,14,Month-to-month,Fiber optic,60.1,841.40,2.0,Electronic check,2024-08-06,,No
+C0231,Female,1,52,Month-to-month,Fiber optic,82.63,4296.76,4.0,Bank transfer,2021-06-23,,No
+C0332,Female,0,39,Two year,DSL,37.48,1461.72,,Mailed check,2022-07-18,,No
+C1441,Male,0,26,Month-to-month,No,15.0,390.00,2.0,Bank transfer,2023-08-12,,No
+C1928,Male,0,63,One year,Fiber optic,75.51,4757.13,3.0,Mailed check,2020-07-28,,No
+C1092,Female,0,52,Month-to-month,Fiber optic,61.44,3194.88,2.0,Bank transfer,2021-06-23,Price,Yes
+C1102,Female,1,10,Month-to-month,Fiber optic,68.24,682.40,1.0,Bank transfer,2024-12-04,,No
+C1130,Male,0,53,One year,Fiber optic,77.79,4122.87,3.0,Bank transfer,2021-05-24,,No
+C0462,Male,0,61,Two year,DSL,53.39,3256.79,3.0,Electronic check,2020-09-26,,No
+C0959,Male,0,59,Month-to-month,Fiber optic,85.96,5071.64,3.0,Credit card,2020-11-25,,No
+C1663,Female,0,35,Month-to-month,Fiber optic,90.18,3156.30,2.0,Mailed check,2022-11-15,,No
+C0560,Male,0,19,Month-to-month,DSL,34.85,662.15,2.0,Electronic check,2024-03-09,,No
+C2091,Male,0,20,Two year,Fiber optic,70.55,1411.00,2.0,Bank transfer,2024-02-08,,No
+C1520,Female,0,26,Month-to-month,DSL,41.3,1073.80,2.0,Electronic check,2023-08-12,Competitor offer,Yes
+C2182,Male,0,5,Two year,Fiber optic,68.6,343.00,1.0,Mailed check,2025-05-03,,No
+C2033,Male,0,38,Month-to-month,DSL,35.01,1330.38,0.0,Bank transfer,2022-08-17,,No
+C1958,Female,0,57,One year,DSL,52.71,3004.47,4.0,Electronic check,2021-01-24,,No
+C2112,Female,0,15,Two year,DSL,37.61,564.15,0.0,Credit card,2024-07-07,,No
+C0070,Male,1,34,Month-to-month,DSL,32.47,1103.98,1.0,Mailed check,2022-12-15,,No
+C1573,Female,0,41,Two year,DSL,42.91,1759.31,3.0,Bank transfer,2022-05-19,,No
+C0809,Female,0,69,Two year,DSL,34.12,2354.28,1.0,Bank transfer,2020-01-30,,No
+C0012,Male,1,18,Month-to-month,Fiber optic,77.25,1390.50,1.0,Electronic check,2024-04-08,,No
+C2026,Male,0,53,Month-to-month,DSL,36.25,1921.25,4.0,Bank transfer,2021-05-24,,No
+C0918,Female,0,10,Month-to-month,Fiber optic,66.1,661.00,2.0,Bank transfer,2024-12-04,Competitor offer,Yes
+C1452,Female,0,31,Month-to-month,Fiber optic,71.42,2214.02,1.0,Electronic check,2023-03-15,,No
+C0177,Female,0,65,Month-to-month,Fiber optic,85.4,5551.00,1.0,Mailed check,2020-05-29,,No
+C0995,Male,1,54,Month-to-month,No,26.72,1442.88,1.0,Mailed check,2021-04-24,,No
+C1256,Male,0,12,One year,DSL,43.96,527.52,2.0,Electronic check,2024-10-05,,No
+C1665,Female,0,1,Month-to-month,DSL,39.61,39.61,1.0,Credit card,2025-08-31,Price,Yes
+C0762,Male,0,32,Month-to-month,No,19.66,629.12,0.0,Credit card,2023-02-13,,No
+C1791,Female,0,65,Month-to-month,Fiber optic,78.96,5132.40,2.0,Bank transfer,2020-05-29,,No
+C0157,Female,0,38,Month-to-month,Fiber optic,64.2,2439.60,2.0,Electronic check,2022-08-17,Price,Yes
+C1461,Female,0,35,Month-to-month,Fiber optic,74.18,2596.30,1.0,Credit card,2022-11-15,,No
+C2047,Male,1,11,Month-to-month,Fiber optic,82.36,905.96,0.0,Mailed check,2024-11-04,Poor service,Yes
+C1851,Male,0,62,One year,Fiber optic,69.23,4292.26,4.0,Mailed check,2020-08-27,,No
+C2006,Male,0,27,Month-to-month,DSL,46.52,1256.04,1.0,Credit card,2023-07-13,,No
+C1186,Female,0,18,Month-to-month,No,19.53,351.54,1.0,Credit card,2024-04-08,,No
+C1007,Female,0,18,Month-to-month,Fiber optic,84.84,1527.12,0.0,Mailed check,2024-04-08,,No
+C0561,Male,0,11,Month-to-month,Fiber optic,64.2,706.20,2.0,Mailed check,2024-11-04,,No
+C0911,Male,0,34,Month-to-month,DSL,58.48,1988.32,2.0,Electronic check,2022-12-15,,No
+C1312,Male,0,17,Month-to-month,Fiber optic,79.41,1349.97,2.0,Credit card,2024-05-08,,No
+C2050,Male,0,22,Two year,DSL,50.14,1103.08,2.0,Credit card,2023-12-10,,No
+C0270,Female,1,6,One year,Fiber optic,80.89,485.34,4.0,Credit card,2025-04-03,Moved away,Yes
+C1994,Male,0,66,Month-to-month,Fiber optic,79.69,5259.54,1.0,Credit card,2020-04-29,,No
+C0266,Male,0,65,Month-to-month,No,15.0,975.00,1.0,Mailed check,2020-05-29,,No
+C0915,Male,1,26,Two year,Fiber optic,74.97,1949.22,1.0,Credit card,2023-08-12,,No
+C1734,Male,1,9,One year,No,18.07,162.63,1.0,Mailed check,2025-01-03,,No
+C0874,Male,0,40,Month-to-month,Fiber optic,71.74,2869.60,1.0,Bank transfer,2022-06-18,,No
+C2094,Female,0,27,Month-to-month,Fiber optic,91.96,2482.92,1.0,Credit card,2023-07-13,Moved away,Yes
+C0476,Female,0,33,Month-to-month,Fiber optic,63.86,2107.38,0.0,Mailed check,2023-01-14,,No
+C1653,Female,0,25,Two year,DSL,40.12,1003.00,2.0,Mailed check,2023-09-11,,No
+C1961,Female,0,14,Month-to-month,Fiber optic,90.89,1272.46,2.0,Bank transfer,2024-08-06,,No
+C0046,Male,0,18,Month-to-month,Fiber optic,78.48,1412.64,1.0,Electronic check,2024-04-08,,No
+C0162,Female,0,49,Month-to-month,DSL,,1807.12,2.0,Mailed check,2021-09-21,,No
+C0289,Female,0,7,Month-to-month,DSL,31.52,220.64,1.0,Mailed check,2025-03-04,,No
+C1949,Male,0,7,Month-to-month,Fiber optic,83.83,586.81,0.0,Electronic check,2025-03-04,Competitor offer,Yes
+C0576,Male,0,51,Month-to-month,Fiber optic,74.97,3823.47,1.0,Bank transfer,2021-07-23,,No
+C0851,Male,0,23,Month-to-month,DSL,29.26,672.98,1.0,Bank transfer,2023-11-10,Poor service,Yes
+C0912,Female,0,27,Two year,No,,576.45,1.0,Electronic check,2023-07-13,,No
+C1255,Female,0,22,Month-to-month,Fiber optic,68.94,1516.68,0.0,Electronic check,2023-12-10,,No
+C1834,Female,0,24,Month-to-month,DSL,42.39,1017.36,1.0,Electronic check,2023-10-11,Price,Yes
+C1723,Male,0,63,Month-to-month,DSL,34.7,2186.10,1.0,Credit card,2020-07-28,,No
+C1736,Male,0,64,Two year,Fiber optic,82.4,5273.60,1.0,Credit card,2020-06-28,,No
+C0933,Male,0,72,Month-to-month,Fiber optic,80.67,5808.24,1.0,Credit card,2019-11-01,Moved away,Yes
+C1101,Male,0,27,Month-to-month,No,15.0,405.00,1.0,Credit card,2023-07-13,,No
+C1208,Male,0,11,One year,DSL,45.0,495.00,3.0,Mailed check,2024-11-04,,No
+C1844,Female,0,41,One year,Fiber optic,56.35,2310.35,1.0,Bank transfer,2022-05-19,,No
+C1849,Female,0,41,Month-to-month,Fiber optic,80.37,3295.17,3.0,Mailed check,2022-05-19,,No
+C1695,Male,0,2,Month-to-month,DSL,31.82,63.64,1.0,Bank transfer,2025-08-01,Competitor offer,Yes
+C0086,Female,0,18,Month-to-month,DSL,39.0,702.00,0.0,Mailed check,2024-04-08,,No
+C0470,Male,0,32,One year,Fiber optic,70.65,2260.80,1.0,Credit card,2023-02-13,,No
+C0234,Male,0,5,Month-to-month,Fiber optic,79.07,395.35,2.0,Bank transfer,2025-05-03,,No
+C1459,Female,0,20,Two year,Fiber optic,63.37,1267.40,1.0,Bank transfer,2024-02-08,,No
+C1712,Female,0,18,Month-to-month,DSL,53.16,956.88,0.0,Mailed check,2024-04-08,,No
+C0183,Male,0,34,One year,Fiber optic,79.52,2703.68,2.0,Bank transfer,2022-12-15,,No
+C0989,Female,1,49,Month-to-month,Fiber optic,72.32,3543.68,3.0,Electronic check,2021-09-21,,No
+C1001,Male,0,15,Month-to-month,Fiber optic,68.43,1026.45,1.0,Bank transfer,2024-07-07,Competitor offer,Yes
+C1642,Female,1,18,Month-to-month,Fiber optic,68.17,1227.06,1.0,Mailed check,2024-04-08,Poor service,Yes
+C1357,Female,0,21,Month-to-month,No,32.22,676.62,1.0,Mailed check,2024-01-09,,No
+C1463,Female,0,43,Two year,DSL,47.66,2049.38,3.0,Electronic check,2022-03-20,Price,Yes
+C0050,Male,1,19,Month-to-month,Fiber optic,71.46,1357.74,2.0,Bank transfer,2024-03-09,,No
+C1259,Male,1,34,Two year,Fiber optic,66.69,2267.46,2.0,Electronic check,2022-12-15,,No
+C0487,Female,0,48,Month-to-month,Fiber optic,84.17,4040.16,4.0,Credit card,2021-10-21,Poor service,Yes
+C1163,Female,1,40,Month-to-month,DSL,43.23,1729.20,4.0,Bank transfer,2022-06-18,Price,Yes
+C1909,Female,0,32,Two year,Fiber optic,83.43,2669.76,1.0,Bank transfer,2023-02-13,,No
+C0107,Female,0,36,Month-to-month,DSL,50.6,1821.60,2.0,Credit card,2022-10-16,,No
+C0444,Female,1,30,Two year,Fiber optic,88.29,2648.70,4.0,Mailed check,2023-04-14,,No
+C1955,Female,1,65,Two year,DSL,29.27,1902.55,1.0,Credit card,2020-05-29,,No
+C0647,Male,0,18,Month-to-month,DSL,55.69,1002.42,1.0,Electronic check,2024-04-08,,No
+C1763,Male,0,14,Two year,Fiber optic,68.7,961.80,2.0,Mailed check,2024-08-06,Moved away,Yes
+C0727,Male,0,24,One year,Fiber optic,70.49,1691.76,2.0,Bank transfer,2023-10-11,,No
+C1857,Female,1,68,Month-to-month,DSL,49.18,3344.24,1.0,Mailed check,2020-02-29,,No
+C0030,Female,0,5,One year,DSL,30.41,152.05,3.0,Bank transfer,2025-05-03,,No
+C0170,Female,1,11,One year,No,18.57,204.27,1.0,Mailed check,2024-11-04,,No
+C1002,Female,1,36,Two year,Fiber optic,58.61,2109.96,0.0,Mailed check,2022-10-16,,No
+C2149,Male,0,6,Month-to-month,DSL,30.04,180.24,2.0,Mailed check,2025-04-03,,No
+C0198,Female,0,35,Month-to-month,No,18.28,639.80,0.0,Mailed check,2022-11-15,,No
+C0496,Male,0,7,One year,DSL,33.61,235.27,1.0,Credit card,2025-03-04,,No
+C2027,Female,0,27,Two year,DSL,34.24,924.48,2.0,Electronic check,2023-07-13,,No
+C0648,Male,0,2,Month-to-month,No,15.0,30.00,1.0,Bank transfer,2025-08-01,,No
+C0045,Female,0,41,Two year,Fiber optic,77.19,3164.79,0.0,Bank transfer,2022-05-19,,No
+C0374,Female,0,5,Two year,DSL,40.61,203.05,1.0,Mailed check,2025-05-03,,No
+C0679,Female,0,36,month-to-month ,Fiber optic,74.86,2694.96,4.0,Bank transfer,2022-10-16,Price,Yes
+C0567,Male,0,21,One year,Fiber optic,66.72,1401.12,3.0,Electronic check,2024-01-09,,No
+C0461,Male,1,64,Month-to-month,Fiber optic,71.37,4567.68,1.0,Electronic check,2020-06-28,Poor service,Yes
+C1933,Female,1,7,One year,No,17.91,125.37,2.0,Bank transfer,2025-03-04,,No
+C1156,Female,1,72,Month-to-month,Fiber optic,66.66,4799.52,1.0,Electronic check,2019-11-01,,No
+C0040,Male,0,35,One year,Fiber optic,86.34,3021.90,0.0,Electronic check,2022-11-15,,No
+C0974,Male,0,21,One year,Fiber optic,70.29,1476.09,1.0,Bank transfer,2024-01-09,,No
+C1787,Female,0,16,Month-to-month,No,28.74,459.84,2.0,Mailed check,2024-06-07,,No
+C1499,Male,0,14,Two year,No,21.29,298.06,3.0,Bank transfer,2024-08-06,,No
+C1836,Male,0,13,Month-to-month,Fiber optic,82.35,1070.55,1.0,Electronic check,2024-09-05,Moved away,Yes
+C1841,Male,0,21,Two year,Fiber optic,83.08,1744.68,2.0,Credit card,2024-01-09,,No
+C2084,Male,0,13,Month-to-month,No,16.21,210.73,2.0,Mailed check,2024-09-05,,No
+C0828,Female,0,56,Month-to-month,DSL,38.45,2153.20,1.0,Credit card,2021-02-23,,No
+C1936,Male,0,40,Two year,Fiber optic,79.28,3171.20,4.0,Bank transfer,2022-06-18,,No
+C2045,Female,1,14,Month-to-month,Fiber optic,71.11,995.54,4.0,Bank transfer,2024-08-06,Price,Yes
+C0310,Female,0,7,Month-to-month,No,20.4,142.80,2.0,Credit card,2025-03-04,,No
+C0277,Female,0,42,Month-to-month,No,15.0,630.00,2.0,Electronic check,2022-04-19,,No
+C0637,Female,0,64,Month-to-month,DSL,35.03,2241.92,2.0,Mailed check,2020-06-28,,No
+C0655,Female,0,57,Month-to-month,DSL,48.18,2746.26,0.0,Credit card,2021-01-24,,No
+C0623,Female,0,17,Month-to-month,No,15.0,255.00,2.0,Electronic check,2024-05-08,,No
+C1860,Male,0,40,Month-to-month,Fiber optic,79.65,3186.00,1.0,Credit card,2022-06-18,,No
+C0845,Female,0,72,One year,DSL,42.94,3091.68,6.0,Electronic check,2019-11-01,,No
+C0394,Female,0,27,Two year,No,27.47,741.69,3.0,Credit card,2023-07-13,,No
+C2156,Female,0,29,Month-to-month,DSL,40.89,1185.81,3.0,Bank transfer,2023-05-14,Price,Yes
+C0350,Male,0,32,Month-to-month,No,26.59,850.88,0.0,Mailed check,2023-02-13,,No
+C0785,Male,0,33,Month-to-month,Fiber optic,82.47,2721.51,3.0,Electronic check,2023-01-14,Competitor offer,Yes
+C0048,Male,0,8,Month-to-month,Fiber optic,70.96,567.68,1.0,Electronic check,2025-02-02,Poor service,Yes
+C1979,Female,0,9,One year,DSL,59.72,537.48,1.0,Credit card,2025-01-03,,No
+C1656,Male,1,36,One year,Fiber optic,,2779.20,3.0,Mailed check,2022-10-16,,No
+C2070,Female,0,11,Month-to-month,Fiber optic,81.1,892.10,0.0,Electronic check,2024-11-04,,No
+C0403,Female,0,50,One year,DSL,48.76,2438.00,1.0,Credit card,2021-08-22,,No
+C1108,Female,0,25,One year,Fiber optic,63.61,1590.25,2.0,Bank transfer,2023-09-11,,No
+C1155,Male,0,17,Month-to-month,DSL,30.66,521.22,3.0,Credit card,2024-05-08,,No
+C1440,Male,0,17,One year,Fiber optic,67.77,1152.09,5.0,Electronic check,2024-05-08,,No
+C0170,Female,1,11,One year,No,18.57,204.27,1.0,Mailed check,2024-11-04,,No
+C2002,Male,0,39,Two year,Fiber optic,78.33,3054.87,0.0,Credit card,2022-07-18,,No
+C0990,Female,0,34,One year,Fiber optic,61.53,2092.02,3.0,Electronic check,2022-12-15,,No
+C1866,Female,0,17,One year,Fiber optic,68.26,1160.42,2.0,Bank transfer,2024-05-08,,No
+C1311,Male,0,23,Month-to-month,DSL,49.8,1145.40,1.0,Bank transfer,2023-11-10,,No
+C0034,Male,0,46,Two year,Fiber optic,81.91,3767.86,0.0,Electronic check,2021-12-20,,No
+C0788,Male,0,5,Two year,Fiber optic,74.74,373.70,1.0,Mailed check,2025-05-03,,No
+C1044,Male,0,21,Two year,No,27.4,575.40,1.0,Bank transfer,2024-01-09,,No
+C0482,Female,0,26,Month-to-month,Fiber optic,72.53,1885.78,3.0,Mailed check,2023-08-12,,No
+C1244,Male,0,30,Month-to-month,DSL,44.3,1329.00,2.0,Credit card,2023-04-14,,No
+C0932,Female,0,4,Month-to-month,No,25.9,103.60,2.0,Mailed check,2025-06-02,,No
+C1686,Male,0,12,Month-to-month,No,30.48,365.76,3.0,Bank transfer,2024-10-05,Poor service,Yes
+C1249,Female,0,22,One year,No,28.3,622.60,6.0,Credit card,2023-12-10,,No
+C0760,Female,0,23,One year,DSL,42.88,986.24,0.0,Electronic check,2023-11-10,,No
+C0093,Male,0,29,One year,Fiber optic,79.25,2298.25,1.0,Mailed check,2023-05-14,,No
+C1176,Male,0,37,Month-to-month,DSL,43.99,1627.63,3.0,Mailed check,2022-09-16,,No
+C1416,Male,0,69,Month-to-month,Fiber optic,66.95,4619.55,2.0,Credit card,2020-01-30,,No
+C1342,Female,0,0,Month-to-month,Fiber optic,57.31, ,5.0,Electronic check,2025-09-30,Competitor offer,Yes
+C1473,Female,0,51,One year,DSL,48.6,2478.60,1.0,Credit card,2021-07-23,,No
+C1608,Female,0,9,Month-to-month,DSL,38.96,350.64,2.0,Mailed check,2025-01-03,Price,Yes
+C0765,Female,0,67,One year,No,24.24,1624.08,0.0,Electronic check,2020-03-30,,No
+C1374,Female,0,38,One year,Fiber optic,81.22,3086.36,2.0,Credit card,2022-08-17,,No
+C1952,Female,0,53,Month-to-month,Fiber optic,64.78,3433.34,3.0,Mailed check,2021-05-24,,No
+C1729,Male,0,17,Month-to-month,Fiber optic,82.65,1405.05,1.0,Electronic check,2024-05-08,Poor service,Yes
+C0258,Male,0,6,One year,DSL,28.91,173.46,4.0,Electronic check,2025-04-03,,No
+C0945,Female,0,52,One year,Fiber optic,77.17,4012.84,1.0,Bank transfer,2021-06-23,,No
+C1220,Male,0,18,Two year,No,24.55,441.90,1.0,Electronic check,2024-04-08,,No
+C1162,Female,0,66,Month-to-month,No,15.0,990.00,2.0,Mailed check,2020-04-29,,No
+C0773,Male,0,15,One year,DSL,45.88,688.20,1.0,Electronic check,2024-07-07,,No
+C1487,Female,0,72,Month-to-month,No,33.13,2385.36,2.0,Electronic check,2019-11-01,,No
+C0313,Female,0,16,,DSL,54.42,870.72,1.0,Electronic check,2024-06-07,,No
+C0291,Female,0,29,One year,No,15.0,435.00,1.0,Electronic check,2023-05-14,,No
+C0764,Female,1,11,One year,DSL,41.65,458.15,3.0,Electronic check,2024-11-04,,No
+C0184,Male,0,10,Two year,Fiber optic,88.0,880.00,0.0,Mailed check,2024-12-04,,No
+C1177,Male,1,26,Two year,Fiber optic,74.67,1941.42,0.0,Mailed check,2023-08-12,Competitor offer,Yes
+C1350,Male,0,29,Month-to-month,No,25.99,753.71,2.0,Bank transfer,2023-05-14,Competitor offer,Yes
+C1100,Male,1,27,Month-to-month,DSL,41.48,1119.96,1.0,Electronic check,2023-07-13,,No
+C0392,Male,0,26,Month-to-month,DSL,48.82,1269.32,0.0,Credit card,2023-08-12,,No
+C1920,Male,1,34,One year,Fiber optic,76.99,2617.66,0.0,Electronic check,2022-12-15,,No
+C1457,Female,0,14,Month-to-month,Fiber optic,71.25,997.50,1.0,Electronic check,2024-08-06,Poor service,Yes
+C1093,Female,0,18,One year,DSL,45.94,826.92,3.0,Credit card,2024-04-08,,No
+C2023,Female,1,9,Two year,Fiber optic,80.31,722.79,1.0,Electronic check,2025-01-03,,No
+C0905,Female,0,21,One year,DSL,52.48,1102.08,2.0,Electronic check,2024-01-09,,No
+C0367,Female,0,12,Month-to-month,Fiber optic,70.28,843.36,2.0,Electronic check,2024-10-05,,No
+C0346,Female,0,58,One year,Fiber optic,82.24,4769.92,0.0,Credit card,2020-12-25,,No
+C1373,Female,1,43,Month-to-month,Fiber optic,70.97,3051.71,2.0,Bank transfer,2022-03-20,Moved away,Yes
+C1640,Female,0,37,One year,DSL,29.84,1104.08,3.0,Electronic check,2022-09-16,,No
+C0920,Female,0,30,Month-to-month,Fiber optic,75.09,2252.70,0.0,Electronic check,2023-04-14,,No
+C0212,Female,0,24,Month-to-month,Fiber optic,67.05,1609.20,,Electronic check,2023-10-11,,No
+C1604,Female,0,66,Month-to-month,Fiber optic,83.67,5522.22,1.0,Electronic check,2020-04-29,,No
+C0538,Female,0,21,Month-to-month,Fiber optic,62.11,1304.31,2.0,Credit card,2024-01-09,,No
+C1221,Male,0,40,Month-to-month,Fiber optic,68.53,2741.20,4.0,Electronic check,2022-06-18,,No
+C0176,Male,0,39,Month-to-month,No,27.12,1057.68,2.0,Mailed check,2022-07-18,,No
