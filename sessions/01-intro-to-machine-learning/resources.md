@@ -1,4 +1,4 @@
-## Session-01
+## Session 1 — Resources
 
 ### Machine Learning specialization
 

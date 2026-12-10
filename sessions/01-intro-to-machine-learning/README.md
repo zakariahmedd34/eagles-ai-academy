@@ -8,6 +8,24 @@ An introductory session on how machines learn from data: what ML is, how a model
 
 ---
 
+## Materials
+
+| Type | File | Description |
+|---|---|---|
+| Slides | [`slides/ML_Foundations_Session1.pdf`](slides/ML_Foundations_Session1.pdf) | Lecture slides (PDF) |
+| Slides | [`slides/Session1_ML_Foundations.pptx`](slides/Session1_ML_Foundations.pptx) | Editable source |
+| Notebook | [`notebook/01_numpy_pandas_basics.ipynb`](notebook/01_numpy_pandas_basics.ipynb) | NumPy and pandas warm-up |
+| Notebook | [`notebook/02_ml_baseline_pipeline.ipynb`](notebook/02_ml_baseline_pipeline.ipynb) | End-to-end baseline ML pipeline |
+| Notebook | [`notebook/03_gradient_descent.ipynb`](notebook/03_gradient_descent.ipynb) | Gradient descent step by step |
+| Notebook | [`notebook/04_overfitting_underfitting.ipynb`](notebook/04_overfitting_underfitting.ipynb) | Bias, variance, and learning curves |
+| Notebook | [`notebook/05_why_neural_networks.ipynb`](notebook/05_why_neural_networks.ipynb) | Where linear models stop, and a bridge to Session 2 |
+| Extra | [`notebook/extra_resources/`](notebook/extra_resources/) | Python/NumPy/Matplotlib refresher, data preprocessing |
+| Exercise | [`exercises/ML_Session1_Assignment.ipynb`](exercises/ML_Session1_Assignment.ipynb) | Customer-churn assignment |
+| Data | [`exercises/customer_churn.csv`](exercises/customer_churn.csv) | Dataset for the assignment |
+| Reading | [`resources.md`](resources.md) | Videos, courses, and websites |
+
+---
+
 ## Session Flow
 
 1. [From Data to Learning](#1-from-data-to-learning)
@@ -534,3 +552,7 @@ Since Session 1 already covers linear regression, logistic regression, gradient 
 **Time budget:** roughly **15–20 minutes** on "Why Models Fail", using visual examples and short questions rather than detailed math.
 
 ---
+
+---
+
+**Next:** [Session 2 — Neural Networks with PyTorch](../02-neural-networks/)
