@@ -1,4 +1,4 @@
-## Session-02
+## Session 3 — Resources
 
 ### MIT 
 * cnns-video: https://www.youtube.com/watch?v=pqIcoskUuWs&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=3

@@ -1,4 +1,4 @@
-# Session 2 — Intro to Computer Vision and CNNs
+# Session 3 — Intro to Computer Vision and CNNs
 
 **Eagles AI Academy — Computer Vision Track** · session document
 
@@ -7,6 +7,20 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 **Legend** — 🖼 needs a figure to work · ▶ live demo · 🧮 has a formula to derive · 💬 discussion point
 
 **Depth sources** — tagged per part: `[CS231n]` cs231n.github.io · `[MIT]` 6.S191 Lecture 3 · `[d2l]` d2l.ai ch. 7–8 · `[LP]` learnpytorch.io 03/04/06
+
+## Materials
+
+| Type | File | Description |
+|---|---|---|
+| Slides | [`slides/eagles-session-03.pdf`](slides/eagles-session-03.pdf) | Lecture slides (PDF) |
+| Slides | [`slides/intro-cnn__slides_p1.pdf`](slides/intro-cnn__slides_p1.pdf), [`slides/intro-cnn_slides_p2.pdf`](slides/intro-cnn_slides_p2.pdf) | CNN deep-dive slides, parts 1 and 2 |
+| Slides | [`slides/mit-deep-learning.pdf`](slides/mit-deep-learning.pdf) | MIT 6.S191 reference slides |
+| Document | [`Intro_to_computer_vision_doc.pdf`](Intro_to_computer_vision_doc.pdf) | Written companion to the session |
+| Notebook | [`notebook/02_computer_vision_and_cnns_v2.ipynb`](notebook/02_computer_vision_and_cnns_v2.ipynb) | Main lecture notebook (latest version) |
+| Notebook | [`notebook/02_computer_vision_and_cnns.ipynb`](notebook/02_computer_vision_and_cnns.ipynb) | Earlier version of the notebook |
+| Exercise | [`exercises/03_cnn_eurosat_exercises.ipynb`](exercises/03_cnn_eurosat_exercises.ipynb) | Satellite land-use classification with CNNs (EuroSAT) |
+| Figures | [`images/`](images/) | Figures used in this guide |
+| Reading | [`resources.md`](resources.md) | Videos, courses, and websites |
 
 ---
 
@@ -590,3 +604,7 @@ A topic guide: headings only. Each heading is a thing to explain; the detail, th
 | 12 Wrap-up | §20, §21 |
 
 Theory-only topics with no notebook counterpart — and so slide-or-whiteboard material: 1.4, 1.5, 2.5, 3.5, 4.6–4.9, 5.3, 5.7, 6.1–6.6, 6.9–6.10, 7.3–7.4, 7.8, 8.1, 8.4–8.6, 9.4–9.6, 10.2, 10.4, 12.2–12.3.
+
+---
+
+**Previous:** [Session 2 — Neural Networks with PyTorch](../02-neural-networks/) · **Next:** [Session 4 — OpenCV & Object Detection](../04-intro-to-opencv-and-object-detection/)
