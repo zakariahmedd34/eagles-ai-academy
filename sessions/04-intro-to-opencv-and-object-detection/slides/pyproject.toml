@@ -1,0 +1,18 @@
+[project]
+name = "object-detection-session"
+version = "0.1.0"
+description = "Intro session: OpenCV basics, YOLOv8 object detection and fine-tuning a football detector."
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "ultralytics>=8.3",
+    "opencv-python>=4.10",
+    "numpy",
+]
+
+[dependency-groups]
+# Only needed to open/run the fine-tuning notebook locally (on Colab it installs itself).
+notebook = ["jupyter", "roboflow", "pandas", "pyyaml"]
+
+[tool.uv]
+package = false

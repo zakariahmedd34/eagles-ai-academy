@@ -1,0 +1,3 @@
+yolo = https://www.vizuaranewsletter.com/p/yolo-the-most-exciting-topic-in-computer
+object_detecction
+rcnn,fastrcnn,faster = https://www.vizuaranewsletter.com/p/introduction-to-image-segmentation
