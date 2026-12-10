@@ -1,10 +1,31 @@
-# Session 04 — Introduction to OpenCV and Object Detection
+# Session 4 — Introduction to OpenCV and Object Detection
 
 **Eagles AI Academy — Computer Vision Track**
 
 This session covers the path from images and video frames to labeled bounding boxes: handling visual data with OpenCV, understanding object detection architectures, running pretrained YOLOv8 models, and interpreting their predictions.
 
 **Scope:** pretrained model inference. Custom dataset preparation, training, and fine-tuning belong to Session 05.
+
+## Materials
+
+| Type | File | Description |
+|---|---|---|
+| Slides | [`slides/session_04_openCV_and_object_detection.pdf`](slides/session_04_openCV_and_object_detection.pdf) | Lecture slides (PDF) |
+| Code | [`code/`](code/) | Runnable scripts. Setup and run instructions: [`code/README.md`](code/README.md) |
+| Code · Part 1 | [`code/part1_opencv/`](code/part1_opencv/) | Read, process, and annotate images with OpenCV |
+| Code · Part 2 | [`code/part2_yolo_intro/`](code/part2_yolo_intro/) | Pretrained YOLOv8 on an image and a live webcam |
+| Code · Part 3 | [`code/part3_fine_tuning/`](code/part3_fine_tuning/) | Fine-tune YOLO on a football dataset (Colab) and run it on video |
+| Reading | [`resources.md`](resources.md) | Videos, courses, and websites |
+
+Quick start:
+
+```bash
+cd code
+uv sync
+uv run part1_opencv/read_image.py
+```
+
+---
 
 ## 1. Object Detection Overview
 
@@ -305,3 +326,7 @@ Source presentations named in the supplied material:
 - `https://www.cs.rice.edu/~vo9/deeplearning/2019/`
 
 Additional course links and the Computer Vision Bootcamp reference repository are listed in `resources.md`.
+
+---
+
+**Previous:** [Session 3 — Intro to Computer Vision & CNNs](../03-intro-to-computer-vision-and-cnns/) · **Next:** [Session 5 — Custom Training & UAV Target Localization](../05-uav-target-localization-workflow/)

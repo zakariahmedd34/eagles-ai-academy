@@ -7,7 +7,7 @@
 | 3. Fine-tuning | `part3_fine_tuning/` | Training YOLO on a football dataset, then running it on a match video |
 
 ```
-object-detection-session/
+code/
 ├── part1_opencv/
 │   ├── read_image.py            # read / show / save an image
 │   ├── image_processing.py      # resize, grayscale, blur, Canny edges
@@ -48,7 +48,7 @@ Close the terminal, open a new one, and check it works: `uv --version`
 ### Install the project
 
 ```bash
-cd object-detection-session
+cd sessions/04-intro-to-opencv-and-object-detection/code
 uv sync
 ```
 

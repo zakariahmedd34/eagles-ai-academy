@@ -1,4 +1,4 @@
-## Session-03
+## Session 4 — Resources
 ---
 
 ### Deep learning specialization -(Course 4 , Week 3 Object detection) 
@@ -14,3 +14,9 @@
 ### Computer Vision Bootcamp (OpenCV, RCNN, UNet, YOLO and Roboflow) 
 * video: https://www.youtube.com/watch?v=fZjPpkMJqhw&t=14242s
 * code (opencv & pretrained yolo inference):https://github.com/zakariahmedd34/computer-vision
+
+
+### Articles
+
+* YOLO explained: https://www.vizuaranewsletter.com/p/yolo-the-most-exciting-topic-in-computer
+* R-CNN, Fast R-CNN, Faster R-CNN: https://www.vizuaranewsletter.com/p/introduction-to-image-segmentation
