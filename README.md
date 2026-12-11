@@ -28,7 +28,7 @@ ML basics     Neural nets    CNNs & CV     Detection     UAV mission    Your own
 
 ```
 eagles-ai-academy/
-├── README.md                     ← you are here
+├── README.md
 ├── LICENSE
 ├── docs/
 │   └── AI_Academy_Training_Plan.docx
@@ -72,7 +72,7 @@ cd eagles-ai-academy
 
 ## Final Project
 
-After Session 5, students form teams of 2–3 and spend four weeks building a complete computer-vision system. The [Final Projects Guide](final-project/CV_Final_Projects_Guide.pdf) describes eight projects, their datasets, the timeline, the grading rubric, and what to submit. Summary: [`final-project/README.md`](final-project/README.md).
+The [Final Projects Guide](final-project/CV_Final_Projects_Guide.pdf) describes eight projects, their datasets, the timeline,Summary: [`final-project/README.md`](final-project/README.md).
 
 ---
 
